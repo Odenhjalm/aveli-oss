@@ -1,0 +1,309 @@
+{
+  "forms": {
+    "direct_access_grant": {
+      "payload": [],
+      "reads": {
+        "1_course_row": 1,
+        "2_enrollment": 1,
+        "3_intro_selection_lock": 0,
+        "4_entry_view_base": 0,
+        "5_lessons": 0,
+        "6_entry_enrollment": 0,
+        "7_intro_drip_state": 0,
+        "8_intro_end_state": 0
+      }
+    },
+    "hidden_course": {
+      "payload": [],
+      "reads": {
+        "1_course_row": 1,
+        "2_enrollment": 1,
+        "3_intro_selection_lock": 0,
+        "4_entry_view_base": 0,
+        "5_lessons": 0,
+        "6_entry_enrollment": 0,
+        "7_intro_drip_state": 0,
+        "8_intro_end_state": 0
+      }
+    },
+    "intro_ended": {
+      "payload": [
+        {
+          "access_source": "course_access",
+          "course_id": "33333333-3333-3333-3333-333333333333",
+          "entry": {
+            "cover": null,
+            "cta": {
+              "action": {
+                "course_id": "33333333-3333-3333-3333-333333333333",
+                "course_slug": "kurs-3333",
+                "route": "/course/kurs-3333",
+                "type": "open_course_entry"
+              },
+              "enabled": true,
+              "label": "Fortsätt",
+              "reason_code": null,
+              "reason_text": null,
+              "type": "open_course_entry"
+            },
+            "lesson_label": "Introduktion",
+            "lesson_title": "Lektion 1"
+          },
+          "group_position": 3,
+          "progression_label": "Introduktion",
+          "slug": "kurs-3333",
+          "title": "Avslutad introkurs"
+        }
+      ],
+      "reads": {
+        "1_course_row": 1,
+        "2_enrollment": 1,
+        "3_intro_selection_lock": 1,
+        "4_entry_view_base": 1,
+        "5_lessons": 1,
+        "6_entry_enrollment": 1,
+        "7_intro_drip_state": 1,
+        "8_intro_end_state": 1
+      }
+    },
+    "intro_running": {
+      "payload": [
+        {
+          "access_source": "course_access",
+          "course_id": "33333333-3333-3333-3333-333333333332",
+          "entry": {
+            "cover": null,
+            "cta": {
+              "action": {
+                "course_id": "33333333-3333-3333-3333-333333333332",
+                "course_slug": "kurs-3332",
+                "route": "/course/kurs-3332",
+                "type": "open_course_entry"
+              },
+              "enabled": true,
+              "label": "Fortsätt",
+              "reason_code": null,
+              "reason_text": null,
+              "type": "open_course_entry"
+            },
+            "lesson_label": "Introduktion",
+            "lesson_title": "Lektion 1"
+          },
+          "group_position": 2,
+          "progression_label": "Introduktion",
+          "slug": "kurs-3332",
+          "title": "Pågående introkurs"
+        }
+      ],
+      "reads": {
+        "1_course_row": 1,
+        "2_enrollment": 1,
+        "3_intro_selection_lock": 1,
+        "4_entry_view_base": 1,
+        "5_lessons": 1,
+        "6_entry_enrollment": 1,
+        "7_intro_drip_state": 1,
+        "8_intro_end_state": 1
+      }
+    },
+    "mixed_four_course_room": {
+      "payload": [
+        {
+          "access_source": "course_access",
+          "course_id": "33333333-3333-3333-3333-333333333331",
+          "entry": {
+            "cover": null,
+            "cta": {
+              "action": {
+                "course_id": "33333333-3333-3333-3333-333333333331",
+                "course_slug": "kurs-3331",
+                "route": "/course/kurs-3331",
+                "type": "open_course_entry"
+              },
+              "enabled": true,
+              "label": "Fortsätt",
+              "reason_code": null,
+              "reason_text": null,
+              "type": "open_course_entry"
+            },
+            "lesson_label": "Introduktion",
+            "lesson_title": "Lektion 1"
+          },
+          "group_position": 1,
+          "progression_label": "Steg 1",
+          "slug": "kurs-3331",
+          "title": "Köpt kurs"
+        },
+        {
+          "access_source": "course_access",
+          "course_id": "33333333-3333-3333-3333-333333333332",
+          "entry": {
+            "cover": null,
+            "cta": {
+              "action": {
+                "course_id": "33333333-3333-3333-3333-333333333332",
+                "course_slug": "kurs-3332",
+                "route": "/course/kurs-3332",
+                "type": "open_course_entry"
+              },
+              "enabled": true,
+              "label": "Fortsätt",
+              "reason_code": null,
+              "reason_text": null,
+              "type": "open_course_entry"
+            },
+            "lesson_label": "Introduktion",
+            "lesson_title": "Lektion 1"
+          },
+          "group_position": 2,
+          "progression_label": "Introduktion",
+          "slug": "kurs-3332",
+          "title": "Pågående introkurs"
+        },
+        {
+          "access_source": "course_access",
+          "course_id": "33333333-3333-3333-3333-333333333333",
+          "entry": {
+            "cover": null,
+            "cta": {
+              "action": {
+                "course_id": "33333333-3333-3333-3333-333333333333",
+                "course_slug": "kurs-3333",
+                "route": "/course/kurs-3333",
+                "type": "open_course_entry"
+              },
+              "enabled": true,
+              "label": "Fortsätt",
+              "reason_code": null,
+              "reason_text": null,
+              "type": "open_course_entry"
+            },
+            "lesson_label": "Introduktion",
+            "lesson_title": "Lektion 1"
+          },
+          "group_position": 3,
+          "progression_label": "Introduktion",
+          "slug": "kurs-3333",
+          "title": "Avslutad introkurs"
+        }
+      ],
+      "reads": {
+        "1_course_row": 1,
+        "2_enrollment": 1,
+        "3_intro_selection_lock": 1,
+        "4_entry_view_base": 1,
+        "5_lessons": 1,
+        "6_entry_enrollment": 1,
+        "7_intro_drip_state": 1,
+        "8_intro_end_state": 1
+      }
+    },
+    "no_access": {
+      "payload": [],
+      "reads": {
+        "1_course_row": 1,
+        "2_enrollment": 1,
+        "3_intro_selection_lock": 0,
+        "4_entry_view_base": 0,
+        "5_lessons": 0,
+        "6_entry_enrollment": 0,
+        "7_intro_drip_state": 0,
+        "8_intro_end_state": 0
+      }
+    },
+    "purchased": {
+      "payload": [
+        {
+          "access_source": "course_access",
+          "course_id": "33333333-3333-3333-3333-333333333331",
+          "entry": {
+            "cover": null,
+            "cta": {
+              "action": {
+                "course_id": "33333333-3333-3333-3333-333333333331",
+                "course_slug": "kurs-3331",
+                "route": "/course/kurs-3331",
+                "type": "open_course_entry"
+              },
+              "enabled": true,
+              "label": "Fortsätt",
+              "reason_code": null,
+              "reason_text": null,
+              "type": "open_course_entry"
+            },
+            "lesson_label": "Introduktion",
+            "lesson_title": "Lektion 1"
+          },
+          "group_position": 1,
+          "progression_label": "Steg 1",
+          "slug": "kurs-3331",
+          "title": "Köpt kurs"
+        }
+      ],
+      "reads": {
+        "1_course_row": 1,
+        "2_enrollment": 1,
+        "3_intro_selection_lock": 0,
+        "4_entry_view_base": 1,
+        "5_lessons": 1,
+        "6_entry_enrollment": 1,
+        "7_intro_drip_state": 1,
+        "8_intro_end_state": 0
+      }
+    },
+    "teacher_manual_grant": {
+      "payload": [
+        {
+          "access_source": "course_access",
+          "course_id": "33333333-3333-3333-3333-33333333333a",
+          "entry": {
+            "cover": null,
+            "cta": {
+              "action": {
+                "course_id": "33333333-3333-3333-3333-33333333333a",
+                "course_slug": "kurs-333a",
+                "route": "/course/kurs-333a",
+                "type": "open_course_entry"
+              },
+              "enabled": true,
+              "label": "Fortsätt",
+              "reason_code": null,
+              "reason_text": null,
+              "type": "open_course_entry"
+            },
+            "lesson_label": "Introduktion",
+            "lesson_title": "Lektion 1"
+          },
+          "group_position": 1,
+          "progression_label": "Steg 1",
+          "slug": "kurs-333a",
+          "title": "Beviljad grant"
+        }
+      ],
+      "reads": {
+        "1_course_row": 1,
+        "2_enrollment": 1,
+        "3_intro_selection_lock": 0,
+        "4_entry_view_base": 1,
+        "5_lessons": 1,
+        "6_entry_enrollment": 1,
+        "7_intro_drip_state": 1,
+        "8_intro_end_state": 0
+      }
+    },
+    "teacher_own_family": {
+      "payload": [],
+      "reads": {
+        "1_course_row": 1,
+        "2_enrollment": 1,
+        "3_intro_selection_lock": 1,
+        "4_entry_view_base": 0,
+        "5_lessons": 0,
+        "6_entry_enrollment": 0,
+        "7_intro_drip_state": 0,
+        "8_intro_end_state": 0
+      }
+    }
+  },
+  "harvested_from": "reference omitted from the source preview"
+}

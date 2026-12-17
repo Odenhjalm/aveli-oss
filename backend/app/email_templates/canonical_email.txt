@@ -1,0 +1,18 @@
+{% if text.title %}{{text.title}}
+
+{% endif %}{{text.heading}}
+
+{{text.paragraph}}
+
+{% if text.description %}{{text.description}}
+
+{% endif %}{% if text.hero_image_note %}{{text.hero_image_note}}
+
+{% endif %}{{text.action_intro}}
+{{text.action_url}}
+
+{% if text.paragraph_after_action %}{{text.paragraph_after_action}}
+
+{% endif %}{{text.footer_note}}
+
+{{text.signature}}

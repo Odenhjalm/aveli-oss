@@ -1,0 +1,1905 @@
+{
+  "normal": {
+    "data": {
+      "quality_ref": "b79bd871-e984-56c3-9674-482544425f88",
+      "credential_ref": "b79bd871-e984-56c3-9674-482544425f88",
+      "booking_refs": [
+        "516cd6cc-5c46-504b-87b2-27b3d77794ff",
+        "d7f90058-ae14-537a-9b6e-1a4d04275cd3",
+        "67763a14-a7a7-5e95-a3aa-d5ed6aa7ad9b"
+      ],
+      "actor_refs": [
+        "7cd3f572-8021-5ee2-82d6-8e5b3b5c5a47",
+        "7d51b806-995d-535f-8992-14ab89cca3b9",
+        "758aeae7-78f4-5354-87a6-d26b4fd03e6f",
+        "b10db029-4b3a-5650-a923-b3f360316dbf"
+      ],
+      "session_times": [
+        {
+          "starts_at": "2026-11-07T13:04:01.998978+01:00",
+          "ends_at": "2026-11-07T13:34:01.998978+01:00",
+          "schedule_display": "7 november 2026 kl. 13:04 (UTC+01:00) – 13:34 (UTC+01:00)"
+        },
+        {
+          "starts_at": "2026-11-07T15:04:01.985577+01:00",
+          "ends_at": "2026-11-07T15:34:01.985577+01:00",
+          "schedule_display": "7 november 2026 kl. 15:04 (UTC+01:00) – 15:34 (UTC+01:00)"
+        },
+        {
+          "starts_at": "2026-11-07T19:04:01.972111+01:00",
+          "ends_at": "2026-11-07T19:34:01.972111+01:00",
+          "schedule_display": "7 november 2026 kl. 19:04 (UTC+01:00) – 19:34 (UTC+01:00)"
+        }
+      ],
+      "own_teacher_recipient": false,
+      "mutual_confirmation": false,
+      "relationship_presentations": [],
+      "correction_refs": [],
+      "warning_state": "none",
+      "presentation": {
+        "body": "Här visas textfria fakta efter utfärdat diplom.",
+        "title": "Praktikens kvalitetsunderlag"
+      },
+      "actions": []
+    },
+    "text_bundles": [
+      {
+        "bundle_id": "practice.operator.v1",
+        "locale": "sv-SE",
+        "version": "2026-10-30.dpp-m01-m03",
+        "texts": {
+          "practice.action.more": "Visa fler",
+          "practice.bootstrap.operator.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+          "practice.bootstrap.operator.loading": "Hämtar underlaget…",
+          "practice.bootstrap.operator.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+          "practice.bootstrap.operator.retry": "Försök igen",
+          "practice.bootstrap.operator.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+          "practice.error.access_denied": "Du har inte behörighet till detta.",
+          "practice.error.not_found": "Det du söker kunde inte hittas.",
+          "practice.error.request_invalid": "Uppgifterna kunde inte läsas. Kontrollera de tillåtna fälten och försök igen.",
+          "practice.quality.body": "Här visas textfria fakta efter utfärdat diplom.",
+          "practice.quality.title": "Praktikens kvalitetsunderlag",
+          "practice.quality.warning": "Ett svar har rättats efter utfärdandet. Diplomets historik är oförändrad.",
+          "practice.relationship.mutual": "Eleverna har bekräftat varandras praktik.",
+          "practice.relationship.own_teacher": "Elevens egen lärare är mottagare."
+        },
+        "hash": "sha256:0c4f05d85893a222dcf300c6a6bc999b1e03c42a8f41e3dff56722da5cf82c6f"
+      }
+    ]
+  },
+  "warning": {
+    "data": {
+      "quality_ref": "b79bd871-e984-56c3-9674-482544425f88",
+      "credential_ref": "b79bd871-e984-56c3-9674-482544425f88",
+      "booking_refs": [
+        "516cd6cc-5c46-504b-87b2-27b3d77794ff",
+        "d7f90058-ae14-537a-9b6e-1a4d04275cd3",
+        "67763a14-a7a7-5e95-a3aa-d5ed6aa7ad9b"
+      ],
+      "actor_refs": [
+        "7cd3f572-8021-5ee2-82d6-8e5b3b5c5a47",
+        "7d51b806-995d-535f-8992-14ab89cca3b9",
+        "758aeae7-78f4-5354-87a6-d26b4fd03e6f",
+        "b10db029-4b3a-5650-a923-b3f360316dbf"
+      ],
+      "session_times": [
+        {
+          "starts_at": "2026-11-07T13:04:01.998978+01:00",
+          "ends_at": "2026-11-07T13:34:01.998978+01:00",
+          "schedule_display": "7 november 2026 kl. 13:04 (UTC+01:00) – 13:34 (UTC+01:00)"
+        },
+        {
+          "starts_at": "2026-11-07T15:04:01.985577+01:00",
+          "ends_at": "2026-11-07T15:34:01.985577+01:00",
+          "schedule_display": "7 november 2026 kl. 15:04 (UTC+01:00) – 15:34 (UTC+01:00)"
+        },
+        {
+          "starts_at": "2026-11-07T19:04:01.972111+01:00",
+          "ends_at": "2026-11-07T19:34:01.972111+01:00",
+          "schedule_display": "7 november 2026 kl. 19:04 (UTC+01:00) – 19:34 (UTC+01:00)"
+        }
+      ],
+      "own_teacher_recipient": false,
+      "mutual_confirmation": false,
+      "relationship_presentations": [],
+      "correction_refs": [
+        "0146479c-13b6-542e-b138-f7dd3f81651e"
+      ],
+      "warning_state": "correction_after_issue",
+      "presentation": {
+        "body": "Ett svar har rättats efter utfärdandet. Diplomets historik är oförändrad.",
+        "title": "Praktikens kvalitetsunderlag"
+      },
+      "actions": []
+    },
+    "text_bundles": [
+      {
+        "bundle_id": "practice.operator.v1",
+        "locale": "sv-SE",
+        "version": "2026-10-30.dpp-m01-m03",
+        "texts": {
+          "practice.action.more": "Visa fler",
+          "practice.bootstrap.operator.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+          "practice.bootstrap.operator.loading": "Hämtar underlaget…",
+          "practice.bootstrap.operator.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+          "practice.bootstrap.operator.retry": "Försök igen",
+          "practice.bootstrap.operator.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+          "practice.error.access_denied": "Du har inte behörighet till detta.",
+          "practice.error.not_found": "Det du söker kunde inte hittas.",
+          "practice.error.request_invalid": "Uppgifterna kunde inte läsas. Kontrollera de tillåtna fälten och försök igen.",
+          "practice.quality.body": "Här visas textfria fakta efter utfärdat diplom.",
+          "practice.quality.title": "Praktikens kvalitetsunderlag",
+          "practice.quality.warning": "Ett svar har rättats efter utfärdandet. Diplomets historik är oförändrad.",
+          "practice.relationship.mutual": "Eleverna har bekräftat varandras praktik.",
+          "practice.relationship.own_teacher": "Elevens egen lärare är mottagare."
+        },
+        "hash": "sha256:0c4f05d85893a222dcf300c6a6bc999b1e03c42a8f41e3dff56722da5cf82c6f"
+      }
+    ]
+  },
+  "first": {
+    "data": {
+      "items": [
+        {
+          "quality_ref": "58017ed0-f8d3-5b8e-a374-66c181f28254",
+          "credential_ref": "58017ed0-f8d3-5b8e-a374-66c181f28254",
+          "booking_refs": [
+            "e8f721f5-a40b-5d30-9d77-c60e1e720e0a"
+          ],
+          "actor_refs": [
+            "ff475b51-7a29-538f-96f2-24cc1bd8a9c7",
+            "feb5b979-2f76-5f61-97ac-192f7e80b042"
+          ],
+          "session_times": [
+            {
+              "starts_at": "2026-11-07T19:03:59.757874+01:00",
+              "ends_at": "2026-11-07T19:33:59.757874+01:00",
+              "schedule_display": "7 november 2026 kl. 19:03 (UTC+01:00) – 19:33 (UTC+01:00)"
+            }
+          ],
+          "own_teacher_recipient": true,
+          "mutual_confirmation": false,
+          "relationship_presentations": [
+            {
+              "body": "Elevens egen lärare är mottagare."
+            }
+          ],
+          "correction_refs": [],
+          "warning_state": "none",
+          "presentation": {
+            "body": "Här visas textfria fakta efter utfärdat diplom.",
+            "title": "Praktikens kvalitetsunderlag"
+          },
+          "actions": []
+        },
+        {
+          "quality_ref": "f82b77e3-4ac8-5b89-8b75-5461be108477",
+          "credential_ref": "f82b77e3-4ac8-5b89-8b75-5461be108477",
+          "booking_refs": [
+            "d3faf505-19e7-5836-8395-c16282b4594f"
+          ],
+          "actor_refs": [
+            "7f3b168d-5852-59af-95ae-df7ab4b0810e",
+            "c9f5a360-fb3b-5964-8905-7f3bc9d2dce1"
+          ],
+          "session_times": [
+            {
+              "starts_at": "2026-11-07T19:03:59.824243+01:00",
+              "ends_at": "2026-11-07T19:33:59.824243+01:00",
+              "schedule_display": "7 november 2026 kl. 19:03 (UTC+01:00) – 19:33 (UTC+01:00)"
+            }
+          ],
+          "own_teacher_recipient": true,
+          "mutual_confirmation": false,
+          "relationship_presentations": [
+            {
+              "body": "Elevens egen lärare är mottagare."
+            }
+          ],
+          "correction_refs": [],
+          "warning_state": "none",
+          "presentation": {
+            "body": "Här visas textfria fakta efter utfärdat diplom.",
+            "title": "Praktikens kvalitetsunderlag"
+          },
+          "actions": []
+        },
+        {
+          "quality_ref": "3170c004-a64e-598d-b386-f81a90254374",
+          "credential_ref": "3170c004-a64e-598d-b386-f81a90254374",
+          "booking_refs": [
+            "dadf5fe5-0409-5714-9f8b-8bf0d01c2f3c"
+          ],
+          "actor_refs": [
+            "4891823a-9fb4-5471-807b-e877361bf17c",
+            "2dd111ed-c84f-5f58-9258-5325609cabf7"
+          ],
+          "session_times": [
+            {
+              "starts_at": "2026-11-07T19:03:59.880238+01:00",
+              "ends_at": "2026-11-07T19:33:59.880238+01:00",
+              "schedule_display": "7 november 2026 kl. 19:03 (UTC+01:00) – 19:33 (UTC+01:00)"
+            }
+          ],
+          "own_teacher_recipient": true,
+          "mutual_confirmation": false,
+          "relationship_presentations": [
+            {
+              "body": "Elevens egen lärare är mottagare."
+            }
+          ],
+          "correction_refs": [],
+          "warning_state": "none",
+          "presentation": {
+            "body": "Här visas textfria fakta efter utfärdat diplom.",
+            "title": "Praktikens kvalitetsunderlag"
+          },
+          "actions": []
+        },
+        {
+          "quality_ref": "16bf7feb-6c41-5913-9223-08bf5f5fab9d",
+          "credential_ref": "16bf7feb-6c41-5913-9223-08bf5f5fab9d",
+          "booking_refs": [
+            "f7defb6c-d7b9-5dde-847d-8958b719c1ad"
+          ],
+          "actor_refs": [
+            "6751204e-7824-532e-a74e-2162fcb83714",
+            "50bc5105-cd99-533e-97be-9fb720a5fe2c"
+          ],
+          "session_times": [
+            {
+              "starts_at": "2026-11-07T19:03:59.926908+01:00",
+              "ends_at": "2026-11-07T19:33:59.926908+01:00",
+              "schedule_display": "7 november 2026 kl. 19:03 (UTC+01:00) – 19:33 (UTC+01:00)"
+            }
+          ],
+          "own_teacher_recipient": true,
+          "mutual_confirmation": false,
+          "relationship_presentations": [
+            {
+              "body": "Elevens egen lärare är mottagare."
+            }
+          ],
+          "correction_refs": [],
+          "warning_state": "none",
+          "presentation": {
+            "body": "Här visas textfria fakta efter utfärdat diplom.",
+            "title": "Praktikens kvalitetsunderlag"
+          },
+          "actions": []
+        },
+        {
+          "quality_ref": "299b9142-6afe-564f-a80d-3570299ec3dd",
+          "credential_ref": "299b9142-6afe-564f-a80d-3570299ec3dd",
+          "booking_refs": [
+            "abb4678e-16df-514c-93fa-4ed8575a57dd"
+          ],
+          "actor_refs": [
+            "0bcd8710-bd17-5fd0-a694-07a7fc47878e",
+            "4f08f7c1-7739-5098-b99c-9f4917d22c01"
+          ],
+          "session_times": [
+            {
+              "starts_at": "2026-11-07T19:03:59.974883+01:00",
+              "ends_at": "2026-11-07T19:33:59.974883+01:00",
+              "schedule_display": "7 november 2026 kl. 19:03 (UTC+01:00) – 19:33 (UTC+01:00)"
+            }
+          ],
+          "own_teacher_recipient": true,
+          "mutual_confirmation": false,
+          "relationship_presentations": [
+            {
+              "body": "Elevens egen lärare är mottagare."
+            }
+          ],
+          "correction_refs": [],
+          "warning_state": "none",
+          "presentation": {
+            "body": "Här visas textfria fakta efter utfärdat diplom.",
+            "title": "Praktikens kvalitetsunderlag"
+          },
+          "actions": []
+        },
+        {
+          "quality_ref": "03d42086-679e-5ad7-8bbb-cae21828aed9",
+          "credential_ref": "03d42086-679e-5ad7-8bbb-cae21828aed9",
+          "booking_refs": [
+            "0f3a0ac4-3b5a-514a-abfb-8222d5d65e85"
+          ],
+          "actor_refs": [
+            "98ad6ba8-9879-5e6c-b1ad-4e50c2c53218",
+            "56b6f8c8-6149-5984-b441-8499bb0aad10"
+          ],
+          "session_times": [
+            {
+              "starts_at": "2026-11-07T19:04:00.018453+01:00",
+              "ends_at": "2026-11-07T19:34:00.018453+01:00",
+              "schedule_display": "7 november 2026 kl. 19:04 (UTC+01:00) – 19:34 (UTC+01:00)"
+            }
+          ],
+          "own_teacher_recipient": true,
+          "mutual_confirmation": false,
+          "relationship_presentations": [
+            {
+              "body": "Elevens egen lärare är mottagare."
+            }
+          ],
+          "correction_refs": [],
+          "warning_state": "none",
+          "presentation": {
+            "body": "Här visas textfria fakta efter utfärdat diplom.",
+            "title": "Praktikens kvalitetsunderlag"
+          },
+          "actions": []
+        },
+        {
+          "quality_ref": "fd1018df-e270-5514-874a-8fd65a5d5f9c",
+          "credential_ref": "fd1018df-e270-5514-874a-8fd65a5d5f9c",
+          "booking_refs": [
+            "75d29446-03ca-5762-9815-41653789a784"
+          ],
+          "actor_refs": [
+            "780353b5-6ee1-590e-b073-d9de34e57373",
+            "1db272c7-4c10-50e3-b29a-ccddf6cd0123"
+          ],
+          "session_times": [
+            {
+              "starts_at": "2026-11-07T19:04:00.062180+01:00",
+              "ends_at": "2026-11-07T19:34:00.062180+01:00",
+              "schedule_display": "7 november 2026 kl. 19:04 (UTC+01:00) – 19:34 (UTC+01:00)"
+            }
+          ],
+          "own_teacher_recipient": true,
+          "mutual_confirmation": false,
+          "relationship_presentations": [
+            {
+              "body": "Elevens egen lärare är mottagare."
+            }
+          ],
+          "correction_refs": [],
+          "warning_state": "none",
+          "presentation": {
+            "body": "Här visas textfria fakta efter utfärdat diplom.",
+            "title": "Praktikens kvalitetsunderlag"
+          },
+          "actions": []
+        },
+        {
+          "quality_ref": "d6873666-36b2-5eb3-93c0-e8b27fb0ceed",
+          "credential_ref": "d6873666-36b2-5eb3-93c0-e8b27fb0ceed",
+          "booking_refs": [
+            "9c801946-4914-5131-ba37-e083d1b1eab6"
+          ],
+          "actor_refs": [
+            "196602ba-2961-5303-96e9-f5bb206c3673",
+            "7f717096-8154-5755-b276-432ee1a3ef21"
+          ],
+          "session_times": [
+            {
+              "starts_at": "2026-11-07T19:04:00.104901+01:00",
+              "ends_at": "2026-11-07T19:34:00.104901+01:00",
+              "schedule_display": "7 november 2026 kl. 19:04 (UTC+01:00) – 19:34 (UTC+01:00)"
+            }
+          ],
+          "own_teacher_recipient": true,
+          "mutual_confirmation": false,
+          "relationship_presentations": [
+            {
+              "body": "Elevens egen lärare är mottagare."
+            }
+          ],
+          "correction_refs": [],
+          "warning_state": "none",
+          "presentation": {
+            "body": "Här visas textfria fakta efter utfärdat diplom.",
+            "title": "Praktikens kvalitetsunderlag"
+          },
+          "actions": []
+        },
+        {
+          "quality_ref": "9ce02004-ba75-5246-9394-abb3b980daad",
+          "credential_ref": "9ce02004-ba75-5246-9394-abb3b980daad",
+          "booking_refs": [
+            "4aee6e6f-8258-5175-9a80-63cca7731b2e"
+          ],
+          "actor_refs": [
+            "5b01917e-4db1-501e-a5db-23525f4d4971",
+            "657ca9e6-f3d3-5d75-b15b-044aa65e9c7e"
+          ],
+          "session_times": [
+            {
+              "starts_at": "2026-11-07T19:04:00.153882+01:00",
+              "ends_at": "2026-11-07T19:34:00.153882+01:00",
+              "schedule_display": "7 november 2026 kl. 19:04 (UTC+01:00) – 19:34 (UTC+01:00)"
+            }
+          ],
+          "own_teacher_recipient": true,
+          "mutual_confirmation": false,
+          "relationship_presentations": [
+            {
+              "body": "Elevens egen lärare är mottagare."
+            }
+          ],
+          "correction_refs": [],
+          "warning_state": "none",
+          "presentation": {
+            "body": "Här visas textfria fakta efter utfärdat diplom.",
+            "title": "Praktikens kvalitetsunderlag"
+          },
+          "actions": []
+        },
+        {
+          "quality_ref": "ca16f388-083d-5321-a073-d7ee7ef128e5",
+          "credential_ref": "ca16f388-083d-5321-a073-d7ee7ef128e5",
+          "booking_refs": [
+            "ad6e3591-adf4-5522-926d-0bb73d314cbd"
+          ],
+          "actor_refs": [
+            "d44ce6f6-18e3-504f-9428-04d410acdec9",
+            "de3db925-769d-5833-a1ab-64d8ddc4327e"
+          ],
+          "session_times": [
+            {
+              "starts_at": "2026-11-07T19:04:00.197446+01:00",
+              "ends_at": "2026-11-07T19:34:00.197446+01:00",
+              "schedule_display": "7 november 2026 kl. 19:04 (UTC+01:00) – 19:34 (UTC+01:00)"
+            }
+          ],
+          "own_teacher_recipient": true,
+          "mutual_confirmation": false,
+          "relationship_presentations": [
+            {
+              "body": "Elevens egen lärare är mottagare."
+            }
+          ],
+          "correction_refs": [],
+          "warning_state": "none",
+          "presentation": {
+            "body": "Här visas textfria fakta efter utfärdat diplom.",
+            "title": "Praktikens kvalitetsunderlag"
+          },
+          "actions": []
+        },
+        {
+          "quality_ref": "daaf9e69-7350-5eab-b8d0-37ab2706d7a1",
+          "credential_ref": "daaf9e69-7350-5eab-b8d0-37ab2706d7a1",
+          "booking_refs": [
+            "b569fa0f-ac31-5fcb-b70e-cc2215375afc"
+          ],
+          "actor_refs": [
+            "e0755eef-a1d2-53d0-ab20-268549c922c6",
+            "4f51d43e-b2bf-58c1-bf2d-7644291e788d"
+          ],
+          "session_times": [
+            {
+              "starts_at": "2026-11-07T19:04:00.239140+01:00",
+              "ends_at": "2026-11-07T19:34:00.239140+01:00",
+              "schedule_display": "7 november 2026 kl. 19:04 (UTC+01:00) – 19:34 (UTC+01:00)"
+            }
+          ],
+          "own_teacher_recipient": true,
+          "mutual_confirmation": false,
+          "relationship_presentations": [
+            {
+              "body": "Elevens egen lärare är mottagare."
+            }
+          ],
+          "correction_refs": [],
+          "warning_state": "none",
+          "presentation": {
+            "body": "Här visas textfria fakta efter utfärdat diplom.",
+            "title": "Praktikens kvalitetsunderlag"
+          },
+          "actions": []
+        },
+        {
+          "quality_ref": "889ff7ff-24a7-5081-987b-cbe375cbbf2a",
+          "credential_ref": "889ff7ff-24a7-5081-987b-cbe375cbbf2a",
+          "booking_refs": [
+            "bb95e8d6-9283-5d81-a423-f00586cbddde"
+          ],
+          "actor_refs": [
+            "f3e7dcb8-f104-59ab-9883-c805e9386138",
+            "9427bc87-9a23-5d28-94d5-00eab0383847"
+          ],
+          "session_times": [
+            {
+              "starts_at": "2026-11-07T19:04:00.281434+01:00",
+              "ends_at": "2026-11-07T19:34:00.281434+01:00",
+              "schedule_display": "7 november 2026 kl. 19:04 (UTC+01:00) – 19:34 (UTC+01:00)"
+            }
+          ],
+          "own_teacher_recipient": true,
+          "mutual_confirmation": false,
+          "relationship_presentations": [
+            {
+              "body": "Elevens egen lärare är mottagare."
+            }
+          ],
+          "correction_refs": [],
+          "warning_state": "none",
+          "presentation": {
+            "body": "Här visas textfria fakta efter utfärdat diplom.",
+            "title": "Praktikens kvalitetsunderlag"
+          },
+          "actions": []
+        },
+        {
+          "quality_ref": "5451ef3d-e089-5915-a2d5-d61cec0e78cd",
+          "credential_ref": "5451ef3d-e089-5915-a2d5-d61cec0e78cd",
+          "booking_refs": [
+            "119549f7-0086-5478-8385-d90833865224"
+          ],
+          "actor_refs": [
+            "c0908973-0fd6-5438-a67e-ace240f3ed33",
+            "fee99be3-bb4d-5014-bd68-87bf50b559b9"
+          ],
+          "session_times": [
+            {
+              "starts_at": "2026-11-07T19:04:00.324005+01:00",
+              "ends_at": "2026-11-07T19:34:00.324005+01:00",
+              "schedule_display": "7 november 2026 kl. 19:04 (UTC+01:00) – 19:34 (UTC+01:00)"
+            }
+          ],
+          "own_teacher_recipient": true,
+          "mutual_confirmation": false,
+          "relationship_presentations": [
+            {
+              "body": "Elevens egen lärare är mottagare."
+            }
+          ],
+          "correction_refs": [],
+          "warning_state": "none",
+          "presentation": {
+            "body": "Här visas textfria fakta efter utfärdat diplom.",
+            "title": "Praktikens kvalitetsunderlag"
+          },
+          "actions": []
+        },
+        {
+          "quality_ref": "b5b73cc6-4c27-59f7-84f9-c26db0d5bd66",
+          "credential_ref": "b5b73cc6-4c27-59f7-84f9-c26db0d5bd66",
+          "booking_refs": [
+            "26f0a90a-99f9-5970-82cb-356f77e95bfe"
+          ],
+          "actor_refs": [
+            "3dc5d06c-75c0-53fd-963b-1a7bcd313d6a",
+            "578e19b3-451c-52c8-96a7-decc6fe10037"
+          ],
+          "session_times": [
+            {
+              "starts_at": "2026-11-07T19:04:00.366287+01:00",
+              "ends_at": "2026-11-07T19:34:00.366287+01:00",
+              "schedule_display": "7 november 2026 kl. 19:04 (UTC+01:00) – 19:34 (UTC+01:00)"
+            }
+          ],
+          "own_teacher_recipient": true,
+          "mutual_confirmation": false,
+          "relationship_presentations": [
+            {
+              "body": "Elevens egen lärare är mottagare."
+            }
+          ],
+          "correction_refs": [],
+          "warning_state": "none",
+          "presentation": {
+            "body": "Här visas textfria fakta efter utfärdat diplom.",
+            "title": "Praktikens kvalitetsunderlag"
+          },
+          "actions": []
+        },
+        {
+          "quality_ref": "194981f2-7595-5c89-82aa-ce3ed899872b",
+          "credential_ref": "194981f2-7595-5c89-82aa-ce3ed899872b",
+          "booking_refs": [
+            "1dab7f0d-822e-517b-91e2-f67f9806c23d"
+          ],
+          "actor_refs": [
+            "5a938941-f31a-5980-8f1f-8bc9e70dc11d",
+            "2f7cf2db-4d58-5865-a36e-1c97672df793"
+          ],
+          "session_times": [
+            {
+              "starts_at": "2026-11-07T19:04:00.408701+01:00",
+              "ends_at": "2026-11-07T19:34:00.408701+01:00",
+              "schedule_display": "7 november 2026 kl. 19:04 (UTC+01:00) – 19:34 (UTC+01:00)"
+            }
+          ],
+          "own_teacher_recipient": true,
+          "mutual_confirmation": false,
+          "relationship_presentations": [
+            {
+              "body": "Elevens egen lärare är mottagare."
+            }
+          ],
+          "correction_refs": [],
+          "warning_state": "none",
+          "presentation": {
+            "body": "Här visas textfria fakta efter utfärdat diplom.",
+            "title": "Praktikens kvalitetsunderlag"
+          },
+          "actions": []
+        },
+        {
+          "quality_ref": "95aa6cb9-0ecd-5f81-9cba-30fdd6259218",
+          "credential_ref": "95aa6cb9-0ecd-5f81-9cba-30fdd6259218",
+          "booking_refs": [
+            "71d7c736-73da-5ec6-b752-09ec3df624a4"
+          ],
+          "actor_refs": [
+            "1559da1c-24e3-5b57-9802-f7b5f07d0361",
+            "9c4779b0-58c1-52a7-9a4e-348c708d4132"
+          ],
+          "session_times": [
+            {
+              "starts_at": "2026-11-07T19:04:00.451054+01:00",
+              "ends_at": "2026-11-07T19:34:00.451054+01:00",
+              "schedule_display": "7 november 2026 kl. 19:04 (UTC+01:00) – 19:34 (UTC+01:00)"
+            }
+          ],
+          "own_teacher_recipient": true,
+          "mutual_confirmation": false,
+          "relationship_presentations": [
+            {
+              "body": "Elevens egen lärare är mottagare."
+            }
+          ],
+          "correction_refs": [],
+          "warning_state": "none",
+          "presentation": {
+            "body": "Här visas textfria fakta efter utfärdat diplom.",
+            "title": "Praktikens kvalitetsunderlag"
+          },
+          "actions": []
+        },
+        {
+          "quality_ref": "076875e4-097c-5356-a2b6-8bd3506419cd",
+          "credential_ref": "076875e4-097c-5356-a2b6-8bd3506419cd",
+          "booking_refs": [
+            "704ce679-68d3-5760-ac91-76517af0907c"
+          ],
+          "actor_refs": [
+            "6427a60e-75e0-572e-a970-4a12792108b1",
+            "2d70c955-69d2-5322-9290-d08ab32c01e9"
+          ],
+          "session_times": [
+            {
+              "starts_at": "2026-11-07T19:04:00.493407+01:00",
+              "ends_at": "2026-11-07T19:34:00.493407+01:00",
+              "schedule_display": "7 november 2026 kl. 19:04 (UTC+01:00) – 19:34 (UTC+01:00)"
+            }
+          ],
+          "own_teacher_recipient": true,
+          "mutual_confirmation": false,
+          "relationship_presentations": [
+            {
+              "body": "Elevens egen lärare är mottagare."
+            }
+          ],
+          "correction_refs": [],
+          "warning_state": "none",
+          "presentation": {
+            "body": "Här visas textfria fakta efter utfärdat diplom.",
+            "title": "Praktikens kvalitetsunderlag"
+          },
+          "actions": []
+        },
+        {
+          "quality_ref": "1824e1f7-e166-5626-a413-16153a6c15ee",
+          "credential_ref": "1824e1f7-e166-5626-a413-16153a6c15ee",
+          "booking_refs": [
+            "1371d497-1330-577a-97da-922995d7ffe6"
+          ],
+          "actor_refs": [
+            "abc07442-f992-59e0-8d92-e3687db5b42d",
+            "b5465348-8464-5915-bc4e-e1cff5c09083"
+          ],
+          "session_times": [
+            {
+              "starts_at": "2026-11-07T19:04:00.535716+01:00",
+              "ends_at": "2026-11-07T19:34:00.535716+01:00",
+              "schedule_display": "7 november 2026 kl. 19:04 (UTC+01:00) – 19:34 (UTC+01:00)"
+            }
+          ],
+          "own_teacher_recipient": true,
+          "mutual_confirmation": false,
+          "relationship_presentations": [
+            {
+              "body": "Elevens egen lärare är mottagare."
+            }
+          ],
+          "correction_refs": [],
+          "warning_state": "none",
+          "presentation": {
+            "body": "Här visas textfria fakta efter utfärdat diplom.",
+            "title": "Praktikens kvalitetsunderlag"
+          },
+          "actions": []
+        },
+        {
+          "quality_ref": "cc0a85b9-6157-5b28-98a6-0f0af843b62e",
+          "credential_ref": "cc0a85b9-6157-5b28-98a6-0f0af843b62e",
+          "booking_refs": [
+            "46364cef-b256-565e-9cd5-2c7ee784ef7f"
+          ],
+          "actor_refs": [
+            "9d685a75-1f7c-57bf-9a19-a20d69deb397",
+            "d200c21d-3b51-5b83-9961-f1b62b776202"
+          ],
+          "session_times": [
+            {
+              "starts_at": "2026-11-07T19:04:00.578009+01:00",
+              "ends_at": "2026-11-07T19:34:00.578009+01:00",
+              "schedule_display": "7 november 2026 kl. 19:04 (UTC+01:00) – 19:34 (UTC+01:00)"
+            }
+          ],
+          "own_teacher_recipient": true,
+          "mutual_confirmation": false,
+          "relationship_presentations": [
+            {
+              "body": "Elevens egen lärare är mottagare."
+            }
+          ],
+          "correction_refs": [],
+          "warning_state": "none",
+          "presentation": {
+            "body": "Här visas textfria fakta efter utfärdat diplom.",
+            "title": "Praktikens kvalitetsunderlag"
+          },
+          "actions": []
+        },
+        {
+          "quality_ref": "c63b3761-59f8-55c2-ba2b-0b29149262fa",
+          "credential_ref": "c63b3761-59f8-55c2-ba2b-0b29149262fa",
+          "booking_refs": [
+            "fd9b8e6e-39a3-5e3a-9f00-46f0d01a8626"
+          ],
+          "actor_refs": [
+            "0e141dc0-c568-572c-beda-6a555809c373",
+            "9a76efd2-27bf-5dc7-b5fe-fe8a2d8ecd68"
+          ],
+          "session_times": [
+            {
+              "starts_at": "2026-11-07T19:04:00.620645+01:00",
+              "ends_at": "2026-11-07T19:34:00.620645+01:00",
+              "schedule_display": "7 november 2026 kl. 19:04 (UTC+01:00) – 19:34 (UTC+01:00)"
+            }
+          ],
+          "own_teacher_recipient": true,
+          "mutual_confirmation": false,
+          "relationship_presentations": [
+            {
+              "body": "Elevens egen lärare är mottagare."
+            }
+          ],
+          "correction_refs": [],
+          "warning_state": "none",
+          "presentation": {
+            "body": "Här visas textfria fakta efter utfärdat diplom.",
+            "title": "Praktikens kvalitetsunderlag"
+          },
+          "actions": []
+        },
+        {
+          "quality_ref": "f3b21cdb-3d39-5fea-a277-307d3e464df3",
+          "credential_ref": "f3b21cdb-3d39-5fea-a277-307d3e464df3",
+          "booking_refs": [
+            "9e115c63-92d0-5650-a0ca-7c3575cc25b6"
+          ],
+          "actor_refs": [
+            "38addd14-61e7-5378-94fc-c6db79ad8d13",
+            "64c21c28-58a0-5e0a-a980-aefadce2d1f9"
+          ],
+          "session_times": [
+            {
+              "starts_at": "2026-11-07T19:04:00.662890+01:00",
+              "ends_at": "2026-11-07T19:34:00.662890+01:00",
+              "schedule_display": "7 november 2026 kl. 19:04 (UTC+01:00) – 19:34 (UTC+01:00)"
+            }
+          ],
+          "own_teacher_recipient": true,
+          "mutual_confirmation": false,
+          "relationship_presentations": [
+            {
+              "body": "Elevens egen lärare är mottagare."
+            }
+          ],
+          "correction_refs": [],
+          "warning_state": "none",
+          "presentation": {
+            "body": "Här visas textfria fakta efter utfärdat diplom.",
+            "title": "Praktikens kvalitetsunderlag"
+          },
+          "actions": []
+        },
+        {
+          "quality_ref": "3afbd861-81a4-5634-989c-71f1bb713299",
+          "credential_ref": "3afbd861-81a4-5634-989c-71f1bb713299",
+          "booking_refs": [
+            "ef181da1-1e9b-5f32-a9e7-d9bb22e1a908"
+          ],
+          "actor_refs": [
+            "eceb06f7-afee-5598-8865-ff1619aff215",
+            "095627b6-a8fb-5e12-b4ef-ed5579e7c0bb"
+          ],
+          "session_times": [
+            {
+              "starts_at": "2026-11-07T19:04:00.704857+01:00",
+              "ends_at": "2026-11-07T19:34:00.704857+01:00",
+              "schedule_display": "7 november 2026 kl. 19:04 (UTC+01:00) – 19:34 (UTC+01:00)"
+            }
+          ],
+          "own_teacher_recipient": true,
+          "mutual_confirmation": false,
+          "relationship_presentations": [
+            {
+              "body": "Elevens egen lärare är mottagare."
+            }
+          ],
+          "correction_refs": [],
+          "warning_state": "none",
+          "presentation": {
+            "body": "Här visas textfria fakta efter utfärdat diplom.",
+            "title": "Praktikens kvalitetsunderlag"
+          },
+          "actions": []
+        },
+        {
+          "quality_ref": "16c1410e-1180-5a22-a094-bf0cf48cc555",
+          "credential_ref": "16c1410e-1180-5a22-a094-bf0cf48cc555",
+          "booking_refs": [
+            "71af38a7-be36-5d1c-a87e-9dda73e9ac34"
+          ],
+          "actor_refs": [
+            "51604aaf-59b7-513d-8092-3a057fc3cb8e",
+            "5d8efeee-d704-583b-b81a-0de8deba0407"
+          ],
+          "session_times": [
+            {
+              "starts_at": "2026-11-07T19:04:00.747784+01:00",
+              "ends_at": "2026-11-07T19:34:00.747784+01:00",
+              "schedule_display": "7 november 2026 kl. 19:04 (UTC+01:00) – 19:34 (UTC+01:00)"
+            }
+          ],
+          "own_teacher_recipient": true,
+          "mutual_confirmation": false,
+          "relationship_presentations": [
+            {
+              "body": "Elevens egen lärare är mottagare."
+            }
+          ],
+          "correction_refs": [],
+          "warning_state": "none",
+          "presentation": {
+            "body": "Här visas textfria fakta efter utfärdat diplom.",
+            "title": "Praktikens kvalitetsunderlag"
+          },
+          "actions": []
+        },
+        {
+          "quality_ref": "21ffe653-fc38-5f30-8449-34729440cc95",
+          "credential_ref": "21ffe653-fc38-5f30-8449-34729440cc95",
+          "booking_refs": [
+            "0216b9b4-1963-59a6-8975-9db0af5b6b02"
+          ],
+          "actor_refs": [
+            "8b9694b5-407d-52c3-bc38-83cd0a949a63",
+            "85b2145e-a70a-5bac-a642-1df39544d233"
+          ],
+          "session_times": [
+            {
+              "starts_at": "2026-11-07T19:04:00.791814+01:00",
+              "ends_at": "2026-11-07T19:34:00.791814+01:00",
+              "schedule_display": "7 november 2026 kl. 19:04 (UTC+01:00) – 19:34 (UTC+01:00)"
+            }
+          ],
+          "own_teacher_recipient": true,
+          "mutual_confirmation": false,
+          "relationship_presentations": [
+            {
+              "body": "Elevens egen lärare är mottagare."
+            }
+          ],
+          "correction_refs": [],
+          "warning_state": "none",
+          "presentation": {
+            "body": "Här visas textfria fakta efter utfärdat diplom.",
+            "title": "Praktikens kvalitetsunderlag"
+          },
+          "actions": []
+        },
+        {
+          "quality_ref": "c66d23a9-8ef3-5a05-aecf-e728f5bf761d",
+          "credential_ref": "c66d23a9-8ef3-5a05-aecf-e728f5bf761d",
+          "booking_refs": [
+            "536ccc90-f432-55d8-8f3d-363b3233bb3a"
+          ],
+          "actor_refs": [
+            "7472ae21-f9a7-548a-9de9-6775c085683b",
+            "046df31c-7c0e-57ec-92fb-351360360336"
+          ],
+          "session_times": [
+            {
+              "starts_at": "2026-11-07T19:04:00.836079+01:00",
+              "ends_at": "2026-11-07T19:34:00.836079+01:00",
+              "schedule_display": "7 november 2026 kl. 19:04 (UTC+01:00) – 19:34 (UTC+01:00)"
+            }
+          ],
+          "own_teacher_recipient": true,
+          "mutual_confirmation": false,
+          "relationship_presentations": [
+            {
+              "body": "Elevens egen lärare är mottagare."
+            }
+          ],
+          "correction_refs": [],
+          "warning_state": "none",
+          "presentation": {
+            "body": "Här visas textfria fakta efter utfärdat diplom.",
+            "title": "Praktikens kvalitetsunderlag"
+          },
+          "actions": []
+        },
+        {
+          "quality_ref": "fff79e95-d523-55e3-b757-008b662c4b2a",
+          "credential_ref": "fff79e95-d523-55e3-b757-008b662c4b2a",
+          "booking_refs": [
+            "09c41bd8-a7fe-51a8-94d6-c3c419ba1db2"
+          ],
+          "actor_refs": [
+            "6ca06f2a-2881-5d69-ac18-70677ef97c23",
+            "4db681d6-4204-5892-bf50-a5fd02aec7a3"
+          ],
+          "session_times": [
+            {
+              "starts_at": "2026-11-07T19:04:00.882146+01:00",
+              "ends_at": "2026-11-07T19:34:00.882146+01:00",
+              "schedule_display": "7 november 2026 kl. 19:04 (UTC+01:00) – 19:34 (UTC+01:00)"
+            }
+          ],
+          "own_teacher_recipient": true,
+          "mutual_confirmation": false,
+          "relationship_presentations": [
+            {
+              "body": "Elevens egen lärare är mottagare."
+            }
+          ],
+          "correction_refs": [],
+          "warning_state": "none",
+          "presentation": {
+            "body": "Här visas textfria fakta efter utfärdat diplom.",
+            "title": "Praktikens kvalitetsunderlag"
+          },
+          "actions": []
+        },
+        {
+          "quality_ref": "79365ea7-6224-5941-9977-3c7938dd1f10",
+          "credential_ref": "79365ea7-6224-5941-9977-3c7938dd1f10",
+          "booking_refs": [
+            "5a4d4258-233d-5d33-a5a3-3e50e993167b"
+          ],
+          "actor_refs": [
+            "2fd96220-623b-5545-a9f8-fd2b55c707d7",
+            "d8847510-e317-5bc9-93f8-b6f7071e3f71"
+          ],
+          "session_times": [
+            {
+              "starts_at": "2026-11-07T19:04:00.926191+01:00",
+              "ends_at": "2026-11-07T19:34:00.926191+01:00",
+              "schedule_display": "7 november 2026 kl. 19:04 (UTC+01:00) – 19:34 (UTC+01:00)"
+            }
+          ],
+          "own_teacher_recipient": true,
+          "mutual_confirmation": false,
+          "relationship_presentations": [
+            {
+              "body": "Elevens egen lärare är mottagare."
+            }
+          ],
+          "correction_refs": [],
+          "warning_state": "none",
+          "presentation": {
+            "body": "Här visas textfria fakta efter utfärdat diplom.",
+            "title": "Praktikens kvalitetsunderlag"
+          },
+          "actions": []
+        },
+        {
+          "quality_ref": "f5659025-63ce-5ad1-90e5-3d52b3217e2f",
+          "credential_ref": "f5659025-63ce-5ad1-90e5-3d52b3217e2f",
+          "booking_refs": [
+            "c38fa77a-b29c-500e-a618-6bc594ad27e7"
+          ],
+          "actor_refs": [
+            "6953f82e-94c9-5b01-b4b7-1cd56fe961a5",
+            "9482e4a7-2410-5158-8c21-925b6e2b97cd"
+          ],
+          "session_times": [
+            {
+              "starts_at": "2026-11-07T19:04:00.968206+01:00",
+              "ends_at": "2026-11-07T19:34:00.968206+01:00",
+              "schedule_display": "7 november 2026 kl. 19:04 (UTC+01:00) – 19:34 (UTC+01:00)"
+            }
+          ],
+          "own_teacher_recipient": true,
+          "mutual_confirmation": false,
+          "relationship_presentations": [
+            {
+              "body": "Elevens egen lärare är mottagare."
+            }
+          ],
+          "correction_refs": [],
+          "warning_state": "none",
+          "presentation": {
+            "body": "Här visas textfria fakta efter utfärdat diplom.",
+            "title": "Praktikens kvalitetsunderlag"
+          },
+          "actions": []
+        },
+        {
+          "quality_ref": "bdec7e4f-4e54-5563-b370-bd39c50b8c85",
+          "credential_ref": "bdec7e4f-4e54-5563-b370-bd39c50b8c85",
+          "booking_refs": [
+            "9f0523ad-0b77-568c-926a-ba0dd80defa4"
+          ],
+          "actor_refs": [
+            "5ef4b810-de68-534a-8cef-0fd802e456fb",
+            "bafcd3ab-f232-5ea4-916c-14d468dd3b0b"
+          ],
+          "session_times": [
+            {
+              "starts_at": "2026-11-07T19:04:01.010573+01:00",
+              "ends_at": "2026-11-07T19:34:01.010573+01:00",
+              "schedule_display": "7 november 2026 kl. 19:04 (UTC+01:00) – 19:34 (UTC+01:00)"
+            }
+          ],
+          "own_teacher_recipient": true,
+          "mutual_confirmation": false,
+          "relationship_presentations": [
+            {
+              "body": "Elevens egen lärare är mottagare."
+            }
+          ],
+          "correction_refs": [],
+          "warning_state": "none",
+          "presentation": {
+            "body": "Här visas textfria fakta efter utfärdat diplom.",
+            "title": "Praktikens kvalitetsunderlag"
+          },
+          "actions": []
+        },
+        {
+          "quality_ref": "3f88c9bb-88c4-5968-a891-0f06c943d886",
+          "credential_ref": "3f88c9bb-88c4-5968-a891-0f06c943d886",
+          "booking_refs": [
+            "d927db22-981b-5bff-bb7d-85ce104fe153"
+          ],
+          "actor_refs": [
+            "93f9a366-ac17-58c6-8090-01e6a72d9133",
+            "0d236647-5954-5ef1-88f6-770f61570d9d"
+          ],
+          "session_times": [
+            {
+              "starts_at": "2026-11-07T19:04:01.052554+01:00",
+              "ends_at": "2026-11-07T19:34:01.052554+01:00",
+              "schedule_display": "7 november 2026 kl. 19:04 (UTC+01:00) – 19:34 (UTC+01:00)"
+            }
+          ],
+          "own_teacher_recipient": true,
+          "mutual_confirmation": false,
+          "relationship_presentations": [
+            {
+              "body": "Elevens egen lärare är mottagare."
+            }
+          ],
+          "correction_refs": [],
+          "warning_state": "none",
+          "presentation": {
+            "body": "Här visas textfria fakta efter utfärdat diplom.",
+            "title": "Praktikens kvalitetsunderlag"
+          },
+          "actions": []
+        },
+        {
+          "quality_ref": "89796858-5972-511a-9a26-afe56c234b0e",
+          "credential_ref": "89796858-5972-511a-9a26-afe56c234b0e",
+          "booking_refs": [
+            "578cba86-1afa-5752-be53-68149060aa48"
+          ],
+          "actor_refs": [
+            "43e14d0a-5cb6-56b8-930f-f8858d038b92",
+            "d363da69-f73b-5f1a-ad81-b0304d753df5"
+          ],
+          "session_times": [
+            {
+              "starts_at": "2026-11-07T19:04:01.094726+01:00",
+              "ends_at": "2026-11-07T19:34:01.094726+01:00",
+              "schedule_display": "7 november 2026 kl. 19:04 (UTC+01:00) – 19:34 (UTC+01:00)"
+            }
+          ],
+          "own_teacher_recipient": true,
+          "mutual_confirmation": false,
+          "relationship_presentations": [
+            {
+              "body": "Elevens egen lärare är mottagare."
+            }
+          ],
+          "correction_refs": [],
+          "warning_state": "none",
+          "presentation": {
+            "body": "Här visas textfria fakta efter utfärdat diplom.",
+            "title": "Praktikens kvalitetsunderlag"
+          },
+          "actions": []
+        },
+        {
+          "quality_ref": "b0eaa695-5aba-5c2d-8df3-43e05f2c5e19",
+          "credential_ref": "b0eaa695-5aba-5c2d-8df3-43e05f2c5e19",
+          "booking_refs": [
+            "ba3388b3-f29f-52b4-bf8d-6776db75a24a"
+          ],
+          "actor_refs": [
+            "b95b105b-006e-5d06-9a3a-48cd88c804bd",
+            "a387ae52-2992-5793-818d-5cc6899ad8a5"
+          ],
+          "session_times": [
+            {
+              "starts_at": "2026-11-07T19:04:01.137329+01:00",
+              "ends_at": "2026-11-07T19:34:01.137329+01:00",
+              "schedule_display": "7 november 2026 kl. 19:04 (UTC+01:00) – 19:34 (UTC+01:00)"
+            }
+          ],
+          "own_teacher_recipient": true,
+          "mutual_confirmation": false,
+          "relationship_presentations": [
+            {
+              "body": "Elevens egen lärare är mottagare."
+            }
+          ],
+          "correction_refs": [],
+          "warning_state": "none",
+          "presentation": {
+            "body": "Här visas textfria fakta efter utfärdat diplom.",
+            "title": "Praktikens kvalitetsunderlag"
+          },
+          "actions": []
+        },
+        {
+          "quality_ref": "4aa51c89-176a-5776-9fa4-79d8073860f4",
+          "credential_ref": "4aa51c89-176a-5776-9fa4-79d8073860f4",
+          "booking_refs": [
+            "6780aeaf-5870-5ab5-a246-2dd789d2e2b8"
+          ],
+          "actor_refs": [
+            "2821d2e5-a2ac-56d9-9346-be49aa9d52d4",
+            "2920eb3d-0e9e-592f-8f94-18c9e95272d3"
+          ],
+          "session_times": [
+            {
+              "starts_at": "2026-11-07T19:04:01.179499+01:00",
+              "ends_at": "2026-11-07T19:34:01.179499+01:00",
+              "schedule_display": "7 november 2026 kl. 19:04 (UTC+01:00) – 19:34 (UTC+01:00)"
+            }
+          ],
+          "own_teacher_recipient": true,
+          "mutual_confirmation": false,
+          "relationship_presentations": [
+            {
+              "body": "Elevens egen lärare är mottagare."
+            }
+          ],
+          "correction_refs": [],
+          "warning_state": "none",
+          "presentation": {
+            "body": "Här visas textfria fakta efter utfärdat diplom.",
+            "title": "Praktikens kvalitetsunderlag"
+          },
+          "actions": []
+        },
+        {
+          "quality_ref": "55191fba-5de0-5060-927e-a4a75657c51e",
+          "credential_ref": "55191fba-5de0-5060-927e-a4a75657c51e",
+          "booking_refs": [
+            "5057e437-afbe-5578-a977-b1a483f87e9c"
+          ],
+          "actor_refs": [
+            "a59b44c1-f721-5bf5-a172-27a575666638",
+            "47013207-1338-5570-9e91-d8f75e30c086"
+          ],
+          "session_times": [
+            {
+              "starts_at": "2026-11-07T19:04:01.223139+01:00",
+              "ends_at": "2026-11-07T19:34:01.223139+01:00",
+              "schedule_display": "7 november 2026 kl. 19:04 (UTC+01:00) – 19:34 (UTC+01:00)"
+            }
+          ],
+          "own_teacher_recipient": true,
+          "mutual_confirmation": false,
+          "relationship_presentations": [
+            {
+              "body": "Elevens egen lärare är mottagare."
+            }
+          ],
+          "correction_refs": [],
+          "warning_state": "none",
+          "presentation": {
+            "body": "Här visas textfria fakta efter utfärdat diplom.",
+            "title": "Praktikens kvalitetsunderlag"
+          },
+          "actions": []
+        },
+        {
+          "quality_ref": "dfd0558b-4916-53f2-aa7c-a2a31d664b34",
+          "credential_ref": "dfd0558b-4916-53f2-aa7c-a2a31d664b34",
+          "booking_refs": [
+            "ae9ccbc6-720f-5fc9-9e7b-0fb9683361a6"
+          ],
+          "actor_refs": [
+            "70e02703-0f92-5701-a9b0-8df417e4568a",
+            "b1f1ecb9-44f8-5714-b524-349ab9b4d566"
+          ],
+          "session_times": [
+            {
+              "starts_at": "2026-11-07T19:04:01.269201+01:00",
+              "ends_at": "2026-11-07T19:34:01.269201+01:00",
+              "schedule_display": "7 november 2026 kl. 19:04 (UTC+01:00) – 19:34 (UTC+01:00)"
+            }
+          ],
+          "own_teacher_recipient": true,
+          "mutual_confirmation": false,
+          "relationship_presentations": [
+            {
+              "body": "Elevens egen lärare är mottagare."
+            }
+          ],
+          "correction_refs": [],
+          "warning_state": "none",
+          "presentation": {
+            "body": "Här visas textfria fakta efter utfärdat diplom.",
+            "title": "Praktikens kvalitetsunderlag"
+          },
+          "actions": []
+        },
+        {
+          "quality_ref": "f52855ba-6cf3-5b37-a6fd-df6fc2906ca5",
+          "credential_ref": "f52855ba-6cf3-5b37-a6fd-df6fc2906ca5",
+          "booking_refs": [
+            "d3fe8cc8-7c69-5760-97b4-83cadb4c7304"
+          ],
+          "actor_refs": [
+            "08706b72-1db8-5fae-a6af-304329ce8df5",
+            "239e8dc0-4ea7-5b9a-a027-822b4ba6e3be"
+          ],
+          "session_times": [
+            {
+              "starts_at": "2026-11-07T19:04:01.314332+01:00",
+              "ends_at": "2026-11-07T19:34:01.314332+01:00",
+              "schedule_display": "7 november 2026 kl. 19:04 (UTC+01:00) – 19:34 (UTC+01:00)"
+            }
+          ],
+          "own_teacher_recipient": true,
+          "mutual_confirmation": false,
+          "relationship_presentations": [
+            {
+              "body": "Elevens egen lärare är mottagare."
+            }
+          ],
+          "correction_refs": [],
+          "warning_state": "none",
+          "presentation": {
+            "body": "Här visas textfria fakta efter utfärdat diplom.",
+            "title": "Praktikens kvalitetsunderlag"
+          },
+          "actions": []
+        },
+        {
+          "quality_ref": "863f5f02-d153-59d0-8169-f109858c9071",
+          "credential_ref": "863f5f02-d153-59d0-8169-f109858c9071",
+          "booking_refs": [
+            "15b867ac-448c-54ef-a6bb-c9551bab2239"
+          ],
+          "actor_refs": [
+            "f2f11e70-b245-58d3-a65c-46f107ea8dbc",
+            "dae40102-65d6-5fec-9b2b-cb8dffec9169"
+          ],
+          "session_times": [
+            {
+              "starts_at": "2026-11-07T19:04:01.357149+01:00",
+              "ends_at": "2026-11-07T19:34:01.357149+01:00",
+              "schedule_display": "7 november 2026 kl. 19:04 (UTC+01:00) – 19:34 (UTC+01:00)"
+            }
+          ],
+          "own_teacher_recipient": true,
+          "mutual_confirmation": false,
+          "relationship_presentations": [
+            {
+              "body": "Elevens egen lärare är mottagare."
+            }
+          ],
+          "correction_refs": [],
+          "warning_state": "none",
+          "presentation": {
+            "body": "Här visas textfria fakta efter utfärdat diplom.",
+            "title": "Praktikens kvalitetsunderlag"
+          },
+          "actions": []
+        },
+        {
+          "quality_ref": "69ef6086-b8aa-51b3-be3d-0b5fb48b6975",
+          "credential_ref": "69ef6086-b8aa-51b3-be3d-0b5fb48b6975",
+          "booking_refs": [
+            "b67c3fbc-1aa2-5c78-80f2-f89583b260f7"
+          ],
+          "actor_refs": [
+            "ad0216d3-c922-50a3-8cfa-3c1bac8aa852",
+            "f9c94399-06ec-5cc2-8e14-a1b78570b8fc"
+          ],
+          "session_times": [
+            {
+              "starts_at": "2026-11-07T19:04:01.402043+01:00",
+              "ends_at": "2026-11-07T19:34:01.402043+01:00",
+              "schedule_display": "7 november 2026 kl. 19:04 (UTC+01:00) – 19:34 (UTC+01:00)"
+            }
+          ],
+          "own_teacher_recipient": true,
+          "mutual_confirmation": false,
+          "relationship_presentations": [
+            {
+              "body": "Elevens egen lärare är mottagare."
+            }
+          ],
+          "correction_refs": [],
+          "warning_state": "none",
+          "presentation": {
+            "body": "Här visas textfria fakta efter utfärdat diplom.",
+            "title": "Praktikens kvalitetsunderlag"
+          },
+          "actions": []
+        },
+        {
+          "quality_ref": "c1b25942-1cba-5081-8abd-5797c7063372",
+          "credential_ref": "c1b25942-1cba-5081-8abd-5797c7063372",
+          "booking_refs": [
+            "35a2c251-a9cb-5650-b44a-fbce3abe4714"
+          ],
+          "actor_refs": [
+            "241a0caf-9079-594c-b0c1-22363ddc98b0",
+            "9bdef8fe-c965-5f88-ad1e-05f0a5566b4e"
+          ],
+          "session_times": [
+            {
+              "starts_at": "2026-11-07T19:04:01.447015+01:00",
+              "ends_at": "2026-11-07T19:34:01.447015+01:00",
+              "schedule_display": "7 november 2026 kl. 19:04 (UTC+01:00) – 19:34 (UTC+01:00)"
+            }
+          ],
+          "own_teacher_recipient": true,
+          "mutual_confirmation": false,
+          "relationship_presentations": [
+            {
+              "body": "Elevens egen lärare är mottagare."
+            }
+          ],
+          "correction_refs": [],
+          "warning_state": "none",
+          "presentation": {
+            "body": "Här visas textfria fakta efter utfärdat diplom.",
+            "title": "Praktikens kvalitetsunderlag"
+          },
+          "actions": []
+        },
+        {
+          "quality_ref": "d0261022-a267-5dbd-bb04-78995b7e0540",
+          "credential_ref": "d0261022-a267-5dbd-bb04-78995b7e0540",
+          "booking_refs": [
+            "a0f1c1be-2353-5044-97b2-7a36595c9f62"
+          ],
+          "actor_refs": [
+            "518e7339-d3c8-547f-bafc-aef1f96f1a52",
+            "e976efc4-16d5-5a36-9db8-c15b113c9824"
+          ],
+          "session_times": [
+            {
+              "starts_at": "2026-11-07T19:04:01.489830+01:00",
+              "ends_at": "2026-11-07T19:34:01.489830+01:00",
+              "schedule_display": "7 november 2026 kl. 19:04 (UTC+01:00) – 19:34 (UTC+01:00)"
+            }
+          ],
+          "own_teacher_recipient": true,
+          "mutual_confirmation": false,
+          "relationship_presentations": [
+            {
+              "body": "Elevens egen lärare är mottagare."
+            }
+          ],
+          "correction_refs": [],
+          "warning_state": "none",
+          "presentation": {
+            "body": "Här visas textfria fakta efter utfärdat diplom.",
+            "title": "Praktikens kvalitetsunderlag"
+          },
+          "actions": []
+        },
+        {
+          "quality_ref": "c11f388c-95be-5323-945e-ba55ec480d19",
+          "credential_ref": "c11f388c-95be-5323-945e-ba55ec480d19",
+          "booking_refs": [
+            "c966cb9e-a614-5110-aa24-861c681000c3"
+          ],
+          "actor_refs": [
+            "a878c077-40db-5dda-a0fb-417b97fe3d35",
+            "19cdb8cb-55ec-52a4-ac13-32077a111660"
+          ],
+          "session_times": [
+            {
+              "starts_at": "2026-11-07T19:04:01.533995+01:00",
+              "ends_at": "2026-11-07T19:34:01.533995+01:00",
+              "schedule_display": "7 november 2026 kl. 19:04 (UTC+01:00) – 19:34 (UTC+01:00)"
+            }
+          ],
+          "own_teacher_recipient": true,
+          "mutual_confirmation": false,
+          "relationship_presentations": [
+            {
+              "body": "Elevens egen lärare är mottagare."
+            }
+          ],
+          "correction_refs": [],
+          "warning_state": "none",
+          "presentation": {
+            "body": "Här visas textfria fakta efter utfärdat diplom.",
+            "title": "Praktikens kvalitetsunderlag"
+          },
+          "actions": []
+        },
+        {
+          "quality_ref": "20f2e385-3905-5e9a-8619-d0e135cbaaf9",
+          "credential_ref": "20f2e385-3905-5e9a-8619-d0e135cbaaf9",
+          "booking_refs": [
+            "03d8081b-713d-5bef-958d-69ca81b79d37"
+          ],
+          "actor_refs": [
+            "3733b430-ba33-537f-a506-d1ef4961d0ef",
+            "c25e5a55-87d5-584a-b320-64bf9e23128a"
+          ],
+          "session_times": [
+            {
+              "starts_at": "2026-11-07T19:04:01.576791+01:00",
+              "ends_at": "2026-11-07T19:34:01.576791+01:00",
+              "schedule_display": "7 november 2026 kl. 19:04 (UTC+01:00) – 19:34 (UTC+01:00)"
+            }
+          ],
+          "own_teacher_recipient": true,
+          "mutual_confirmation": false,
+          "relationship_presentations": [
+            {
+              "body": "Elevens egen lärare är mottagare."
+            }
+          ],
+          "correction_refs": [],
+          "warning_state": "none",
+          "presentation": {
+            "body": "Här visas textfria fakta efter utfärdat diplom.",
+            "title": "Praktikens kvalitetsunderlag"
+          },
+          "actions": []
+        },
+        {
+          "quality_ref": "9712e2cf-189e-5070-a1dc-59ed1a9183fa",
+          "credential_ref": "9712e2cf-189e-5070-a1dc-59ed1a9183fa",
+          "booking_refs": [
+            "a1657240-7ae5-5e74-8f1c-11e18a5b4ffa"
+          ],
+          "actor_refs": [
+            "28a1028a-e2b9-54b9-9907-175bd73532d3",
+            "ed2271a0-39b8-5c00-aa6c-307c13fe0c70"
+          ],
+          "session_times": [
+            {
+              "starts_at": "2026-11-07T19:04:01.618844+01:00",
+              "ends_at": "2026-11-07T19:34:01.618844+01:00",
+              "schedule_display": "7 november 2026 kl. 19:04 (UTC+01:00) – 19:34 (UTC+01:00)"
+            }
+          ],
+          "own_teacher_recipient": true,
+          "mutual_confirmation": false,
+          "relationship_presentations": [
+            {
+              "body": "Elevens egen lärare är mottagare."
+            }
+          ],
+          "correction_refs": [],
+          "warning_state": "none",
+          "presentation": {
+            "body": "Här visas textfria fakta efter utfärdat diplom.",
+            "title": "Praktikens kvalitetsunderlag"
+          },
+          "actions": []
+        },
+        {
+          "quality_ref": "a539fd73-b8a4-5c56-bb87-44c9cb23d77b",
+          "credential_ref": "a539fd73-b8a4-5c56-bb87-44c9cb23d77b",
+          "booking_refs": [
+            "3a772e25-5644-52ae-b744-81d1776f43fc"
+          ],
+          "actor_refs": [
+            "9518d3e3-3937-56c8-8e39-2c985bfd30ff",
+            "bf3b3bd3-61a5-5f60-bb60-958187b047e1"
+          ],
+          "session_times": [
+            {
+              "starts_at": "2026-11-07T19:04:01.661273+01:00",
+              "ends_at": "2026-11-07T19:34:01.661273+01:00",
+              "schedule_display": "7 november 2026 kl. 19:04 (UTC+01:00) – 19:34 (UTC+01:00)"
+            }
+          ],
+          "own_teacher_recipient": true,
+          "mutual_confirmation": false,
+          "relationship_presentations": [
+            {
+              "body": "Elevens egen lärare är mottagare."
+            }
+          ],
+          "correction_refs": [],
+          "warning_state": "none",
+          "presentation": {
+            "body": "Här visas textfria fakta efter utfärdat diplom.",
+            "title": "Praktikens kvalitetsunderlag"
+          },
+          "actions": []
+        },
+        {
+          "quality_ref": "8d4e74c6-a539-5e5f-b709-86f5883f67e0",
+          "credential_ref": "8d4e74c6-a539-5e5f-b709-86f5883f67e0",
+          "booking_refs": [
+            "722d1af0-b3aa-51f3-ac43-53e30e722ccb"
+          ],
+          "actor_refs": [
+            "0d8cf991-2f4f-5672-b169-28906948ca7c",
+            "d9068577-21a8-5af4-8c2f-5996627439dd"
+          ],
+          "session_times": [
+            {
+              "starts_at": "2026-11-07T19:04:01.703261+01:00",
+              "ends_at": "2026-11-07T19:34:01.703261+01:00",
+              "schedule_display": "7 november 2026 kl. 19:04 (UTC+01:00) – 19:34 (UTC+01:00)"
+            }
+          ],
+          "own_teacher_recipient": true,
+          "mutual_confirmation": false,
+          "relationship_presentations": [
+            {
+              "body": "Elevens egen lärare är mottagare."
+            }
+          ],
+          "correction_refs": [],
+          "warning_state": "none",
+          "presentation": {
+            "body": "Här visas textfria fakta efter utfärdat diplom.",
+            "title": "Praktikens kvalitetsunderlag"
+          },
+          "actions": []
+        },
+        {
+          "quality_ref": "02004833-a9eb-5230-8d27-5d4d9dbdcda9",
+          "credential_ref": "02004833-a9eb-5230-8d27-5d4d9dbdcda9",
+          "booking_refs": [
+            "efdbbde6-a248-50c7-a135-57bcd9adfd9f"
+          ],
+          "actor_refs": [
+            "d26617dd-fdf2-5c4b-add7-db05ffefc46e",
+            "3b45ab57-d56f-59ab-aaff-7f373db1a56b"
+          ],
+          "session_times": [
+            {
+              "starts_at": "2026-11-07T19:04:01.745944+01:00",
+              "ends_at": "2026-11-07T19:34:01.745944+01:00",
+              "schedule_display": "7 november 2026 kl. 19:04 (UTC+01:00) – 19:34 (UTC+01:00)"
+            }
+          ],
+          "own_teacher_recipient": true,
+          "mutual_confirmation": false,
+          "relationship_presentations": [
+            {
+              "body": "Elevens egen lärare är mottagare."
+            }
+          ],
+          "correction_refs": [],
+          "warning_state": "none",
+          "presentation": {
+            "body": "Här visas textfria fakta efter utfärdat diplom.",
+            "title": "Praktikens kvalitetsunderlag"
+          },
+          "actions": []
+        },
+        {
+          "quality_ref": "0bfeff02-3cb8-5b54-aedd-4b024af84d90",
+          "credential_ref": "0bfeff02-3cb8-5b54-aedd-4b024af84d90",
+          "booking_refs": [
+            "d62863a9-f39a-52cc-999f-5cc97b664adc"
+          ],
+          "actor_refs": [
+            "a51ea2c8-8bbc-5a33-b0e4-585210f3b7c4",
+            "5ffa750e-07c4-5573-884c-8d6b3bdfa9b3"
+          ],
+          "session_times": [
+            {
+              "starts_at": "2026-11-07T19:04:01.787865+01:00",
+              "ends_at": "2026-11-07T19:34:01.787865+01:00",
+              "schedule_display": "7 november 2026 kl. 19:04 (UTC+01:00) – 19:34 (UTC+01:00)"
+            }
+          ],
+          "own_teacher_recipient": true,
+          "mutual_confirmation": false,
+          "relationship_presentations": [
+            {
+              "body": "Elevens egen lärare är mottagare."
+            }
+          ],
+          "correction_refs": [],
+          "warning_state": "none",
+          "presentation": {
+            "body": "Här visas textfria fakta efter utfärdat diplom.",
+            "title": "Praktikens kvalitetsunderlag"
+          },
+          "actions": []
+        },
+        {
+          "quality_ref": "1d5119bb-bdcc-5b1a-aeba-8a2ecba95fda",
+          "credential_ref": "1d5119bb-bdcc-5b1a-aeba-8a2ecba95fda",
+          "booking_refs": [
+            "ead0e32f-56ac-5ab8-b181-56a234ad3717"
+          ],
+          "actor_refs": [
+            "cd5e704c-0636-5035-9f9e-de63d93213c7",
+            "86f0ce27-059a-5054-aab7-ca29cca4ab02"
+          ],
+          "session_times": [
+            {
+              "starts_at": "2026-11-07T19:04:01.831234+01:00",
+              "ends_at": "2026-11-07T19:34:01.831234+01:00",
+              "schedule_display": "7 november 2026 kl. 19:04 (UTC+01:00) – 19:34 (UTC+01:00)"
+            }
+          ],
+          "own_teacher_recipient": true,
+          "mutual_confirmation": false,
+          "relationship_presentations": [
+            {
+              "body": "Elevens egen lärare är mottagare."
+            }
+          ],
+          "correction_refs": [],
+          "warning_state": "none",
+          "presentation": {
+            "body": "Här visas textfria fakta efter utfärdat diplom.",
+            "title": "Praktikens kvalitetsunderlag"
+          },
+          "actions": []
+        },
+        {
+          "quality_ref": "0eeaac52-99e2-5df9-bbf6-421ffcdcbe1f",
+          "credential_ref": "0eeaac52-99e2-5df9-bbf6-421ffcdcbe1f",
+          "booking_refs": [
+            "acd1316a-6f4f-5c0e-aab8-90ac33774119"
+          ],
+          "actor_refs": [
+            "c571b60c-3dea-5acf-84be-8073874b3631",
+            "301f3614-d990-55fa-bfc9-c39ff5a37f13"
+          ],
+          "session_times": [
+            {
+              "starts_at": "2026-11-07T19:04:01.873385+01:00",
+              "ends_at": "2026-11-07T19:34:01.873385+01:00",
+              "schedule_display": "7 november 2026 kl. 19:04 (UTC+01:00) – 19:34 (UTC+01:00)"
+            }
+          ],
+          "own_teacher_recipient": true,
+          "mutual_confirmation": false,
+          "relationship_presentations": [
+            {
+              "body": "Elevens egen lärare är mottagare."
+            }
+          ],
+          "correction_refs": [],
+          "warning_state": "none",
+          "presentation": {
+            "body": "Här visas textfria fakta efter utfärdat diplom.",
+            "title": "Praktikens kvalitetsunderlag"
+          },
+          "actions": []
+        },
+        {
+          "quality_ref": "0027251f-8b25-59db-a8eb-2580c2e66587",
+          "credential_ref": "0027251f-8b25-59db-a8eb-2580c2e66587",
+          "booking_refs": [
+            "4a1e5497-24ba-5a52-8468-7d1f2bd1a58a"
+          ],
+          "actor_refs": [
+            "7759b9d5-f7f8-5ae2-9de7-e39472da956f",
+            "cd9fa209-8a54-5862-8ef8-6f965d84549d"
+          ],
+          "session_times": [
+            {
+              "starts_at": "2026-11-07T19:04:01.916022+01:00",
+              "ends_at": "2026-11-07T19:34:01.916022+01:00",
+              "schedule_display": "7 november 2026 kl. 19:04 (UTC+01:00) – 19:34 (UTC+01:00)"
+            }
+          ],
+          "own_teacher_recipient": true,
+          "mutual_confirmation": false,
+          "relationship_presentations": [
+            {
+              "body": "Elevens egen lärare är mottagare."
+            }
+          ],
+          "correction_refs": [],
+          "warning_state": "none",
+          "presentation": {
+            "body": "Här visas textfria fakta efter utfärdat diplom.",
+            "title": "Praktikens kvalitetsunderlag"
+          },
+          "actions": []
+        }
+      ],
+      "next_cursor": "cursor-example-2",
+      "list_presentation": {
+        "more_label": "Visa fler"
+      },
+      "presentation": {
+        "body": "Här visas textfria fakta efter utfärdat diplom.",
+        "title": "Praktikens kvalitetsunderlag"
+      }
+    },
+    "text_bundles": [
+      {
+        "bundle_id": "practice.operator.v1",
+        "locale": "sv-SE",
+        "version": "2026-10-30.dpp-m01-m03",
+        "texts": {
+          "practice.action.more": "Visa fler",
+          "practice.bootstrap.operator.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+          "practice.bootstrap.operator.loading": "Hämtar underlaget…",
+          "practice.bootstrap.operator.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+          "practice.bootstrap.operator.retry": "Försök igen",
+          "practice.bootstrap.operator.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+          "practice.error.access_denied": "Du har inte behörighet till detta.",
+          "practice.error.not_found": "Det du söker kunde inte hittas.",
+          "practice.error.request_invalid": "Uppgifterna kunde inte läsas. Kontrollera de tillåtna fälten och försök igen.",
+          "practice.quality.body": "Här visas textfria fakta efter utfärdat diplom.",
+          "practice.quality.title": "Praktikens kvalitetsunderlag",
+          "practice.quality.warning": "Ett svar har rättats efter utfärdandet. Diplomets historik är oförändrad.",
+          "practice.relationship.mutual": "Eleverna har bekräftat varandras praktik.",
+          "practice.relationship.own_teacher": "Elevens egen lärare är mottagare."
+        },
+        "hash": "sha256:0c4f05d85893a222dcf300c6a6bc999b1e03c42a8f41e3dff56722da5cf82c6f"
+      }
+    ]
+  },
+  "second": {
+    "data": {
+      "items": [
+        {
+          "quality_ref": "b79bd871-e984-56c3-9674-482544425f88",
+          "credential_ref": "b79bd871-e984-56c3-9674-482544425f88",
+          "booking_refs": [
+            "516cd6cc-5c46-504b-87b2-27b3d77794ff",
+            "d7f90058-ae14-537a-9b6e-1a4d04275cd3",
+            "67763a14-a7a7-5e95-a3aa-d5ed6aa7ad9b"
+          ],
+          "actor_refs": [
+            "7cd3f572-8021-5ee2-82d6-8e5b3b5c5a47",
+            "7d51b806-995d-535f-8992-14ab89cca3b9",
+            "758aeae7-78f4-5354-87a6-d26b4fd03e6f",
+            "b10db029-4b3a-5650-a923-b3f360316dbf"
+          ],
+          "session_times": [
+            {
+              "starts_at": "2026-11-07T13:04:01.998978+01:00",
+              "ends_at": "2026-11-07T13:34:01.998978+01:00",
+              "schedule_display": "7 november 2026 kl. 13:04 (UTC+01:00) – 13:34 (UTC+01:00)"
+            },
+            {
+              "starts_at": "2026-11-07T15:04:01.985577+01:00",
+              "ends_at": "2026-11-07T15:34:01.985577+01:00",
+              "schedule_display": "7 november 2026 kl. 15:04 (UTC+01:00) – 15:34 (UTC+01:00)"
+            },
+            {
+              "starts_at": "2026-11-07T19:04:01.972111+01:00",
+              "ends_at": "2026-11-07T19:34:01.972111+01:00",
+              "schedule_display": "7 november 2026 kl. 19:04 (UTC+01:00) – 19:34 (UTC+01:00)"
+            }
+          ],
+          "own_teacher_recipient": false,
+          "mutual_confirmation": false,
+          "relationship_presentations": [],
+          "correction_refs": [
+            "0146479c-13b6-542e-b138-f7dd3f81651e"
+          ],
+          "warning_state": "correction_after_issue",
+          "presentation": {
+            "body": "Ett svar har rättats efter utfärdandet. Diplomets historik är oförändrad.",
+            "title": "Praktikens kvalitetsunderlag"
+          },
+          "actions": []
+        }
+      ],
+      "next_cursor": null,
+      "list_presentation": null,
+      "presentation": {
+        "body": "Här visas textfria fakta efter utfärdat diplom.",
+        "title": "Praktikens kvalitetsunderlag"
+      }
+    },
+    "text_bundles": [
+      {
+        "bundle_id": "practice.operator.v1",
+        "locale": "sv-SE",
+        "version": "2026-10-30.dpp-m01-m03",
+        "texts": {
+          "practice.action.more": "Visa fler",
+          "practice.bootstrap.operator.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+          "practice.bootstrap.operator.loading": "Hämtar underlaget…",
+          "practice.bootstrap.operator.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+          "practice.bootstrap.operator.retry": "Försök igen",
+          "practice.bootstrap.operator.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+          "practice.error.access_denied": "Du har inte behörighet till detta.",
+          "practice.error.not_found": "Det du söker kunde inte hittas.",
+          "practice.error.request_invalid": "Uppgifterna kunde inte läsas. Kontrollera de tillåtna fälten och försök igen.",
+          "practice.quality.body": "Här visas textfria fakta efter utfärdat diplom.",
+          "practice.quality.title": "Praktikens kvalitetsunderlag",
+          "practice.quality.warning": "Ett svar har rättats efter utfärdandet. Diplomets historik är oförändrad.",
+          "practice.relationship.mutual": "Eleverna har bekräftat varandras praktik.",
+          "practice.relationship.own_teacher": "Elevens egen lärare är mottagare."
+        },
+        "hash": "sha256:0c4f05d85893a222dcf300c6a6bc999b1e03c42a8f41e3dff56722da5cf82c6f"
+      }
+    ]
+  },
+  "bootstrap": {
+    "bundle_id": "practice.presentation.v1",
+    "locale": "sv-SE",
+    "version": "2026-10-30.dpp-m01-m03",
+    "texts": {
+      "practice.bootstrap.material.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+      "practice.bootstrap.material.loading": "Hämtar underlaget…",
+      "practice.bootstrap.material.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+      "practice.bootstrap.material.retry": "Försök igen",
+      "practice.bootstrap.material.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+      "practice.bootstrap.member.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+      "practice.bootstrap.member.loading": "Hämtar underlaget…",
+      "practice.bootstrap.member.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+      "practice.bootstrap.member.retry": "Försök igen",
+      "practice.bootstrap.member.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+      "practice.bootstrap.operator.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+      "practice.bootstrap.operator.loading": "Hämtar underlaget…",
+      "practice.bootstrap.operator.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+      "practice.bootstrap.operator.retry": "Försök igen",
+      "practice.bootstrap.operator.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+      "practice.bootstrap.recipient.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+      "practice.bootstrap.recipient.loading": "Hämtar underlaget…",
+      "practice.bootstrap.recipient.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+      "practice.bootstrap.recipient.retry": "Försök igen",
+      "practice.bootstrap.recipient.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+      "practice.bootstrap.studio.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+      "practice.bootstrap.studio.loading": "Hämtar underlaget…",
+      "practice.bootstrap.studio.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+      "practice.bootstrap.studio.retry": "Försök igen",
+      "practice.bootstrap.studio.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen."
+    },
+    "hash": "sha256:90ac13d982c43428ea213b52515fdc7e1c0539fe7ad755d15275cdb9faa9e27a"
+  },
+  "denied": {
+    "detail": {
+      "code": "practice_access_denied",
+      "facts": {},
+      "message": "Du har inte behörighet till detta."
+    }
+  },
+  "missing": {
+    "detail": {
+      "code": "practice_not_found",
+      "facts": {},
+      "message": "Det du söker kunde inte hittas."
+    }
+  }
+}

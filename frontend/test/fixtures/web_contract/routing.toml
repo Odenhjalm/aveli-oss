@@ -1,0 +1,33 @@
+# Test routing profile. No hosting or real service settings.
+[build.environment]
+FLUTTER_AVELI_PURCHASES_ENABLED = "true"
+FLUTTER_AVELI_LIVE_CLASSROOM_RUNTIME_ENABLED = "true"
+SUBSCRIPTIONS_ENABLED = "true"
+
+[[edge_functions]]
+function = "anonymous-consent-counter"
+path = "/_aveli/consent-count"
+
+[[edge_functions]]
+function = "anonymous-consent-counter-read"
+path = "/_aveli/consent-summary"
+
+[[edge_functions]]
+function = "arrival-counter-read"
+path = "/_aveli/arrivals"
+
+[[edge_functions]]
+function = "arrival-counter"
+path = "/*"
+excludedPath = ["/assets/*", "/api/*", "/_aveli/*", "/_headers", "/_redirects"]
+excludedPattern = '/(.*\..*)'
+
+[[redirects]]
+from = "/*"
+to = "/index.html"
+status = 200
+
+[[headers]]
+for = "/index.html"
+[headers.values]
+Cache-Control = "no-cache, no-store, must-revalidate"

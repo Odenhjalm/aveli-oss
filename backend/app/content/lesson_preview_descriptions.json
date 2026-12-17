@@ -1,0 +1,11 @@
+{
+  "schema_version": "lesson_preview_descriptions_v1",
+  "entries": [
+    {
+      "lesson_id": "00000000-0000-4000-8000-000000000311",
+      "lesson_title": "Example lesson",
+      "source_hash": "2795033c75e8acbfcdc64db19d5b1107",
+      "description": "A demonstration lesson with a synthetic source and a public preview."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+create table app.baseline_v2_cutover_runs (
+    id uuid primary key default gen_random_uuid(),
+    recorded_at timestamptz not null default now(),
+    promotion_action text not null,
+    current_slot integer not null,
+    artifact_slot integer not null,
+    target_slot integer not null,
+    target_last_slot text not null,
+    applied_slots jsonb not null,
+    pre_state_hash text not null,
+    pre_counts jsonb not null,
+    post_state_hash text not null,
+    post_counts jsonb not null,
+    existing_table_row_counts_unchanged boolean not null,
+    changed_existing_tables jsonb not null,
+    allowed_existing_table_row_count_changes jsonb not null,
+    dropped_existing_tables jsonb not null,
+    new_tables jsonb not null,
+    new_table_counts jsonb not null
+);

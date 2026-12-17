@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <title>Kvartalsavstämning · Aveli</title>
+    <style>
+:root {
+  color-scheme: light;
+  --ink: #16283d;
+  --muted: #46556c;
+  --line: rgba(67, 91, 122, .21);
+  --action: linear-gradient(107deg, #0b737a 0%, #365f92 48%, #71409b 100%);
+  --glass: linear-gradient(130deg, rgba(255,254,248,.87), rgba(252,253,250,.71));
+  --shadow: inset 0 1px 0 #ffffffec, 0 14px 44px -24px #40545043;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; color: var(--ink); font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background-color: #f7f7f1;
+}
+body::before {
+  content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  background:
+    radial-gradient(ellipse at 0% 22%, #e4edeb 0%, transparent 48%),
+    radial-gradient(ellipse at 86% 4%, #fffdf5 0%, transparent 57%),
+    linear-gradient(145deg, #f9f8f0 12%, #f7f7f1 58%, #e5ebea);
+}
+main { max-width: 78rem; margin: 0 auto; padding: clamp(1rem, 4vw, 3.25rem); }
+header, .panel {
+  border: 1px solid #ffffffc9; border-radius: 1.45rem;
+  background: var(--glass); box-shadow: var(--shadow);
+  -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px);
+}
+header { position: relative; isolation: isolate; overflow: hidden; padding: clamp(1.35rem, 3.5vw, 3rem); margin-bottom: 1.15rem; }
+header::before {
+  content: ""; position: absolute; inset: 0; z-index: -1;
+  background: linear-gradient(110deg, #ffffff60 12%, transparent 54%, #c4d6d14d);
+}
+header img { position: absolute; right: 4%; top: 50%; transform: translateY(-50%); width: clamp(9rem,18vw,14rem); height: auto; pointer-events: none; z-index: -1; }
+.brand { display: flex; align-items: center; gap: .8rem; margin: 0 0 1.2rem; color: var(--muted); font-size: .88rem; }
+.brand strong { font-size: 1.15rem; color: var(--ink); letter-spacing: .02em; }
+.brand span { border-inline-start: 1px solid #8293a4; padding-inline-start: .8rem; }
+h1,h2,h3,p { margin: 0 0 .55rem; }
+h1 { font-size: clamp(1.75rem,4.2vw,3.45rem); line-height: 1.09; letter-spacing: -.046em; }
+header > p { margin: .6rem 0 0; }
+h2 { font-size: 1.45rem; line-height: 1.24; letter-spacing: -.025em; }
+h3 { font-size: 1.06rem; }
+small,.muted { color: var(--muted); }
+.period { display: flex; align-items: center; flex-wrap: wrap; gap: .7rem; margin-top: 1.4rem; }
+.period label { font-size: .94rem; font-weight: 600; }
+.select-wrap { position: relative; }
+.select-wrap::after { content: ""; position: absolute; pointer-events: none; right: 1rem; top: 43%; width: .5rem; height: .5rem; border: solid white; border-width: 0 2px 2px 0; transform: rotate(45deg); }
+select, button, summary {
+  font: inherit; color: #fff; background: var(--action); border: 1px solid #ffffff73;
+  border-radius: .85rem; cursor: pointer; box-shadow: inset 0 1px 0 #ffffff30, 0 3px 8px #35457622;
+}
+select { appearance: none; padding: .58rem 2.7rem .58rem 1rem; min-height: 44px; font-weight: 650; }
+option { background: #fff; color: var(--ink); }
+button:focus-visible,select:focus-visible,summary:focus-visible { outline: 3px solid #293d6d; outline-offset: 3px; }
+@media (hover: hover) { :is(button,select,summary):hover { filter: brightness(.94); } }
+.layout { display: grid; grid-template-columns: minmax(13rem,.9fr) minmax(0,2.4fr); gap: 1.15rem; align-items: start; }
+.panel { padding: clamp(1rem,2.5vw,1.9rem); }
+#choices { display: grid; gap: .6rem; margin-top: .95rem; }
+#choices button { position: relative; display: grid; gap: .12rem; text-align: left; padding: .75rem 2.5rem .75rem 1rem; }
+#choices button small { color: white; }
+#choices button[aria-pressed=true] { box-shadow: inset 0 0 0 2px white, 0 0 0 1px #345175; }
+#choices button[aria-pressed=true]::after { content: ""; width: .42rem; height: .78rem; border: solid #fff; border-width: 0 2px 2px 0; transform: rotate(45deg); position: absolute; right: 1rem; top: 35%; }
+#seller { margin-bottom: .8rem; }
+.parties { display: grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr)); gap:.65rem; margin-bottom:1.4rem; }
+.party { display:flex; align-items:center; gap:.8rem; text-align:left; color:var(--ink); background:var(--glass); border:1px solid var(--line); padding:.65rem .85rem; }
+.party img, #profile-photo { border-radius:50%; object-fit:cover; border:2px solid white; }
+.party small,.party strong,.trail small { display:block; }
+.party small,.eyebrow { color:var(--muted); }
+.party::after { content:"›"; margin-left:auto; font-size:1.4rem; }
+dialog { width:min(30rem,calc(100% - 2rem)); max-height:85vh; overflow:auto; border:1px solid white; border-radius:1.5rem; padding:1.5rem; background:#fafaf4; color:var(--ink); box-shadow:0 20px 70px #263c4640; }
+dialog::backdrop { background:#1b303464; }
+.profile-head { display:flex; align-items:center; gap:1rem; padding:1rem 0; }
+.trail { display:grid; gap:.55rem; padding:0; list-style:none; }
+.trail button { width:100%; padding:.6rem .8rem; text-align:left; }
+.trail small { color:white; } #close-profile { padding:.45rem .9rem; }
+
+#metrics { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .65rem; margin: .75rem 0; }
+.metric { border: 1px solid #ffffffcf; background: linear-gradient(135deg,#ffffffbf,#e3edeb8c); padding: 1rem; border-radius: 1rem; }
+.metric:nth-child(even) { background: linear-gradient(135deg,#ffffffc7,#eeeee2a1); }
+.metric span,.metric strong { display: block; }
+.metric span { color: var(--muted); font-size: .9rem; }
+.metric strong { font-size: clamp(1.35rem,2.2vw,1.85rem); font-variant-numeric: tabular-nums; letter-spacing: -.035em; }
+#impact { border-inline-start: 3px solid #59829f; padding: .4rem .8rem; margin: 1rem 0; }
+#comparison { margin: 1.5rem 0; }
+#report { margin: 1rem 0; }
+.compare-row { display: grid; grid-template-columns: repeat(auto-fit,minmax(8rem,1fr)); gap: .25rem .7rem; border-top: 1px solid var(--line); padding: .65rem 0; font-size: .94rem; }
+.compare-row strong { grid-column: 1/-1; }
+ol { list-style: none; margin: 0; padding: 0; }
+.event { position: relative; padding: .65rem 0 1.15rem 1.4rem; display: grid; grid-template-columns: minmax(0,1fr) auto; gap: .1rem .65rem; }
+.event::before { content: ""; position: absolute; left: .27rem; top: 1.1rem; bottom: -1.1rem; border-left: 1px solid #8fa6b7; }
+.event:last-child::before { display: none; }
+.event::after { content: ""; position: absolute; top: 1.08rem; left: 0; width: .6rem; height: .6rem; border-radius: 50%; background: var(--action); }
+.event small,.event p,details { grid-column: 1/-1; }
+.event p { margin: .2rem 0; color: var(--muted); }
+.amount { white-space: nowrap; font-weight: 700; font-variant-numeric: tabular-nums; }
+details { margin-top: .3rem; }
+summary { display: list-item; width: fit-content; padding: .43rem .85rem; font-size: .9rem; font-weight: 600; }
+details[open] > span { display: block; margin-top: .5rem; color: var(--ink); }
+[hidden] { display: none !important; }
+@media(max-width: 700px) {
+  .layout { grid-template-columns: 1fr; }
+  header img { width: 5rem; top: .6rem; right: .5rem; transform: none; opacity: .24; }
+  .brand { margin-right: 2.6rem; }
+  .metric { padding: .72rem; }
+}
+@media(forced-colors: active) {
+  body::before, header img { display: none; }
+  button,select,summary { border: 1px solid ButtonText; }
+  #choices button[aria-pressed=true] { outline: 2px solid Highlight; }
+}
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <img src="data:image/png;base64,{{ mark }}" alt="" width="200" height="200" />
+        <div class="brand"><strong>Aveli</strong><span>Övning med påhittade bokningar</span></div>
+      <h1>Kvartalsavstämning</h1>
+      <p>Välj en period och en bokning för att följa pengarna.</p>
+      <div class="period">
+        <label for="quarter">Period för {{ year }}</label>
+        <span class="select-wrap"><select id="quarter">
+          <option value="1">Januari–mars</option>
+          <option value="2">April–juni</option>
+          <option value="3">Juli–september</option>
+          <option value="4">Oktober–december</option>
+        </select></span>
+      </div>
+      </header>
+      <noscript
+        >Slå på JavaScript i webbläsaren för att se bokningarna.</noscript
+      >
+      <div class="layout">
+        <section class="panel" aria-labelledby="bookings-title">
+          <h2 id="bookings-title">Bokningar</h2>
+          <p id="count" aria-live="polite" class="muted"></p>
+          <div id="choices"></div>
+        </section>
+        <section class="panel" id="detail" aria-labelledby="title">
+          <h2 id="title" tabindex="-1"></h2>
+          <p id="seller" class="muted"></p>
+          <div class="parties" id="parties" aria-label="Konton i bokningen"></div>
+          <h3>Pengar under vald period</h3>
+          <div id="metrics"></div>
+          <p id="impact"></p>
+          <section id="comparison" hidden>
+            <h3>Jämför med årsuppgiften</h3>
+            <p>
+              Här jämför du den intjänade ersättningen före återgången.
+              Kontrollera om bankutbetalningen räknades som ett nytt tillfälle.
+            </p>
+            <div id="report"></div>
+            <p class="muted">
+              Återbetalningen och återtaget visas separat i tidslinjen nedan.
+            </p>
+          </section>
+          <h3>Hela bokningens händelser</h3>
+          <p class="muted">
+            Datumen visar när varje steg inträffade. Öppna underlaget för att se
+            vad händelsen hör till.
+          </p>
+          <ol id="events"></ol>
+        </section>
+      </div>
+    </main>
+    <dialog id="account" aria-labelledby="profile-name">
+      <button id="close-profile" type="button" autofocus>Stäng profil</button>
+      <div class="profile-head"><img id="profile-photo" width="76" height="76" alt="">
+        <div><small class="eyebrow" id="profile-role"></small><h2 id="profile-name"></h2></div></div>
+      <p id="profile-bio"></p><p class="muted" id="profile-id"></p>
+      <h3>Bokningar under 2026</h3><p class="muted">Välj en bokning för att följa pengarna.</p>
+      <ul class="trail" id="profile-bookings"></ul>
+    </dialog>
+    <script id="accounts" type="application/json">{{ accounts|tojson }}</script>
+    <script id="data" type="application/json">
+      {{ bookings|tojson }}
+    </script>
+    <script>
+      "use strict";
+      const bookings = JSON.parse(document.querySelector("#data").textContent);
+      const year = {{ year|tojson }};
+      const period = document.querySelector("#quarter");
+      const kr = (n) => n.toLocaleString("sv-SE") + " kr";
+      const quarter = (date) => Math.ceil(Number(date.slice(5, 7)) / 3);
+      const currency = {
+        Köparbetalning: ["Köparen betalade", "Pengarna kom in för bokningen."],
+        "Tillgodoräknad säljarersättning": [
+          "Säljaren tjänade in sin andel",
+          "Ersättningen hör till kvartalet då säljaren fick rätt till den.",
+        ],
+        "Uttagen provision": [
+          "Aveli tog ut sin avgift",
+          "Avgiften är den del av betalningen som tillfaller Aveli.",
+        ],
+        Bankutbetalning: [
+          "Utbetalt till säljaren",
+          "Pengarna flyttades till säljarens bank. Samma ersättning räknas bara en gång.",
+        ],
+        "Verifierad full retur till köparen": [
+          "Köparen fick pengarna tillbaka",
+          "Hela köparens betalning återbetalades.",
+        ],
+        "Säljarens hela ersättningsrätt upphör": [
+          "Säljarens ersättning togs tillbaka i avräkningen",
+          "Rättelsen gäller den ursprungliga ersättningen.",
+        ],
+        "Hela provisionen krediteras": [
+          "Avelis avgift återfördes",
+          "Hela den tidigare avgiften krediterades.",
+        ],
+        "Misslyckat återtag, öppen fordran": [
+          "Återtaget från säljaren väntade",
+          "Aveli hade fortfarande pengar att få tillbaka.",
+        ],
+        "Verifierad återvinning av fordran": [
+          "Återtaget från säljaren blev klart",
+          "Pengarna kom tillbaka till Aveli.",
+        ],
+      };
+      function el(tag, text, cls) {
+        const e = document.createElement(tag);
+        e.textContent = text;
+        if (cls) e.className = cls;
+        return e;
+      }
+      const $ = (id) => document.getElementById(id);
+      function inPeriod(e) {
+        return (
+          Number(e.datum.slice(0, 4)) === year &&
+          quarter(e.datum) === Number(period.value)
+        );
+      }
+      function sum(events, type) {
+        return events
+          .filter((e) => e.typ === type)
+          .reduce((a, e) => a + e.belopp, 0);
+      }
+      const accounts = JSON.parse($("accounts").textContent);
+      const portrait = a => "data:image/jpeg;base64," + a.portrait;
+      function openProfile(a, current) {
+        $("profile-name").textContent = a.name;
+        $("profile-role").textContent = "Övningskonto · " + (current.kopare === a.ref ? "Köpare" : "Säljare") + " i " + current.bokning;
+        $("profile-photo").src = portrait(a);
+        $("profile-id").textContent = "Kontoreferens: " + a.ref;
+        $("profile-bio").textContent = a.bio;
+        const rows = bookings.filter(b => b.kopare === a.ref || b.saljare === a.ref);
+        $("profile-bookings").replaceChildren(...rows.map(b => {
+          const item = el("li", "");
+          const first = b.handelser.find(e => e.typ === "Köparbetalning");
+          const link = el("button", "Bokning " + b.bokning + " · " + b.tjanst);
+          link.type = "button";
+          link.append(el("small", (b.kopare === a.ref ? "Köpare" : "Säljare") +
+            (first ? " · " + first.datum + " · " + kr(first.belopp) : "")));
+          link.onclick = () => {
+            $("account").close();
+            if (!b.handelser.some(inPeriod)) period.value = String(quarter((first || b.handelser[0]).datum));
+            selected = b.bokning;
+            draw();
+            $("title").focus();
+          };
+          item.append(link);
+          return item;
+        }));
+        $("account").showModal();
+      }
+      $("close-profile").onclick = () => $("account").close();
+      function party(role, a, booking) {
+        const btn = el("button", "", "party"); btn.type = "button";
+        btn.setAttribute("aria-label", "Visa " + (role === "Köpare" ? "köparens" : "säljarens") + " profil: " + a.name);
+        const img = el("img", ""); img.width=52; img.height=52; img.alt=""; img.src=portrait(a);
+        const label = el("span", "");
+        label.append(el("small", role), el("strong", a.name));
+        btn.append(img, label);
+        btn.onclick = () => openProfile(a, booking);
+        return btn;
+      }
+      function drawDetail(booking) {
+        $("title").textContent = "Bokning " + booking.bokning;
+        $("seller").textContent = booking.tjanst || "Säljare " + booking.saljare;
+        $("parties").replaceChildren(...(booking.kopare ? [
+          party("Köpare", accounts[booking.kopare], booking),
+          party("Säljare", accounts[booking.saljare], booking)
+        ] : []));
+        const all = [...booking.handelser].sort((a, b) =>
+          a.datum.localeCompare(b.datum)
+        );
+        const chosen = all.filter(inPeriod);
+        const stats = [
+          ["Betalat av köparen", sum(chosen, "Köparbetalning")],
+          [
+            "Avelis avgift efter krediteringar",
+            sum(chosen, "Uttagen provision") -
+              sum(chosen, "Hela provisionen krediteras"),
+          ],
+          ["Utbetalt till säljarens bank", sum(chosen, "Bankutbetalning")],
+          [
+            "Återbetalat till köparen",
+            sum(chosen, "Verifierad full retur till köparen"),
+          ],
+        ];
+        $("metrics").replaceChildren(
+          ...stats.map(([label, amount]) => {
+            const box = el("div", "", "metric");
+            box.append(el("span", label), el("strong", kr(amount)));
+            return box;
+          })
+        );
+        const entries = chosen.filter(
+          (e) => e.typ === "Tillgodoräknad säljarersättning"
+        );
+        const count = entries.reduce((n, e) => n + e.antal, 0);
+        const lines = [
+          "Ny säljarersättning i perioden: " +
+            kr(sum(entries, "Tillgodoräknad säljarersättning")) +
+            " (" +
+            count +
+            " " +
+            (count === 1 ? "tillfälle" : "tillfällen") +
+            ").",
+        ];
+        if (chosen.some((e) => e.typ === "Bankutbetalning"))
+          lines.push("Bankutbetalningen avser redan intjänade pengar.");
+        if (
+          chosen.some((e) => e.typ === "Säljarens hela ersättningsrätt upphör")
+        )
+          lines.push(
+            "Rättelsen gäller ersättningen från den ursprungliga bokningen."
+          );
+        if (!all.some((e) => e.typ === "Bankutbetalning"))
+          lines.push(
+            "Ingen bankutbetalning finns registrerad för bokningen ännu."
+          );
+        if (chosen.some((e) => e.typ === "Hela provisionen krediteras"))
+          lines.push(
+            "Minusbeloppet för avgiften visar vad Aveli lämnade tillbaka."
+          );
+        $("impact").textContent = lines.join(" ");
+        $("comparison").hidden = !booking.rapport;
+        $("report").replaceChildren();
+        if (booking.rapport) {
+          const i = Number(period.value) - 1;
+          const source = [
+            sum(entries, "Tillgodoräknad säljarersättning"),
+            count,
+            sum(chosen, "Uttagen provision"),
+            entries.reduce((n, e) => n + e.innehallen_skatt, 0),
+          ];
+          const labels = [
+            "Ersättning",
+            "Antal tillfällen",
+            "Avgift",
+            "Innehållen skatt",
+          ];
+          const before = booking.rapport.before[i],
+            corrected = booking.rapport.corrected[i];
+          labels.forEach((label, k) => {
+            const format = (n) => (k === 1 ? String(n) : kr(n));
+            const box = el("div", "", "compare-row");
+            box.append(el("strong", label));
+            for (const [caption, value] of [
+              ["Enligt bokningen", source[k]],
+              ["Före rättelsen", before[k]],
+              ["I rättad fil", corrected[k]],
+            ]) {
+              box.append(el("span", caption + ": " + format(value)));
+            }
+            $("report").append(box);
+          });
+        }
+        const fmt = new Intl.DateTimeFormat("sv-SE", {
+          day: "numeric",
+          month: "long",
+          year: "numeric",
+          timeZone: "UTC",
+        });
+        $("events").replaceChildren(
+          ...all.map((e) => {
+            const row = el("li", "", "event"),
+              [label, explanation] = currency[e.typ];
+            row.append(
+              el(
+                "small",
+                fmt.format(new Date(e.datum + "T12:00:00Z")) +
+                  " · " +
+                  (inPeriod(e) ? "Vald period" : "Annan period")
+              ),
+              el("strong", label),
+              el("span", kr(e.belopp), "amount"),
+              el("p", explanation)
+            );
+            const source = el("details", "");
+            source.append(
+              el("summary", "Visa underlag"),
+              el(
+                "span",
+                "Underlag " +
+                  e.ref +
+                  (e.ursprung ? " · Hör till " + e.ursprung : "")
+              )
+            );
+            row.append(source);
+            return row;
+          })
+        );
+      }
+      let selected;
+      function draw() {
+        const visible = bookings.filter((b) => b.handelser.some(inPeriod));
+        if (!visible.some((b) => b.bokning === selected))
+          selected = visible[0]?.bokning;
+        $("count").textContent = visible.length
+          ? visible.length +
+            " " +
+            (visible.length === 1 ? "bokning" : "bokningar") +
+            " med händelser"
+          : "Inga bokningar har händelser under perioden.";
+        $("choices").replaceChildren(
+          ...visible.map((b) => {
+            const button = el("button", "");
+            button.type = "button";
+            button.setAttribute("aria-pressed", String(selected === b.bokning));
+            button.append(
+              el("strong", "Bokning " + b.bokning),
+              el("small", b.tjanst || "Säljare " + b.saljare)
+            );
+            button.onclick = () => {
+              selected = b.bokning;
+              for (const item of $("choices").children)
+                item.setAttribute("aria-pressed", String(item === button));
+              drawDetail(b);
+            };
+            return button;
+          })
+        );
+        $("detail").hidden = !visible.length;
+        if (visible.length)
+          drawDetail(visible.find((b) => b.bokning === selected));
+      }
+      period.addEventListener("change", draw);
+      draw();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,231 @@
+{
+  "member_bundle": {
+    "bundle_id": "connect.member.v1",
+    "locale": "sv-SE",
+    "version": "2026-11-02.dpp-p04",
+    "hash": "sha256:synthetic",
+    "texts": {
+      "connect.step.title": "Ditt konto hos Stripe",
+      "connect.step.observed_label": "Status hämtad",
+      "connect.status.creating.body": "Ditt konto hos Stripe skapas. Praktik och diplom påverkas inte.",
+      "connect.status.web_only.body": "Fortsätt med ditt konto hos Stripe på Avelis vanliga webbsida.",
+      "connect.action.open_onboarding": "Fortsätt till Stripe",
+      "connect.action.refresh": "Hämta status",
+      "connect.action.read_command": "Hämta registrerat utfall",
+      "connect.error.processing_unavailable": "Det går inte att bekräfta om begäran registrerades. Hämta det registrerade utfallet eller skicka samma begäran igen.",
+      "connect.bootstrap.member.loading": "Hämtar underlaget…",
+      "connect.bootstrap.member.load_failed": "Uppgifterna om ditt konto hos Stripe kunde inte hämtas just nu. Praktik och diplom påverkas inte.",
+      "connect.bootstrap.member.retry": "Försök igen",
+      "connect.bootstrap.member.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+      "connect.bootstrap.member.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta."
+    }
+  },
+  "step_onboarding_required": {
+    "status": "onboarding_required",
+    "presentation": {
+      "title": "Ditt konto hos Stripe",
+      "body": null,
+      "pending_text_ids": {
+        "body": "connect.status.onboarding_required.body"
+      }
+    },
+    "observed": {
+      "label": "Status hämtad",
+      "value_display": "2 november 2026 15:40"
+    },
+    "notices": [],
+    "actions": [
+      {
+        "kind": "open_onboarding",
+        "target": {
+          "context": "diploma_view",
+          "context_ref": "c97143f6-581a-5d05-a398-24983023184f"
+        },
+        "presentation": {
+          "label": "Fortsätt till Stripe"
+        }
+      },
+      {
+        "kind": "request_closure",
+        "target": {
+          "context": "diploma_view",
+          "context_ref": "c97143f6-581a-5d05-a398-24983023184f"
+        },
+        "presentation": {
+          "label": null,
+          "confirmation": null,
+          "pending_text_ids": {
+            "label": "connect.action.request_closure",
+            "confirmation": "connect.confirm.request_closure"
+          }
+        }
+      }
+    ]
+  },
+  "step_creating": {
+    "status": "creating",
+    "presentation": {
+      "title": "Ditt konto hos Stripe",
+      "body": "Ditt konto hos Stripe skapas. Praktik och diplom påverkas inte."
+    },
+    "observed": null,
+    "notices": [],
+    "actions": [
+      {
+        "kind": "refresh_status",
+        "target": {},
+        "presentation": {
+          "label": "Hämta status"
+        }
+      }
+    ]
+  },
+  "step_error": {
+    "status": "unknown",
+    "presentation": {
+      "title": "Ditt konto hos Stripe",
+      "body": "Kontostegets status kunde inte fastställas just nu. Praktik och diplom påverkas inte."
+    },
+    "observed": null,
+    "notices": [],
+    "actions": []
+  },
+  "step_closure_requested": {
+    "status": "onboarding_required",
+    "presentation": {
+      "title": "Ditt konto hos Stripe",
+      "body": null,
+      "pending_text_ids": {
+        "body": "connect.status.closure_requested.body"
+      }
+    },
+    "observed": {
+      "label": "Status hämtad",
+      "value_display": "2 november 2026 15:40"
+    },
+    "notices": [
+      {
+        "body": null,
+        "pending_text_ids": {
+          "body": "connect.notice.closure_requested"
+        }
+      }
+    ],
+    "actions": [
+      {
+        "kind": "withdraw_closure_request",
+        "target": {
+          "context": "diploma_view",
+          "context_ref": "c97143f6-581a-5d05-a398-24983023184f"
+        },
+        "presentation": {
+          "label": null,
+          "pending_text_ids": {
+            "label": "connect.action.withdraw_closure_request"
+          }
+        }
+      }
+    ]
+  },
+  "link_issued": {
+    "url": "https://connect.stripe.example/setup/synthetic-once",
+    "presentation": {
+      "body": "Du skickas vidare till Stripe."
+    }
+  },
+  "command_link": {
+    "command_id": "67cf3ceb-a6cc-5745-9581-393b549d9c51",
+    "state": "recorded",
+    "result": {
+      "kind": "link_issued"
+    },
+    "presentation": {
+      "body": "Din begäran är registrerad."
+    }
+  },
+  "operator_bundle": {
+    "bundle_id": "connect.operator.v1",
+    "locale": "sv-SE",
+    "version": "2026-11-02.dpp-p04",
+    "hash": "sha256:synthetic",
+    "texts": {
+      "connect.operator.list.title": "Konton hos Stripe",
+      "connect.operator.list.pending": "Konton som matchar urvalet.",
+      "connect.operator.list.empty": "Inga konton matchar urvalet.",
+      "connect.operator.queue.escalated": "Eskalerade kontoskapanden",
+      "connect.operator.queue.review_due": "Prövningar som väntar",
+      "connect.operator.queue.closure_pending": "Stängningar som väntar",
+      "connect.operator.lookup.label": "Sökning på visningsnamn",
+      "connect.operator.account.title": "Kontot hos Stripe",
+      "connect.operator.action.retain": "Behåll kontot",
+      "connect.operator.action.close": "Besluta om stängning",
+      "connect.action.read_command": "Hämta registrerat utfall",
+      "connect.error.processing_unavailable": "Det går inte att bekräfta om begäran registrerades. Hämta det registrerade utfallet eller skicka samma begäran igen.",
+      "connect.bootstrap.operator.loading": "Hämtar underlaget…",
+      "connect.bootstrap.operator.load_failed": "Kontounderlaget kunde inte hämtas. Försök igen.",
+      "connect.bootstrap.operator.retry": "Försök igen",
+      "connect.bootstrap.operator.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+      "connect.bootstrap.operator.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta."
+    }
+  },
+  "queue": {
+    "presentation": {
+      "title": "Konton hos Stripe",
+      "body": "Konton som matchar urvalet."
+    },
+    "selection_label": "Eskalerade kontoskapanden",
+    "items": [
+      {
+        "subject_ref": "subject-1",
+        "subject_display": "Demo 5c1c6db",
+        "status": "creation_escalated",
+        "status_label": "Kontoskapandet är eskalerat",
+        "dormant": null,
+        "dormancy_label": null
+      }
+    ],
+    "next_cursor": null,
+    "list_presentation": null
+  },
+  "account": {
+    "subject_ref": "subject-1",
+    "revision": "7",
+    "subject_display": "Demo 5c1c6db",
+    "presentation": {
+      "title": "Kontot hos Stripe",
+      "body": "Kontoskapandet är eskalerat"
+    },
+    "status": "creation_escalated",
+    "status_label": "Kontoskapandet är eskalerat",
+    "provider_account": null,
+    "readiness": null,
+    "creation": {
+      "state": "escalated",
+      "label": "Kontoskapande",
+      "value": "Eskalerat"
+    },
+    "dormancy": null,
+    "closure": null,
+    "decisions": [],
+    "decision_block": "none",
+    "decision_block_presentation": null,
+    "actions": [
+      {
+        "kind": "resume_creation",
+        "presentation": {
+          "label": "Återuppta kontoskapandet"
+        }
+      }
+    ]
+  },
+  "receipt": {
+    "decision_ref": "decision-1",
+    "subject_ref": "subject-1",
+    "kind": "creation_resumed",
+    "decided_at": "2026-11-02T15:40:00+00:00",
+    "decided_display": "2 november 2026 15:40",
+    "presentation": {
+      "body": "Arbetet med kontoskapandet har återupptagits."
+    }
+  }
+}

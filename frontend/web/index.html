@@ -1,0 +1,632 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <base href="$FLUTTER_BASE_HREF">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Self-configured learning platform">
+    <meta name="robots" content="noindex">
+    <title>Aveli OSS</title>
+  </head>
+  <body>
+    <noscript>Enable JavaScript to start the Flutter app.</noscript>
+    <script defer src="aveli_livekit_background_blur.js"></script>
+    <script id="aveli-attribution">
+      (function () {
+        'use strict';
+        var key = 'aveli.campaign.v3';
+        var consentVersion = 4;
+        var revocableVersions = [3, consentVersion];
+        var age = 7 * 24 * 60 * 60 * 1000;
+        var active = null;
+        var candidate = null;
+        var tagged = false;
+        try {
+          var query = new URLSearchParams(window.location.search);
+          var hash = window.location.hash || '';
+          if (hash.indexOf('?') >= 0) {
+            new URLSearchParams(hash.slice(hash.indexOf('?') + 1)).forEach(function (v, k) {
+              query.append(k, v);
+            });
+          }
+          var fields = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
+          tagged = fields.some(function (k) { return query.has(k); });
+          if (fields.every(function (k) { return query.getAll(k).length === 1; }) &&
+              query.get('utm_source') === 'meta' && query.get('utm_medium') === 'paid_social' &&
+              fields.slice(2).every(function (k) { return /^[0-9]{5,25}$/.test(query.get(k)); })) {
+            candidate = {campaign_id: query.get('utm_campaign'),
+              adset_id: query.get('utm_term'), ad_id: query.get('utm_content')};
+          }
+        } catch (_) {}
+        function read(versions) {
+          try {
+            var value = JSON.parse(window.sessionStorage.getItem(key));
+            if (value && versions.indexOf(value.consent_version) >= 0 && /^[0-9a-f]{64}$/.test(value.token) &&
+                ['campaign_id', 'adset_id', 'ad_id'].every(function (k) {
+                  return typeof value[k] === 'string' && /^[0-9]{5,25}$/.test(value[k]);
+                }) && value.expires > Date.now() && value.expires <= Date.now() + age) return value;
+          } catch (_) {}
+          return null;
+        }
+        window.__AVELI_ATTRIBUTION = {
+          grant: function () {
+            try {
+              if (active && active.expires <= Date.now()) {
+                active = null; candidate = null; tagged = false;
+              }
+              if (!active) {
+                var saved = read([consentVersion]);
+                if (tagged && !candidate) saved = null;
+                if (candidate && (!saved || ['campaign_id', 'adset_id', 'ad_id'].some(function (k) {
+                  return saved[k] !== candidate[k];
+                }))) {
+                  var bytes = new Uint8Array(32);
+                  window.crypto.getRandomValues(bytes);
+                  saved = Object.assign({}, candidate, {token: Array.from(bytes).map(function (n) {
+                    return n.toString(16).padStart(2, '0');
+                  }).join(''), consent_version: consentVersion, expires: Date.now() + age});
+                }
+                active = saved;
+                try {
+                  if (active) window.sessionStorage.setItem(key, JSON.stringify(active));
+                  else window.sessionStorage.removeItem(key);
+                } catch (_) {} // Memory still works when storage is unavailable.
+              }
+              if (!active) return null;
+              candidate = null; tagged = false;
+              return JSON.stringify({token: active.token, consent_version: consentVersion,
+                campaign_id: active.campaign_id, adset_id: active.adset_id, ad_id: active.ad_id});
+            } catch (_) { return null; }
+          },
+          clear: function () {
+            var value = active || read(revocableVersions);
+            active = null; candidate = null; tagged = false;
+            try { window.sessionStorage.removeItem(key); } catch (_) {}
+            return value ? value.token : null;
+          }
+        };
+      })();
+    </script>
+<script id="aveli-pixel">
+      (function () {
+        'use strict';
+
+        var state = { loaded: false, consumed: false, revoked: false };
+
+        var SENT = 'sent';
+        var HELD = 'held';
+        var DROPPED = 'dropped';
+
+        var DEFERRED_LIMIT = 8;
+        var deferred = [];
+
+        var CHECKOUT_PATHS = ['/checkout/return', '/checkout/cancel', '/success'];
+
+        var TRACKED_ROUTES = [
+          '/',
+          '/landing',
+          '/login',
+          '/signup',
+          '/create-profile',
+          '/welcome',
+          '/membership/tier-election',
+          '/home',
+          '/courses',
+          '/course/:slug',
+          '/offers/:id',
+          '/checkout/web',
+          '/checkout/membership',
+          '/checkout/return',
+          '/checkout/cancel',
+          '/success',
+          '/cancel'
+        ];
+
+
+        /** Longer than any click id Meta has been observed to mint. A value
+         * over this is not processed — it is about to be written into a cookie
+         * and later handed to a server, and neither wants an unbounded one. */
+        var MAX_FBCLID_LENGTH = 512;
+
+        /** Meta's own alphabet for a click id. Anything else is refused rather
+         * than escaped: the value is never decoded (see readQueryParam), so a
+         * character outside this set means the URL is not carrying what this
+         * code thinks it is. */
+        var FBCLID_PATTERN = /^[A-Za-z0-9._-]+$/;
+
+        /** `_fbc` lives as long as Meta's own: 90 days. */
+        var CLICK_ID_MAX_AGE_SECONDS = 90 * 24 * 60 * 60;
+
+        function hashRoutePath(hash) {
+          var route = hash.charAt(0) === '#' ? hash.slice(1) : hash;
+          var qIndex = route.indexOf('?');
+          return qIndex >= 0 ? route.slice(0, qIndex) : route;
+        }
+
+        function isCheckoutPath(path) {
+          return CHECKOUT_PATHS.indexOf(path) >= 0;
+        }
+
+        function routeIsTracked(route) {
+          if (typeof route !== 'string' || route.charAt(0) !== '/') {
+            return false;
+          }
+          var parts = route.split('/');
+          for (var i = 0; i < TRACKED_ROUTES.length; i++) {
+            var expected = TRACKED_ROUTES[i].split('/');
+            if (expected.length !== parts.length) continue;
+            var matches = true;
+            for (var j = 0; j < expected.length; j++) {
+              if (
+                expected[j].charAt(0) === ':'
+                  ? parts[j].length === 0
+                  : expected[j] !== parts[j]
+              ) {
+                matches = false;
+                break;
+              }
+            }
+            if (matches) return true;
+          }
+          return false;
+        }
+
+        function visibleRouteIsTracked() {
+          try {
+            var loc = window.location;
+            if (!routeIsTracked(loc.pathname || '/')) return false;
+            var hash = loc.hash || '';
+            if (hash === '' || hash === '#') return true;
+            return routeIsTracked(hashRoutePath(hash));
+          } catch (_) {
+            return false;
+          }
+        }
+
+        function scrubCheckoutQuery() {
+          try {
+            var loc = window.location;
+            var hash = loc.hash || '';
+            var hashHasQuery = hash.indexOf('?') >= 0;
+            var dirty = hashHasQuery || !!loc.search;
+            if (!dirty) return;
+            if (
+              !isCheckoutPath(hashRoutePath(hash)) &&
+              !isCheckoutPath(loc.pathname)
+            ) {
+              return;
+            }
+            var cleanHash = hashHasQuery
+              ? hash.slice(0, hash.indexOf('?'))
+              : hash;
+            window.history.replaceState(
+              null,
+              document.title,
+              loc.pathname + cleanHash
+            );
+          } catch (_) {}
+        }
+
+        function isTrackingParam(name) {
+          return (
+            name === 'fbclid' || name === 'gclid' || name.indexOf('utm_') === 0
+          );
+        }
+
+        function stripTrackingPairs(query) {
+          if (!query) return { changed: false, rest: '' };
+          var pairs = query.split('&');
+          var kept = [];
+          var changed = false;
+          for (var i = 0; i < pairs.length; i++) {
+            var pair = pairs[i];
+            if (pair.length === 0) continue;
+            var eq = pair.indexOf('=');
+            var name = eq >= 0 ? pair.slice(0, eq) : pair;
+            if (isTrackingParam(name)) {
+              changed = true;
+            } else {
+              kept.push(pair);
+            }
+          }
+          return { changed: changed, rest: kept.join('&') };
+        }
+
+        function scrubTrackingParams() {
+          if (!state.consumed) return;
+          try {
+            var loc = window.location;
+            var search = loc.search || '';
+            var hash = loc.hash || '';
+            var qIndex = hash.indexOf('?');
+            var hashPath = qIndex >= 0 ? hash.slice(0, qIndex) : hash;
+            var hashQuery = qIndex >= 0 ? hash.slice(qIndex + 1) : '';
+            var fromSearch = stripTrackingPairs(
+              search.charAt(0) === '?' ? search.slice(1) : search
+            );
+            var fromHash = stripTrackingPairs(hashQuery);
+            if (!fromSearch.changed && !fromHash.changed) return;
+            var nextSearch = fromSearch.rest ? '?' + fromSearch.rest : '';
+            var nextHash = fromHash.rest
+              ? hashPath + '?' + fromHash.rest
+              : hashPath;
+            window.history.replaceState(
+              null,
+              document.title,
+              loc.pathname + nextSearch + nextHash
+            );
+          } catch (_) {}
+        }
+
+        /** [name]'s raw value in [query], or null. Never decoded, matching
+         * stripTrackingPairs: what Meta put in the URL is what is read. */
+        function readQueryParam(query, name) {
+          if (!query) return null;
+          var pairs = query.split('&');
+          for (var i = 0; i < pairs.length; i++) {
+            var pair = pairs[i];
+            var eq = pair.indexOf('=');
+            if (eq < 0) continue;
+            if (pair.slice(0, eq) !== name) continue;
+            return pair.slice(eq + 1);
+          }
+          return null;
+        }
+
+        /** The click id on the visible URL, or null. Both halves of the URL
+         * are searched because the app runs on the hash strategy: the document
+         * query is where Meta's click lands, the hash query is where the
+         * router's own parameters live, and a campaign link may be written
+         * either way. */
+        function visibleClickId() {
+          var found = null;
+          try {
+            var loc = window.location;
+            var search = loc.search || '';
+            found = readQueryParam(
+              search.charAt(0) === '?' ? search.slice(1) : search,
+              'fbclid'
+            );
+            if (found === null) {
+              var hash = loc.hash || '';
+              var qIndex = hash.indexOf('?');
+              if (qIndex >= 0) {
+                found = readQueryParam(hash.slice(qIndex + 1), 'fbclid');
+              }
+            }
+          } catch (_) {
+            return null;
+          }
+          if (found === null) return null;
+          if (found.length === 0 || found.length > MAX_FBCLID_LENGTH) {
+            return null;
+          }
+          if (!FBCLID_PATTERN.test(found)) return null;
+          return found;
+        }
+
+        /** Where `_fbc` goes, and the index that describes it.
+         *
+         * Meta numbers the index by how many labels the cookie's domain has:
+         * `com` = 0, `studio.example.invalid` = 1, `app.example.invalid` = 2. The domain and the
+         * index therefore have to agree, so both come out of this one function
+         * and can never be set from two different places.
+         *
+         * The domain is the host's last two labels — the registrable domain
+         * for every host Aveli serves (`app.example.invalid`, `studio.example.invalid`), which is
+         * also where fbevents would put it. This is NOT a public-suffix
+         * implementation. On a host where two labels is not the registrable
+         * domain the browser simply refuses the cookie and `_fbc` stays absent
+         * — which is the state production is in today, so the worst this can
+         * do is leave things exactly as it found them. */
+        function clickIdCookieScope() {
+          var host = '';
+          try {
+            host = window.location.hostname || '';
+          } catch (_) {
+            return null;
+          }
+          if (!host) return null;
+          if (host.indexOf(':') >= 0 || /^[0-9.]+$/.test(host)) {
+            return { domain: null, index: 0 };
+          }
+          var parts = host.split('.');
+          if (parts.length < 2) return { domain: null, index: 0 };
+          return { domain: parts.slice(parts.length - 2).join('.'), index: 1 };
+        }
+
+        /** Writes `_fbc` for [fbclid] in Meta's documented
+         * `fb.<index>.<creationTime>.<fbclid>` shape. */
+        function writeClickIdCookie(fbclid) {
+          var scope = clickIdCookieScope();
+          if (scope === null) return;
+          var createdAt = String(Date.now());
+          var existing = readCookie('_fbc');
+          if (existing !== null) {
+            var parts = existing.split('.');
+            if (
+              parts.length === 4 &&
+              parts[3] === fbclid &&
+              /^[0-9]+$/.test(parts[2])
+            ) {
+              createdAt = parts[2];
+            }
+          }
+          var cookie =
+            '_fbc=fb.' +
+            scope.index +
+            '.' +
+            createdAt +
+            '.' +
+            fbclid +
+            '; max-age=' +
+            CLICK_ID_MAX_AGE_SECONDS +
+            '; path=/; SameSite=Lax';
+          if (scope.domain) cookie += '; domain=' + scope.domain;
+          try {
+            if (window.location.protocol === 'https:') cookie += '; Secure';
+          } catch (_) {}
+          try {
+            document.cookie = cookie;
+          } catch (_) {}
+        }
+
+        /** Reads the click id off the address bar and records it, if there is
+         * one. Called first thing in load(), so it runs before any code in
+         * this file can wash the URL it reads. */
+        function captureClickId() {
+          try {
+            var fbclid = visibleClickId();
+            if (fbclid === null) return;
+            writeClickIdCookie(fbclid);
+          } catch (_) {}
+        }
+
+        function visibleUrlIsClean() {
+          try {
+            var loc = window.location;
+            if (loc.search) return false;
+            if ((loc.hash || '').indexOf('?') >= 0) return false;
+            return true;
+          } catch (_) {
+            return false;
+          }
+        }
+
+        function expireCookie(name) {
+          var tail = '=; expires=Thu, 01 Jan 1970 00:00:01 GMT; path=/';
+          try {
+            document.cookie = name + tail;
+          } catch (_) {}
+          var host = '';
+          try {
+            host = window.location.hostname || '';
+          } catch (_) {}
+          var parts = host.split('.');
+          for (var i = 0; i + 1 < parts.length; i++) {
+            var domain = parts.slice(i).join('.');
+            if (domain.indexOf('.') < 0) continue;
+            try {
+              document.cookie = name + tail + '; domain=' + domain;
+            } catch (_) {}
+            try {
+              document.cookie = name + tail + '; domain=.' + domain;
+            } catch (_) {}
+          }
+        }
+
+        function expireMetaCookies() {
+          expireCookie('_fbp');
+          expireCookie('_fbc');
+        }
+
+        function readCookie(name) {
+          try {
+            var pairs = (document.cookie || '').split(';');
+            for (var i = 0; i < pairs.length; i++) {
+              var pair = pairs[i].replace(/^\s+/, '');
+              if (pair.indexOf(name + '=') === 0) {
+                var value = pair.slice(name.length + 1);
+                return value.length > 0 ? value : null;
+              }
+            }
+          } catch (_) {}
+          return null;
+        }
+
+        function ensureFbqStub() {
+          if (window.fbq) return;
+
+          // Buffer calls until the consented provider script attaches its dispatcher.
+          function dispatch() {
+            if (dispatch.callMethod) {
+              Reflect.apply(dispatch.callMethod, dispatch, arguments);
+              return;
+            }
+            dispatch.queue.push(arguments);
+          }
+
+          Object.assign(dispatch, { queue: [], push: dispatch, version: '2.0', loaded: true });
+          window.fbq = dispatch;
+          window._fbq = window._fbq || dispatch;
+        }
+
+        function sendTracked(eventName, params, eventId) {
+          scrubCheckoutQuery();
+          scrubTrackingParams();
+          if (!visibleUrlIsClean()) return false;
+          if (!visibleRouteIsTracked()) return false;
+          if (typeof eventId === 'string' && eventId.length > 0) {
+            window.fbq('track', eventName, params || {}, {
+              eventID: eventId,
+            });
+          } else {
+            window.fbq('track', eventName, params || {});
+          }
+          try {
+            if (eventName === 'CompleteRegistration' && window.__AVELI_MARKETING_PROOF && window.__AVELI_MARKETING_PROOF.enabled()) {
+              window.__AVELI_MARKETING_PROOF.record(state.pixelId, eventName, eventId, readCookie('_fbc'));
+            }
+          } catch (_) {}
+          return true;
+        }
+
+        /** Replays what is held, keeping whatever still cannot be sent.
+         *
+         * The queue is NOT emptied first. An event `sendTracked` refuses — the
+         * address bar still carries a query this bridge will not let fbq read
+         * — has not been sent, and discarding it here is exactly how a
+         * CompleteRegistration disappears for ever: the guard that fires it
+         * once per account is also what makes it unrepeatable, so there is no
+         * second attempt to lose it to.
+         *
+         * The first refusal stops the replay. Everything from there on stays
+         * held, in order — because the URL that refused one event refuses the
+         * next one too, and because an event must never overtake an earlier
+         * one on its way to Meta. */
+        function replayDeferred() {
+          if (!state.consumed) return;
+          if (deferred.length === 0) return;
+          if (!window.fbq) return;
+          var held = deferred;
+          deferred = [];
+          for (var i = 0; i < held.length; i++) {
+            var sent = false;
+            try {
+              sent = sendTracked(held[i][0], held[i][1], held[i][2]);
+            } catch (_) {}
+            if (!sent) {
+              deferred = held.slice(i).concat(deferred);
+              return;
+            }
+          }
+        }
+
+        function onFbeventsSettled() {
+          if (state.consumed) return;
+          state.consumed = true;
+          scrubTrackingParams();
+          replayDeferred();
+        }
+
+        /** Holds a post-consent call until it can be sent. Returns whether the
+         * queue took it.
+         *
+         * Consecutive PageViews collapse: every held call is replayed against
+         * the same post-wash URL, so two of them in a row would be the same
+         * event twice.
+         *
+         * A full queue gives up a PageView rather than the arriving event —
+         * but only when the arriving event is not itself a PageView. A
+         * PageView comes round again at the next route change; a
+         * CompleteRegistration is fired once in an account's life. Letting the
+         * repeatable event push out the irreplaceable one is the wrong way
+         * round, and it is the way round this queue had until 2026-09-15. */
+        function defer(eventName, params, eventId) {
+          if (
+            eventName === 'PageView' &&
+            deferred.length > 0 &&
+            deferred[deferred.length - 1][0] === 'PageView'
+          ) {
+            return true;
+          }
+          if (deferred.length >= DEFERRED_LIMIT) {
+            if (eventName === 'PageView') return false;
+            var evicted = -1;
+            for (var i = 0; i < deferred.length; i++) {
+              if (deferred[i][0] === 'PageView') {
+                evicted = i;
+                break;
+              }
+            }
+            if (evicted < 0) return false;
+            deferred.splice(evicted, 1);
+          }
+          deferred.push([eventName, params, eventId]);
+          return true;
+        }
+
+        window.__AVELI_PIXEL = {
+          load: function (pixelId) {
+            try {
+              if (typeof pixelId !== 'string' || pixelId.length === 0) return;
+              if (state.loaded && !state.revoked) return;
+              captureClickId();
+              if (state.loaded) {
+                state.revoked = false;
+                window.fbq('consent', 'grant');
+              } else {
+                ensureFbqStub();
+                window.fbq.disablePushState = true;
+                var s = document.createElement('script');
+                s.async = true;
+                s.src = 'https://connect.facebook.net/en_US/fbevents.js';
+                s.onload = onFbeventsSettled;
+                s.onerror = onFbeventsSettled;
+                document.body.appendChild(s);
+                window.fbq('set', 'autoConfig', false, pixelId);
+                window.fbq('init', pixelId);
+                state.pixelId = pixelId;
+                state.loaded = true;
+              }
+              scrubCheckoutQuery();
+              if (visibleRouteIsTracked()) defer('PageView', null, null);
+              replayDeferred();
+            } catch (_) {}
+          },
+          track: function (eventName, params, eventId) {
+            try {
+              if (!state.loaded || state.revoked || !window.fbq) {
+                return DROPPED;
+              }
+              if (typeof eventName !== 'string' || eventName.length === 0) {
+                return DROPPED;
+              }
+              if (state.consumed && sendTracked(eventName, params, eventId)) {
+                return SENT;
+              }
+              return defer(eventName, params, eventId) ? HELD : DROPPED;
+            } catch (_) {}
+            return DROPPED;
+          },
+          flush: function () {
+            try {
+              scrubCheckoutQuery();
+              scrubTrackingParams();
+              replayDeferred();
+            } catch (_) {}
+          },
+          loaded: function () {
+            try {
+              return state.loaded === true && state.revoked !== true;
+            } catch (_) {
+              return false;
+            }
+          },
+          clickIds: function () {
+            try {
+              if (!state.loaded || state.revoked) return null;
+              var fbp = readCookie('_fbp');
+              if (!fbp) return null;
+              return { fbp: fbp, fbc: readCookie('_fbc') };
+            } catch (_) {
+              return null;
+            }
+          },
+          revoke: function () {
+            try { if (window.__AVELI_MARKETING_PROOF) window.__AVELI_MARKETING_PROOF.stop(); } catch (_) {}
+            deferred = [];
+            expireMetaCookies();
+            try {
+              if (!state.loaded) return;
+              state.revoked = true;
+              if (!window.fbq) return;
+              window.fbq('consent', 'revoke');
+            } catch (_) {}
+          },
+        };
+      })();
+    </script>
+    <script src="flutter_bootstrap.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,1609 @@
+{
+  "provenance": {
+    "kind": "owned_real_postgresql_service_route_composition",
+    "synthetic_subjects_only": true,
+    "l32_originals": false
+  },
+  "bootstrap": {
+    "bundle_id": "practice.presentation.v1",
+    "locale": "sv-SE",
+    "version": "2026-10-30.dpp-m01-m03",
+    "texts": {
+      "practice.bootstrap.material.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+      "practice.bootstrap.material.loading": "Hämtar underlaget…",
+      "practice.bootstrap.material.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+      "practice.bootstrap.material.retry": "Försök igen",
+      "practice.bootstrap.material.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+      "practice.bootstrap.member.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+      "practice.bootstrap.member.loading": "Hämtar underlaget…",
+      "practice.bootstrap.member.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+      "practice.bootstrap.member.retry": "Försök igen",
+      "practice.bootstrap.member.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+      "practice.bootstrap.operator.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+      "practice.bootstrap.operator.loading": "Hämtar underlaget…",
+      "practice.bootstrap.operator.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+      "practice.bootstrap.operator.retry": "Försök igen",
+      "practice.bootstrap.operator.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+      "practice.bootstrap.recipient.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+      "practice.bootstrap.recipient.loading": "Hämtar underlaget…",
+      "practice.bootstrap.recipient.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+      "practice.bootstrap.recipient.retry": "Försök igen",
+      "practice.bootstrap.recipient.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+      "practice.bootstrap.studio.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+      "practice.bootstrap.studio.loading": "Hämtar underlaget…",
+      "practice.bootstrap.studio.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+      "practice.bootstrap.studio.retry": "Försök igen",
+      "practice.bootstrap.studio.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen."
+    },
+    "hash": "sha256:90ac13d982c43428ea213b52515fdc7e1c0539fe7ad755d15275cdb9faa9e27a"
+  },
+  "preview": {
+    "read_state": "preview",
+    "course_family_id": "00000000-0000-4000-8000-000000000302",
+    "qualification_round_ref": null,
+    "requirements_version_preview_ref": "72489eb7-6fc0-5952-b189-6f17e3ae74b0",
+    "preview_items": [
+      {
+        "requirement_type": "subtests",
+        "fulfilled": true,
+        "presentation": {
+          "title": "Delprov",
+          "body": "Klart"
+        }
+      },
+      {
+        "requirement_type": "final_exam",
+        "fulfilled": false,
+        "presentation": {
+          "title": "Slutprov",
+          "body": "Återstår"
+        }
+      },
+      {
+        "requirement_type": "practice",
+        "fulfilled": false,
+        "presentation": {
+          "title": "Praktik",
+          "body": "Praktiken öppnas när du har klarat slutprovet."
+        }
+      }
+    ],
+    "practice_definition_preview": {
+      "qualification_policy": {
+        "kind": "qualified_recipients_or_teacher_v1",
+        "peer_approvals_required": 3,
+        "teacher_approvals_required": 1
+      },
+      "required_duration_minutes": 45,
+      "material": {
+        "content_ref": "72489eb7-6fc0-5952-b189-6f17e3ae74b0",
+        "method_text": "Synthetic method for the transport control.",
+        "pdf_template_refs": [
+          "8cad54da-a3b9-5554-9d36-698c913bd0fb",
+          "8d8494f5-b2be-5dea-bb44-c27df132f8ea",
+          "bf2b6792-4d31-5f65-b0d3-7fa660598cc9"
+        ],
+        "reflection_template_ref": "c3-reflection:00000000-0000-4000-8000-000000000302:sha256:6e33de4f0e6562c15328ba241fe8c207317f5b012269db6f39211f2d9e98ccc9",
+        "reference_presentation": {
+          "pdf_templates": [
+            {
+              "ref": "8cad54da-a3b9-5554-9d36-698c913bd0fb",
+              "presentation": {
+                "label": "synthetic-200.pdf"
+              }
+            },
+            {
+              "ref": "8d8494f5-b2be-5dea-bb44-c27df132f8ea",
+              "presentation": {
+                "label": "synthetic-300.pdf"
+              }
+            },
+            {
+              "ref": "bf2b6792-4d31-5f65-b0d3-7fa660598cc9",
+              "presentation": {
+                "label": "Vit_magiker_feedback_.pdf"
+              }
+            }
+          ],
+          "reflection_template": {
+            "ref": "c3-reflection:00000000-0000-4000-8000-000000000302:sha256:6e33de4f0e6562c15328ba241fe8c207317f5b012269db6f39211f2d9e98ccc9",
+            "presentation": {
+              "label": "Synthetic Template"
+            }
+          }
+        },
+        "presentation": {
+          "title": "Så genomför du praktiken",
+          "body": "Du kan träna med alla behöriga mottagare. För att uppfylla praktikkravet krävs godkännanden från tre olika mottagare med giltigt diplom i kursfamiljen eller från en lärare som själv är mottagare. Mottagaren ska ha samma behörighetsgrund både när bokningen accepteras och när svaret lämnas. Varje session ska vara 45 minuter."
+        }
+      }
+    },
+    "optional_pro": null,
+    "presentation": {
+      "title": "Inför diplomering",
+      "body": "Kraven låses när du klarar slutprovet."
+    },
+    "text_bundles": [
+      {
+        "bundle_id": "assessment.learner.v1",
+        "locale": "sv-SE",
+        "version": "2026-10-30.dpp-m01-m03",
+        "texts": {
+          "assessment.learner.attempt.open.title": "Du har ett pågående slutprovsförsök",
+          "assessment.learner.attempt.identity": "Provversion {version} · startat {tidpunkt}",
+          "assessment.learner.attempt.resume.body": "Fortsätt samma försök med samma frågor i samma ordning.",
+          "assessment.learner.attempt.resume": "Fortsätt försöket",
+          "assessment.learner.attempt.open": "Visa försöket",
+          "assessment.learner.attempt.unsaved_answers": "Svar som inte har lämnats in sparas inte mellan besök. När du öppnar provet igen får du samma frågor och svarar på dem på nytt.",
+          "assessment.learner.attempt.leave": "Lämna provvyn",
+          "assessment.learner.attempt.leave_hint": "Försöket är kvar tills du lämnar in, väljer att avbryta eller provversionen stängs. Svar som inte har lämnats in sparas inte när du lämnar vyn.",
+          "assessment.learner.attempt.leave_confirm.title": "Lämna provvyn?",
+          "assessment.learner.attempt.leave_confirm.body": "Svar som inte har lämnats in sparas inte när du lämnar vyn. Att lämna vyn avbryter inte försöket.",
+          "assessment.learner.attempt.leave_confirm.stay": "Stanna kvar",
+          "assessment.learner.attempt.cancel": "Avbryt försöket",
+          "assessment.learner.attempt.cancel.title": "Avbryta slutprovsförsöket?",
+          "assessment.learner.attempt.cancel.body": "Försöket avslutas utan rättning. Du behöver sedan vänta {karens_timmar} timmar innan du kan starta ett nytt slutprovsförsök i utbildningen. Vill du bara göra paus kan du lämna provvyn och fortsätta senare.",
+          "assessment.learner.attempt.cancel.confirm": "Ja, avbryt försöket",
+          "assessment.learner.attempt.cancel.keep": "Fortsätt med försöket",
+          "assessment.learner.attempt.cancelling": "Avbryter försöket…",
+          "assessment.learner.attempt.cancel_failed": "Det gick inte att bekräfta om försöket avbröts. Hämta det senaste läget innan du fortsätter.",
+          "assessment.learner.attempt.aborted.title": "Försöket är avbrutet",
+          "assessment.learner.attempt.aborted.body": "Du avbröt försöket {tidpunkt}. Det har inte rättats.",
+          "assessment.learner.attempt.next_start": "Du kan tidigast starta ett nytt slutprovsförsök {tidpunkt}. Då behöver de vanliga startvillkoren också vara uppfyllda.",
+          "assessment.learner.attempt.closed_legacy.title": "Ett tidigare försök har avslutats",
+          "assessment.learner.attempt.closed_legacy.body": "Det här försöket avslutades när Aveli gick över till ett pågående slutprovsförsök per person och utbildning. Det fick inget resultat och gav ingen ny väntetid.",
+          "assessment.learner.attempt.legacy.retained": "Försöket som behölls är på provversion {version} och startades {tidpunkt}.",
+          "assessment.learner.attempt.legacy.no_open": "Du har inget pågående slutprovsförsök kvar i utbildningen.",
+          "assessment.learner.attempt.closed_retired.title": "Provversionen är stängd",
+          "assessment.learner.attempt.closed_retired.body": "Provversion {version} har stängts och ditt pågående försök har avslutats utan rättning. Avslutet ger ingen ny väntetid.",
+          "assessment.learner.attempt.next.available": "En ny provversion är tillgänglig. Du kan starta ett nytt försök.",
+          "assessment.learner.attempt.next.unavailable": "Det finns ännu ingen tillgänglig provversion att starta.",
+          "assessment.learner.attempt.next.blocked": "Innan du kan starta ett nytt försök behöver du uppfylla de aktuella startvillkoren.",
+          "assessment.learner.attempt.next.start": "Starta ett nytt försök",
+          "assessment.learner.refused.attempt_closed": "Försöket är avslutat och kan inte fortsättas eller lämnas in. Hämta det senaste läget.",
+          "assessment.learner.refused.command_conflict": "Den här begäran stämmer inte med det registrerade försöket. Hämta det senaste läget.",
+          "assessment.learner.refused.client_refresh_required": "Provflödet har uppdaterats. Ladda om sidan innan du fortsätter.",
+          "assessment.learner.subtest.row.title": "Delprov {n} · efter lektion {lektion} · {antal} frågor",
+          "assessment.learner.subtest.row.locked": "Låst · markera lektion {lektion} som klar först",
+          "assessment.learner.subtest.row.ready": "Redo",
+          "assessment.learner.subtest.row.passed": "Klart · {rätt} av {antal} rätt · {datum}",
+          "assessment.learner.subtest.row.retired": "Stängt · läraren publicerar en ny version",
+          "assessment.learner.subtest.intro.title": "Delprov {n} av {total}",
+          "assessment.learner.subtest.intro.body": "{antal} frågor. Alla rätt krävs. Du kan göra om delprovet så många gånger du vill, och du får ett nytt urval frågor varje gång.",
+          "assessment.learner.subtest.intro.cta": "Starta delprovet",
+          "assessment.learner.question.boolean.true": "Sant",
+          "assessment.learner.question.boolean.false": "Falskt",
+          "assessment.learner.question.single.help": "Välj ett alternativ.",
+          "assessment.learner.question.multi.help": "Markera alla alternativ som stämmer.",
+          "assessment.learner.question.progress": "Fråga {n} av {total}",
+          "assessment.learner.question.next": "Nästa",
+          "assessment.learner.subtest.result.passed.title": "{rätt} av {antal} rätt.",
+          "assessment.learner.subtest.result.passed.body": "Delprovet är klart.",
+          "assessment.learner.subtest.result.failed.title": "{rätt} av {antal} rätt.",
+          "assessment.learner.subtest.result.failed.body": "Alla rätt krävs. Det här behöver du läsa om:",
+          "assessment.learner.subtest.result.wrong_item": "Fråga {n} · {lektion} · block {block}",
+          "assessment.learner.subtest.result.retry": "Gör om delprovet",
+          "assessment.learner.result.back": "Tillbaka till kursen",
+          "assessment.learner.gate.row.title": "Slutprov",
+          "assessment.learner.gate.row.locked": "Låst · {saknas}",
+          "assessment.learner.gate.row.ready": "Redo · {antal} frågor · alla rätt krävs",
+          "assessment.learner.gate.row.passed": "Klart · diplom utfärdat {datum}",
+          "assessment.learner.gate.row.credential": "Diplomerad {titel}. Diplom utfärdat av Aveli {datum}, provversion {version}. Diplomnummer {nummer}.",
+          "assessment.learner.gate.row.credential_revoked": "Diplomet är återkallat. Ditt tidigare provresultat finns kvar.",
+          "assessment.learner.gate.saknas.lessons_and_subtests": "Lektioner kvar: {lektioner} · Delprov kvar: {delprov}",
+          "assessment.learner.gate.saknas.lessons": "Lektioner kvar: {lektioner}",
+          "assessment.learner.gate.saknas.subtests": "Delprov kvar: {delprov}",
+          "assessment.learner.gate.checklist.title": "Innan slutprovet",
+          "assessment.learner.gate.checklist.course_done": "alla lektioner och delprov klara",
+          "assessment.learner.gate.item.not_completed": "Inte klar",
+          "assessment.learner.gate.item.locked": "Låst",
+          "assessment.learner.gate.item.cannot_complete": "Kan inte avslutas · läraren är underrättad",
+          "assessment.learner.gate.item.must_republish": "Måste publiceras om · läraren är underrättad",
+          "assessment.learner.gate.item.open": "Öppna",
+          "assessment.learner.gate.item.do": "Gör",
+          "assessment.learner.gate.checklist.cta": "Fortsätt där du var",
+          "assessment.learner.diploma.intro.title": "Slutprov",
+          "assessment.learner.diploma.intro.body": "{lararens} frågor från hela utbildningen och {aveli} frågor från Aveli om vad du får och inte får säga och göra som diplomerad. Alla rätt krävs. Varje nytt försök får ett nytt urval frågor. Du kan ha ett pågående slutprovsförsök i utbildningen åt gången och fortsätta det senare med samma frågor. Efter ett underkänt försök eller om du själv avbryter behöver du vänta {karens_timmar} timmar innan du kan starta ett nytt.",
+          "assessment.learner.diploma.intro.examiner": "Examinator: {namn}",
+          "assessment.learner.diploma.conduct.title": "Innan du börjar",
+          "assessment.learner.diploma.conduct.accept": "Jag har läst och godkänner",
+          "assessment.learner.diploma.intro.cta": "Starta slutprovet",
+          "assessment.learner.diploma.result.failed.title": "{procent} % rätt.",
+          "assessment.learner.diploma.result.failed.body": "Alla rätt krävs. Du kan göra om provet {tidpunkt}.",
+          "assessment.learner.diploma.result.failed.requirement": "Alla rätt krävs.",
+          "assessment.learner.diploma.cooldown": "Nästa försök: {tidpunkt}",
+          "assessment.learner.refused.gate_closed": "Slutprovet är inte öppet än. Se vad som saknas.",
+          "assessment.learner.refused.cooldown_active": "Du behöver vänta till {tidpunkt} innan du kan starta ett nytt slutprovsförsök.",
+          "assessment.learner.refused.conduct_not_accepted": "Läs och godkänn reglerna innan du börjar.",
+          "assessment.learner.refused.version_retired": "Den här versionen av provet är stängd. Läraren publicerar en ny version.",
+          "assessment.learner.gate.row.title_pending": "Slutprov",
+          "assessment.learner.loading": "Hämtar provet…",
+          "assessment.learner.load_failed": "Provet kunde inte hämtas. Försök igen.",
+          "assessment.learner.starting": "Startar provet…",
+          "assessment.learner.start_failed": "Det gick inte att bekräfta att provet startade. Hämta det senaste läget innan du försöker igen.",
+          "assessment.learner.submitting": "Lämnar in dina svar…",
+          "assessment.learner.submit_failed": "Det gick inte att bekräfta inlämningen. Dina svar finns kvar här. Hämta resultatet innan du försöker lämna in igen.",
+          "assessment.learner.result.loading": "Hämtar resultatet…",
+          "assessment.learner.result.load_failed": "Resultatet kunde inte hämtas. Försök igen.",
+          "assessment.learner.retry": "Försök igen",
+          "assessment.learner.refresh": "Hämta senaste läget",
+          "assessment.learner.result.reload": "Hämta resultatet",
+          "assessment.learner.submit": "Lämna in svaren",
+          "assessment.learner.refused.assessment_not_found": "Provet kunde inte hittas.",
+          "assessment.learner.refused.access_denied": "Du har inte tillgång till det här provet.",
+          "assessment.learner.refused.assessment_retired": "Det här provet är stängt. Gå tillbaka till kursen för att se aktuella prov.",
+          "assessment.learner.refused.surface_not_lit": "Proven är inte tillgängliga ännu.",
+          "assessment.learner.refused.already_submitted": "Försöket är redan inlämnat. Hämta resultatet.",
+          "assessment.learner.refused.attempt_not_submitted": "Försöket är inte inlämnat ännu.",
+          "assessment.learner.refused.assessment_integrity_invalid": "Provet kan inte användas just nu eftersom provunderlaget behöver kontrolleras. Dina tidigare resultat finns kvar.",
+          "assessment.learner.refused.answers_invalid": "Svaren kunde inte tas emot. Kontrollera att varje fråga har ett svar och försök igen.",
+          "assessment.learner.refused.conduct_text_version_unknown": "Reglerna har uppdaterats. Läs och godkänn den aktuella texten innan du börjar.",
+          "assessment.learner.administration.title": "Slutprovet är inte redo ännu",
+          "assessment.learner.administration.body": "Läraren eller Aveli behöver slutföra förberedelserna innan du kan börja. Dina avklarade lektioner och delprov finns kvar.",
+          "assessment.learner.administration.definition_missing": "Diplomets uppgifter är inte färdiga.",
+          "assessment.learner.administration.title_not_approved": "Diplomtiteln väntar på Avelis godkännande.",
+          "assessment.learner.administration.signature_missing": "Examinatorns signatur saknas.",
+          "assessment.learner.administration.quality_assurance_missing": "Lärarens bekräftelse av kvalitetsförsäkran saknas.",
+          "assessment.learner.administration.assessment_not_bound": "Slutprovet är ännu inte kopplat till diplomet.",
+          "assessment.learner.administration.version_not_approved": "Provversionen är ännu inte publicerad och godkänd för diplomering.",
+          "assessment.learner.administration.version_retired": "Provversionen är stängd. En ny version behöver publiceras.",
+          "assessment.learner.administration.definition_inactive": "Diplomet är inte klart för utfärdande.",
+          "assessment.learner.administration.conduct_unavailable": "Regelverkstexten är inte klar för godkännande.",
+          "assessment.learner.administration.aveli_part_missing": "Avelis kvalitetsförsäkransfrågor är ännu inte publicerade.",
+          "assessment.learner.administration.bank_too_small": "Frågebanken behöver kompletteras innan provet kan starta.",
+          "assessment.learner.administration.changed_on_submit": "Förutsättningarna för slutprovet har ändrats. Inlämningen kunde inte slutföras. Hämta det senaste läget.",
+          "assessment.learner.subtest.row.title.course": "Delprov för steg {steg} · {antal} frågor",
+          "assessment.learner.subtest.row.locked.course": "Låst · lektioner kvar i steget: {kvar}",
+          "assessment.learner.subtest.intro.title.course": "Delprov för steg {steg}",
+          "assessment.learner.subtest.purpose": "Delprovet visar att du har tagit till dig steget. Aktiva publicerade delprov ska vara godkända före slutprovet.",
+          "assessment.learner.gate.pointer.row": "Slutprov efter steg {sista} · Delprov kvar i det här steget: {kvar}",
+          "assessment.learner.gate.pointer.step_end": "Gör delprovet för steg {steg}",
+          "assessment.learner.gate.pointer.last_step_end": "Nu väntar slutprovet",
+          "assessment.learner.administration.requirements_not_published": "Slutprovet kan inte starta ännu. Utbildningens kravlista behöver publiceras.",
+          "assessment.learner.diploma.recovery.not_applicable": "Bevisåterställning gäller inte det här försöket. Hämta det senaste läget.",
+          "assessment.learner.diploma.recovery.recorded": "Aveli har tagit emot ärendet om ditt underlag. Dina tidigare resultat finns kvar. Du behöver inte göra om provet.",
+          "assessment.learner.diploma.recovery.request": "Begär hjälp med underlaget",
+          "assessment.learner.diploma.recovery.required": "Underlaget behöver återställas av Aveli. Dina tidigare resultat finns kvar. Du behöver inte göra om provet.",
+          "assessment.learner.diploma.recovery.view": "Visa ärendet",
+          "assessment.learner.diploma.restart.action": "Påbörja en ny omgång",
+          "assessment.learner.diploma.restart.body": "En ny omgång kräver ett nytt slutprov med ny accept av uppförandereglerna och därefter ny praktik. Godkända delprov behöver du inte göra om. Tidigare praktikbekräftelser räknas inte. Samma mottagare kan bekräfta igen efter den nya praktiken.",
+          "assessment.learner.diploma.result.passed_pending.action": "Visa mina krav",
+          "assessment.learner.diploma.result.passed_pending.body": "Praktiken återstår. Diplomet utfärdas automatiskt när dina praktikkrav är uppfyllda.",
+          "assessment.learner.diploma.result.passed_pending.title": "Slutprovet är godkänt.",
+          "assessment.learner.gate.row.passed_pending": "Slutprovet är godkänt · Praktik återstår",
+          "assessment.learner.requirements.continue_round": "Fortsätt din omgång",
+          "assessment.learner.requirements.final_exam": "Slutprov",
+          "assessment.learner.requirements.fulfilled": "Klart",
+          "assessment.learner.requirements.historical": "Det här diplomet utfärdades innan den nya kravlistan infördes. Diplomets historik finns kvar.",
+          "assessment.learner.requirements.material_body": "Genomför praktiken med minst {krav} mottagare. Varje mottagare räknas en gång. Varje session ska vara {minuter} minuter.",
+          "assessment.learner.requirements.material_body_qualified": "Du kan träna med alla behöriga mottagare. För att uppfylla praktikkravet krävs godkännanden från tre olika mottagare med giltigt diplom i kursfamiljen eller från en lärare som själv är mottagare. Mottagaren ska ha samma behörighetsgrund både när bokningen accepteras och när svaret lämnas. Varje session ska vara {minuter} minuter.",
+          "assessment.learner.requirements.material_title": "Så genomför du praktiken",
+          "assessment.learner.requirements.pinned": "Det här är kraven som låstes när du klarade slutprovet.",
+          "assessment.learner.requirements.practice": "Praktik",
+          "assessment.learner.requirements.practice_locked": "Praktiken öppnas när du har klarat slutprovet.",
+          "assessment.learner.requirements.practice_progress": "{antal} av {krav} mottagares bekräftelser har räknats.",
+          "assessment.learner.requirements.practice_progress_qualified": "Räknade godkännanden: {antal_diplomerade} från diplomerade mottagare (3 krävs), eller {antal_larare} från lärare (1 krävs).",
+          "assessment.learner.requirements.preview": "Kraven låses när du klarar slutprovet.",
+          "assessment.learner.requirements.pro_optional": "Aveli Pro · valfritt",
+          "assessment.learner.requirements.pro_unavailable": "Pro-valet kan inte visas just nu. Praktik och diplom påverkas inte.",
+          "assessment.learner.requirements.remaining": "Återstår",
+          "assessment.learner.requirements.restart_changed": "Läget för omstarten har ändrats. Hämta det senaste läget innan du fortsätter.",
+          "assessment.learner.requirements.restart_required": "Öppna omstarten från ditt återkallade diplom innan du startar slutprovet.",
+          "assessment.learner.requirements.subtests": "Delprov",
+          "assessment.learner.requirements.title": "Inför diplomering",
+          "assessment.learner.requirements.transition_pending": "Aveli behöver slutföra övergången för ditt pågående försök. Ditt försök finns kvar. Du behöver inte starta om det.",
+          "assessment.learner.requirements.unpublished": "Utbildningens kravlista är inte publicerad ännu.",
+          "assessment.learner.requirements.unsupported": "Kravunderlaget behöver rättas av Aveli. Dina tidigare resultat finns kvar.",
+          "assessment.learner.requirements.version_mismatch": "Länken stämmer inte med din kravlista. Öppna dina krav igen."
+        },
+        "hash": "sha256:33468bb02b56ff353e3da4383893f80d0cdae18092514ac824a201d0e6cb218c"
+      }
+    ]
+  },
+  "preview_pdfs": [
+    {
+      "course_family_id": "00000000-0000-4000-8000-000000000302",
+      "material_ref": "8cad54da-a3b9-5554-9d36-698c913bd0fb",
+      "presentation": {
+        "title": "synthetic-200.pdf",
+        "body": "Det här är PDF-mallen som hör till den valda materialversionen."
+      },
+      "kind": "pdf_template",
+      "media": {
+        "media_id": "8cad54da-a3b9-5554-9d36-698c913bd0fb",
+        "state": "ready",
+        "resolved_url": "/course-families/00000000-0000-4000-8000-000000000302/diploma-requirements/practice-materials/8cad54da-a3b9-5554-9d36-698c913bd0fb/content?requirements_version_preview_ref=72489eb7-6fc0-5952-b189-6f17e3ae74b0"
+      },
+      "actions": [
+        {
+          "kind": "open_pdf",
+          "target": {
+            "method": "GET",
+            "href": "/course-families/00000000-0000-4000-8000-000000000302/diploma-requirements/practice-materials/8cad54da-a3b9-5554-9d36-698c913bd0fb/content?requirements_version_preview_ref=72489eb7-6fc0-5952-b189-6f17e3ae74b0"
+          },
+          "presentation": {
+            "label": "Öppna PDF-mallen"
+          }
+        }
+      ],
+      "text_bundles": [
+        {
+          "bundle_id": "practice.material.v1",
+          "locale": "sv-SE",
+          "version": "2026-10-30.dpp-m01-m03",
+          "texts": {
+            "practice.bootstrap.material.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+            "practice.bootstrap.material.loading": "Hämtar underlaget…",
+            "practice.bootstrap.material.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+            "practice.bootstrap.material.retry": "Försök igen",
+            "practice.bootstrap.material.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+            "practice.material.catalog.action": "Gå till mallmaterialet",
+            "practice.material.catalog.body": "Välj material som ska följa kursfamiljens praktikkrav.",
+            "practice.material.catalog.title": "Mallmaterial för praktiken",
+            "practice.material.complete.action": "Slutför uppladdningen",
+            "practice.material.filename.label": "PDF-fil",
+            "practice.material.label.label": "Mallens namn",
+            "practice.material.open.action": "Öppna PDF-mallen",
+            "practice.material.pdf.body": "Det här är PDF-mallen som hör till den valda materialversionen.",
+            "practice.material.refresh.action": "Läs kraven igen",
+            "practice.material.refused.access": "Du har inte tillgång till det här materialet.",
+            "practice.material.refused.command_conflict": "Den här begäran har redan använts för ett annat innehåll. Försök igen med en ny begäran.",
+            "practice.material.refused.expired": "Uppladdningstiden har gått ut. Starta en ny uppladdning.",
+            "practice.material.refused.invalid": "Kontrollera PDF-filen och mallens namn och försök igen.",
+            "practice.material.refused.not_found": "Materialet finns inte tillgängligt här.",
+            "practice.material.refused.not_ready": "PDF-filen är inte klar att registreras. Kontrollera uppladdningen igen.",
+            "practice.material.refused.preview_changed": "Kraven har ändrats sedan du öppnade förhandsvisningen. Läs kraven igen.",
+            "practice.material.refused.revision_conflict": "Materialet har redan en fast version. Läs materialet igen innan du fortsätter.",
+            "practice.material.refused.too_large": "PDF-filen är för stor för uppladdning.",
+            "practice.material.refused.unavailable": "Materialet kunde inte hämtas just nu. Försök igen senare.",
+            "practice.material.refused.upload_state": "Uppladdningen kan inte fortsätta i sitt nuvarande läge. Kontrollera status igen.",
+            "practice.material.register.action": "Lägg till en PDF-mall",
+            "practice.material.registered": "PDF-mallen är sparad och kan väljas i kravlistan.",
+            "practice.material.save.action": "Spara PDF-mallen",
+            "practice.material.status.action": "Kontrollera uppladdningen",
+            "practice.material.template.body": "Reflektionsmallen visas med de fält du får använda.",
+            "practice.material.upload.action": "Ladda upp PDF-filen",
+            "practice.material.upload.failed": "PDF-filen kunde inte göras klar. Du kan försöka med en ny uppladdning.",
+            "practice.material.upload.pending": "PDF-filen väntar på uppladdning.",
+            "practice.material.upload.processing": "PDF-filen bearbetas. Kontrollera status igen.",
+            "practice.material.upload.ready": "PDF-filen är klar att registreras som mall.",
+            "practice.material.upload.received": "PDF-filen har tagits emot. Slutför uppladdningen för att fortsätta.",
+            "practice.material.upload.uploaded": "Uppladdningen är slutförd. Kontrollera status för att fortsätta.",
+            "practice.reflection.feedback_given": "Hur jag återkopplade",
+            "practice.reflection.fields_restricted": "Vissa reflektionsfält är inte tillgängliga innan Avelis granskning är klar.",
+            "practice.reflection.learning": "Vad jag lärde mig",
+            "practice.reflection.recipient": "Mottagare",
+            "practice.reflection.session_date": "Datum",
+            "practice.reflection.work_performed": "Vilket energiarbete jag utförde"
+          },
+          "hash": "sha256:13ffd43d5ce00c51c8889d0e57b95f9deee5bad9a16162cdd08d6079b3ea40ff"
+        }
+      ]
+    },
+    {
+      "course_family_id": "00000000-0000-4000-8000-000000000302",
+      "material_ref": "8d8494f5-b2be-5dea-bb44-c27df132f8ea",
+      "presentation": {
+        "title": "synthetic-300.pdf",
+        "body": "Det här är PDF-mallen som hör till den valda materialversionen."
+      },
+      "kind": "pdf_template",
+      "media": {
+        "media_id": "8d8494f5-b2be-5dea-bb44-c27df132f8ea",
+        "state": "ready",
+        "resolved_url": "/course-families/00000000-0000-4000-8000-000000000302/diploma-requirements/practice-materials/8d8494f5-b2be-5dea-bb44-c27df132f8ea/content?requirements_version_preview_ref=72489eb7-6fc0-5952-b189-6f17e3ae74b0"
+      },
+      "actions": [
+        {
+          "kind": "open_pdf",
+          "target": {
+            "method": "GET",
+            "href": "/course-families/00000000-0000-4000-8000-000000000302/diploma-requirements/practice-materials/8d8494f5-b2be-5dea-bb44-c27df132f8ea/content?requirements_version_preview_ref=72489eb7-6fc0-5952-b189-6f17e3ae74b0"
+          },
+          "presentation": {
+            "label": "Öppna PDF-mallen"
+          }
+        }
+      ],
+      "text_bundles": [
+        {
+          "bundle_id": "practice.material.v1",
+          "locale": "sv-SE",
+          "version": "2026-10-30.dpp-m01-m03",
+          "texts": {
+            "practice.bootstrap.material.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+            "practice.bootstrap.material.loading": "Hämtar underlaget…",
+            "practice.bootstrap.material.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+            "practice.bootstrap.material.retry": "Försök igen",
+            "practice.bootstrap.material.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+            "practice.material.catalog.action": "Gå till mallmaterialet",
+            "practice.material.catalog.body": "Välj material som ska följa kursfamiljens praktikkrav.",
+            "practice.material.catalog.title": "Mallmaterial för praktiken",
+            "practice.material.complete.action": "Slutför uppladdningen",
+            "practice.material.filename.label": "PDF-fil",
+            "practice.material.label.label": "Mallens namn",
+            "practice.material.open.action": "Öppna PDF-mallen",
+            "practice.material.pdf.body": "Det här är PDF-mallen som hör till den valda materialversionen.",
+            "practice.material.refresh.action": "Läs kraven igen",
+            "practice.material.refused.access": "Du har inte tillgång till det här materialet.",
+            "practice.material.refused.command_conflict": "Den här begäran har redan använts för ett annat innehåll. Försök igen med en ny begäran.",
+            "practice.material.refused.expired": "Uppladdningstiden har gått ut. Starta en ny uppladdning.",
+            "practice.material.refused.invalid": "Kontrollera PDF-filen och mallens namn och försök igen.",
+            "practice.material.refused.not_found": "Materialet finns inte tillgängligt här.",
+            "practice.material.refused.not_ready": "PDF-filen är inte klar att registreras. Kontrollera uppladdningen igen.",
+            "practice.material.refused.preview_changed": "Kraven har ändrats sedan du öppnade förhandsvisningen. Läs kraven igen.",
+            "practice.material.refused.revision_conflict": "Materialet har redan en fast version. Läs materialet igen innan du fortsätter.",
+            "practice.material.refused.too_large": "PDF-filen är för stor för uppladdning.",
+            "practice.material.refused.unavailable": "Materialet kunde inte hämtas just nu. Försök igen senare.",
+            "practice.material.refused.upload_state": "Uppladdningen kan inte fortsätta i sitt nuvarande läge. Kontrollera status igen.",
+            "practice.material.register.action": "Lägg till en PDF-mall",
+            "practice.material.registered": "PDF-mallen är sparad och kan väljas i kravlistan.",
+            "practice.material.save.action": "Spara PDF-mallen",
+            "practice.material.status.action": "Kontrollera uppladdningen",
+            "practice.material.template.body": "Reflektionsmallen visas med de fält du får använda.",
+            "practice.material.upload.action": "Ladda upp PDF-filen",
+            "practice.material.upload.failed": "PDF-filen kunde inte göras klar. Du kan försöka med en ny uppladdning.",
+            "practice.material.upload.pending": "PDF-filen väntar på uppladdning.",
+            "practice.material.upload.processing": "PDF-filen bearbetas. Kontrollera status igen.",
+            "practice.material.upload.ready": "PDF-filen är klar att registreras som mall.",
+            "practice.material.upload.received": "PDF-filen har tagits emot. Slutför uppladdningen för att fortsätta.",
+            "practice.material.upload.uploaded": "Uppladdningen är slutförd. Kontrollera status för att fortsätta.",
+            "practice.reflection.feedback_given": "Hur jag återkopplade",
+            "practice.reflection.fields_restricted": "Vissa reflektionsfält är inte tillgängliga innan Avelis granskning är klar.",
+            "practice.reflection.learning": "Vad jag lärde mig",
+            "practice.reflection.recipient": "Mottagare",
+            "practice.reflection.session_date": "Datum",
+            "practice.reflection.work_performed": "Vilket energiarbete jag utförde"
+          },
+          "hash": "sha256:13ffd43d5ce00c51c8889d0e57b95f9deee5bad9a16162cdd08d6079b3ea40ff"
+        }
+      ]
+    },
+    {
+      "course_family_id": "00000000-0000-4000-8000-000000000302",
+      "material_ref": "bf2b6792-4d31-5f65-b0d3-7fa660598cc9",
+      "presentation": {
+        "title": "Vit_magiker_feedback_.pdf",
+        "body": "Det här är PDF-mallen som hör till den valda materialversionen."
+      },
+      "kind": "pdf_template",
+      "media": {
+        "media_id": "bf2b6792-4d31-5f65-b0d3-7fa660598cc9",
+        "state": "ready",
+        "resolved_url": "/course-families/00000000-0000-4000-8000-000000000302/diploma-requirements/practice-materials/bf2b6792-4d31-5f65-b0d3-7fa660598cc9/content?requirements_version_preview_ref=72489eb7-6fc0-5952-b189-6f17e3ae74b0"
+      },
+      "actions": [
+        {
+          "kind": "open_pdf",
+          "target": {
+            "method": "GET",
+            "href": "/course-families/00000000-0000-4000-8000-000000000302/diploma-requirements/practice-materials/bf2b6792-4d31-5f65-b0d3-7fa660598cc9/content?requirements_version_preview_ref=72489eb7-6fc0-5952-b189-6f17e3ae74b0"
+          },
+          "presentation": {
+            "label": "Öppna PDF-mallen"
+          }
+        }
+      ],
+      "text_bundles": [
+        {
+          "bundle_id": "practice.material.v1",
+          "locale": "sv-SE",
+          "version": "2026-10-30.dpp-m01-m03",
+          "texts": {
+            "practice.bootstrap.material.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+            "practice.bootstrap.material.loading": "Hämtar underlaget…",
+            "practice.bootstrap.material.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+            "practice.bootstrap.material.retry": "Försök igen",
+            "practice.bootstrap.material.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+            "practice.material.catalog.action": "Gå till mallmaterialet",
+            "practice.material.catalog.body": "Välj material som ska följa kursfamiljens praktikkrav.",
+            "practice.material.catalog.title": "Mallmaterial för praktiken",
+            "practice.material.complete.action": "Slutför uppladdningen",
+            "practice.material.filename.label": "PDF-fil",
+            "practice.material.label.label": "Mallens namn",
+            "practice.material.open.action": "Öppna PDF-mallen",
+            "practice.material.pdf.body": "Det här är PDF-mallen som hör till den valda materialversionen.",
+            "practice.material.refresh.action": "Läs kraven igen",
+            "practice.material.refused.access": "Du har inte tillgång till det här materialet.",
+            "practice.material.refused.command_conflict": "Den här begäran har redan använts för ett annat innehåll. Försök igen med en ny begäran.",
+            "practice.material.refused.expired": "Uppladdningstiden har gått ut. Starta en ny uppladdning.",
+            "practice.material.refused.invalid": "Kontrollera PDF-filen och mallens namn och försök igen.",
+            "practice.material.refused.not_found": "Materialet finns inte tillgängligt här.",
+            "practice.material.refused.not_ready": "PDF-filen är inte klar att registreras. Kontrollera uppladdningen igen.",
+            "practice.material.refused.preview_changed": "Kraven har ändrats sedan du öppnade förhandsvisningen. Läs kraven igen.",
+            "practice.material.refused.revision_conflict": "Materialet har redan en fast version. Läs materialet igen innan du fortsätter.",
+            "practice.material.refused.too_large": "PDF-filen är för stor för uppladdning.",
+            "practice.material.refused.unavailable": "Materialet kunde inte hämtas just nu. Försök igen senare.",
+            "practice.material.refused.upload_state": "Uppladdningen kan inte fortsätta i sitt nuvarande läge. Kontrollera status igen.",
+            "practice.material.register.action": "Lägg till en PDF-mall",
+            "practice.material.registered": "PDF-mallen är sparad och kan väljas i kravlistan.",
+            "practice.material.save.action": "Spara PDF-mallen",
+            "practice.material.status.action": "Kontrollera uppladdningen",
+            "practice.material.template.body": "Reflektionsmallen visas med de fält du får använda.",
+            "practice.material.upload.action": "Ladda upp PDF-filen",
+            "practice.material.upload.failed": "PDF-filen kunde inte göras klar. Du kan försöka med en ny uppladdning.",
+            "practice.material.upload.pending": "PDF-filen väntar på uppladdning.",
+            "practice.material.upload.processing": "PDF-filen bearbetas. Kontrollera status igen.",
+            "practice.material.upload.ready": "PDF-filen är klar att registreras som mall.",
+            "practice.material.upload.received": "PDF-filen har tagits emot. Slutför uppladdningen för att fortsätta.",
+            "practice.material.upload.uploaded": "Uppladdningen är slutförd. Kontrollera status för att fortsätta.",
+            "practice.reflection.feedback_given": "Hur jag återkopplade",
+            "practice.reflection.fields_restricted": "Vissa reflektionsfält är inte tillgängliga innan Avelis granskning är klar.",
+            "practice.reflection.learning": "Vad jag lärde mig",
+            "practice.reflection.recipient": "Mottagare",
+            "practice.reflection.session_date": "Datum",
+            "practice.reflection.work_performed": "Vilket energiarbete jag utförde"
+          },
+          "hash": "sha256:13ffd43d5ce00c51c8889d0e57b95f9deee5bad9a16162cdd08d6079b3ea40ff"
+        }
+      ]
+    }
+  ],
+  "preview_template": {
+    "course_family_id": "00000000-0000-4000-8000-000000000302",
+    "material_ref": "c3-reflection:00000000-0000-4000-8000-000000000302:sha256:6e33de4f0e6562c15328ba241fe8c207317f5b012269db6f39211f2d9e98ccc9",
+    "presentation": {
+      "title": "Synthetic Template",
+      "body": "Reflektionsmallen visas med de fält du får använda."
+    },
+    "kind": "reflection_template",
+    "template": {
+      "template_ref": "c3-reflection:00000000-0000-4000-8000-000000000302:sha256:6e33de4f0e6562c15328ba241fe8c207317f5b012269db6f39211f2d9e98ccc9",
+      "label": "Synthetic Template",
+      "fields": [
+        {
+          "field_id": "recipient",
+          "source_heading": "Recipient",
+          "label": "Recipient",
+          "access": "read_only"
+        },
+        {
+          "field_id": "session_date",
+          "source_heading": "Session date",
+          "label": "Session date",
+          "access": "read_only"
+        },
+        {
+          "field_id": "work_performed",
+          "source_heading": "Work performed",
+          "label": "Work performed",
+          "access": "editable"
+        },
+        {
+          "field_id": "feedback_given",
+          "source_heading": "Feedback given",
+          "label": "Feedback given",
+          "access": "editable"
+        },
+        {
+          "field_id": "learning",
+          "source_heading": "Learning",
+          "label": "Learning",
+          "access": "editable"
+        }
+      ],
+      "fields_restricted": true,
+      "restricted_presentation": {
+        "body": "Vissa reflektionsfält är inte tillgängliga innan Avelis granskning är klar."
+      }
+    },
+    "media": null,
+    "actions": [],
+    "text_bundles": [
+      {
+        "bundle_id": "practice.material.v1",
+        "locale": "sv-SE",
+        "version": "2026-10-30.dpp-m01-m03",
+        "texts": {
+          "practice.bootstrap.material.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+          "practice.bootstrap.material.loading": "Hämtar underlaget…",
+          "practice.bootstrap.material.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+          "practice.bootstrap.material.retry": "Försök igen",
+          "practice.bootstrap.material.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+          "practice.material.catalog.action": "Gå till mallmaterialet",
+          "practice.material.catalog.body": "Välj material som ska följa kursfamiljens praktikkrav.",
+          "practice.material.catalog.title": "Mallmaterial för praktiken",
+          "practice.material.complete.action": "Slutför uppladdningen",
+          "practice.material.filename.label": "PDF-fil",
+          "practice.material.label.label": "Mallens namn",
+          "practice.material.open.action": "Öppna PDF-mallen",
+          "practice.material.pdf.body": "Det här är PDF-mallen som hör till den valda materialversionen.",
+          "practice.material.refresh.action": "Läs kraven igen",
+          "practice.material.refused.access": "Du har inte tillgång till det här materialet.",
+          "practice.material.refused.command_conflict": "Den här begäran har redan använts för ett annat innehåll. Försök igen med en ny begäran.",
+          "practice.material.refused.expired": "Uppladdningstiden har gått ut. Starta en ny uppladdning.",
+          "practice.material.refused.invalid": "Kontrollera PDF-filen och mallens namn och försök igen.",
+          "practice.material.refused.not_found": "Materialet finns inte tillgängligt här.",
+          "practice.material.refused.not_ready": "PDF-filen är inte klar att registreras. Kontrollera uppladdningen igen.",
+          "practice.material.refused.preview_changed": "Kraven har ändrats sedan du öppnade förhandsvisningen. Läs kraven igen.",
+          "practice.material.refused.revision_conflict": "Materialet har redan en fast version. Läs materialet igen innan du fortsätter.",
+          "practice.material.refused.too_large": "PDF-filen är för stor för uppladdning.",
+          "practice.material.refused.unavailable": "Materialet kunde inte hämtas just nu. Försök igen senare.",
+          "practice.material.refused.upload_state": "Uppladdningen kan inte fortsätta i sitt nuvarande läge. Kontrollera status igen.",
+          "practice.material.register.action": "Lägg till en PDF-mall",
+          "practice.material.registered": "PDF-mallen är sparad och kan väljas i kravlistan.",
+          "practice.material.save.action": "Spara PDF-mallen",
+          "practice.material.status.action": "Kontrollera uppladdningen",
+          "practice.material.template.body": "Reflektionsmallen visas med de fält du får använda.",
+          "practice.material.upload.action": "Ladda upp PDF-filen",
+          "practice.material.upload.failed": "PDF-filen kunde inte göras klar. Du kan försöka med en ny uppladdning.",
+          "practice.material.upload.pending": "PDF-filen väntar på uppladdning.",
+          "practice.material.upload.processing": "PDF-filen bearbetas. Kontrollera status igen.",
+          "practice.material.upload.ready": "PDF-filen är klar att registreras som mall.",
+          "practice.material.upload.received": "PDF-filen har tagits emot. Slutför uppladdningen för att fortsätta.",
+          "practice.material.upload.uploaded": "Uppladdningen är slutförd. Kontrollera status för att fortsätta.",
+          "practice.reflection.feedback_given": "Hur jag återkopplade",
+          "practice.reflection.fields_restricted": "Vissa reflektionsfält är inte tillgängliga innan Avelis granskning är klar.",
+          "practice.reflection.learning": "Vad jag lärde mig",
+          "practice.reflection.recipient": "Mottagare",
+          "practice.reflection.session_date": "Datum",
+          "practice.reflection.work_performed": "Vilket energiarbete jag utförde"
+        },
+        "hash": "sha256:13ffd43d5ce00c51c8889d0e57b95f9deee5bad9a16162cdd08d6079b3ea40ff"
+      }
+    ]
+  },
+  "old_pinned": {
+    "read_state": "pinned",
+    "course_family_id": "00000000-0000-4000-8000-000000000302",
+    "qualification_round_ref": "a4ca9536-e349-54fc-9f6b-7940451babfb",
+    "requirements_version_ref": "2ebf60ab-8437-53b6-bbc6-596e980dff77",
+    "items": [
+      {
+        "requirement_type": "subtests",
+        "fulfilled": true,
+        "presentation": {
+          "title": "Delprov",
+          "body": "Klart"
+        }
+      },
+      {
+        "requirement_type": "final_exam",
+        "fulfilled": true,
+        "presentation": {
+          "title": "Slutprov",
+          "body": "Klart"
+        }
+      },
+      {
+        "requirement_type": "practice",
+        "fulfilled": false,
+        "presentation": {
+          "title": "Praktik",
+          "body": "0 av 1 mottagares bekräftelser har räknats."
+        }
+      }
+    ],
+    "practice_definition": {
+      "qualification_policy": {
+        "kind": "legacy_recipient_count_v1",
+        "minimum_unique_recipients": 1
+      },
+      "required_duration_minutes": 30,
+      "material": {
+        "content_ref": "2ebf60ab-8437-53b6-bbc6-596e980dff77",
+        "method_text": "Synthetic method",
+        "pdf_template_refs": [],
+        "reflection_template_ref": "c3-reflection:00000000-0000-4000-8000-000000000302:sha256:6e33de4f0e6562c15328ba241fe8c207317f5b012269db6f39211f2d9e98ccc9",
+        "reference_presentation": {
+          "pdf_templates": [],
+          "reflection_template": {
+            "ref": "c3-reflection:00000000-0000-4000-8000-000000000302:sha256:6e33de4f0e6562c15328ba241fe8c207317f5b012269db6f39211f2d9e98ccc9",
+            "presentation": {
+              "label": "Synthetic Template"
+            }
+          }
+        },
+        "presentation": {
+          "title": "Så genomför du praktiken",
+          "body": "Genomför praktiken med minst 1 mottagare. Varje mottagare räknas en gång. Varje session ska vara 30 minuter."
+        }
+      }
+    },
+    "diploma_progress": {
+      "state": "pending_practice",
+      "qualification_round_ref": "a4ca9536-e349-54fc-9f6b-7940451babfb",
+      "requirements_version_ref": "2ebf60ab-8437-53b6-bbc6-596e980dff77"
+    },
+    "credential": null,
+    "actions": [],
+    "optional_pro": null,
+    "presentation": {
+      "title": "Inför diplomering",
+      "body": "Det här är kraven som låstes när du klarade slutprovet."
+    },
+    "text_bundles": [
+      {
+        "bundle_id": "assessment.learner.v1",
+        "locale": "sv-SE",
+        "version": "2026-10-30.dpp-m01-m03",
+        "texts": {
+          "assessment.learner.attempt.open.title": "Du har ett pågående slutprovsförsök",
+          "assessment.learner.attempt.identity": "Provversion {version} · startat {tidpunkt}",
+          "assessment.learner.attempt.resume.body": "Fortsätt samma försök med samma frågor i samma ordning.",
+          "assessment.learner.attempt.resume": "Fortsätt försöket",
+          "assessment.learner.attempt.open": "Visa försöket",
+          "assessment.learner.attempt.unsaved_answers": "Svar som inte har lämnats in sparas inte mellan besök. När du öppnar provet igen får du samma frågor och svarar på dem på nytt.",
+          "assessment.learner.attempt.leave": "Lämna provvyn",
+          "assessment.learner.attempt.leave_hint": "Försöket är kvar tills du lämnar in, väljer att avbryta eller provversionen stängs. Svar som inte har lämnats in sparas inte när du lämnar vyn.",
+          "assessment.learner.attempt.leave_confirm.title": "Lämna provvyn?",
+          "assessment.learner.attempt.leave_confirm.body": "Svar som inte har lämnats in sparas inte när du lämnar vyn. Att lämna vyn avbryter inte försöket.",
+          "assessment.learner.attempt.leave_confirm.stay": "Stanna kvar",
+          "assessment.learner.attempt.cancel": "Avbryt försöket",
+          "assessment.learner.attempt.cancel.title": "Avbryta slutprovsförsöket?",
+          "assessment.learner.attempt.cancel.body": "Försöket avslutas utan rättning. Du behöver sedan vänta {karens_timmar} timmar innan du kan starta ett nytt slutprovsförsök i utbildningen. Vill du bara göra paus kan du lämna provvyn och fortsätta senare.",
+          "assessment.learner.attempt.cancel.confirm": "Ja, avbryt försöket",
+          "assessment.learner.attempt.cancel.keep": "Fortsätt med försöket",
+          "assessment.learner.attempt.cancelling": "Avbryter försöket…",
+          "assessment.learner.attempt.cancel_failed": "Det gick inte att bekräfta om försöket avbröts. Hämta det senaste läget innan du fortsätter.",
+          "assessment.learner.attempt.aborted.title": "Försöket är avbrutet",
+          "assessment.learner.attempt.aborted.body": "Du avbröt försöket {tidpunkt}. Det har inte rättats.",
+          "assessment.learner.attempt.next_start": "Du kan tidigast starta ett nytt slutprovsförsök {tidpunkt}. Då behöver de vanliga startvillkoren också vara uppfyllda.",
+          "assessment.learner.attempt.closed_legacy.title": "Ett tidigare försök har avslutats",
+          "assessment.learner.attempt.closed_legacy.body": "Det här försöket avslutades när Aveli gick över till ett pågående slutprovsförsök per person och utbildning. Det fick inget resultat och gav ingen ny väntetid.",
+          "assessment.learner.attempt.legacy.retained": "Försöket som behölls är på provversion {version} och startades {tidpunkt}.",
+          "assessment.learner.attempt.legacy.no_open": "Du har inget pågående slutprovsförsök kvar i utbildningen.",
+          "assessment.learner.attempt.closed_retired.title": "Provversionen är stängd",
+          "assessment.learner.attempt.closed_retired.body": "Provversion {version} har stängts och ditt pågående försök har avslutats utan rättning. Avslutet ger ingen ny väntetid.",
+          "assessment.learner.attempt.next.available": "En ny provversion är tillgänglig. Du kan starta ett nytt försök.",
+          "assessment.learner.attempt.next.unavailable": "Det finns ännu ingen tillgänglig provversion att starta.",
+          "assessment.learner.attempt.next.blocked": "Innan du kan starta ett nytt försök behöver du uppfylla de aktuella startvillkoren.",
+          "assessment.learner.attempt.next.start": "Starta ett nytt försök",
+          "assessment.learner.refused.attempt_closed": "Försöket är avslutat och kan inte fortsättas eller lämnas in. Hämta det senaste läget.",
+          "assessment.learner.refused.command_conflict": "Den här begäran stämmer inte med det registrerade försöket. Hämta det senaste läget.",
+          "assessment.learner.refused.client_refresh_required": "Provflödet har uppdaterats. Ladda om sidan innan du fortsätter.",
+          "assessment.learner.subtest.row.title": "Delprov {n} · efter lektion {lektion} · {antal} frågor",
+          "assessment.learner.subtest.row.locked": "Låst · markera lektion {lektion} som klar först",
+          "assessment.learner.subtest.row.ready": "Redo",
+          "assessment.learner.subtest.row.passed": "Klart · {rätt} av {antal} rätt · {datum}",
+          "assessment.learner.subtest.row.retired": "Stängt · läraren publicerar en ny version",
+          "assessment.learner.subtest.intro.title": "Delprov {n} av {total}",
+          "assessment.learner.subtest.intro.body": "{antal} frågor. Alla rätt krävs. Du kan göra om delprovet så många gånger du vill, och du får ett nytt urval frågor varje gång.",
+          "assessment.learner.subtest.intro.cta": "Starta delprovet",
+          "assessment.learner.question.boolean.true": "Sant",
+          "assessment.learner.question.boolean.false": "Falskt",
+          "assessment.learner.question.single.help": "Välj ett alternativ.",
+          "assessment.learner.question.multi.help": "Markera alla alternativ som stämmer.",
+          "assessment.learner.question.progress": "Fråga {n} av {total}",
+          "assessment.learner.question.next": "Nästa",
+          "assessment.learner.subtest.result.passed.title": "{rätt} av {antal} rätt.",
+          "assessment.learner.subtest.result.passed.body": "Delprovet är klart.",
+          "assessment.learner.subtest.result.failed.title": "{rätt} av {antal} rätt.",
+          "assessment.learner.subtest.result.failed.body": "Alla rätt krävs. Det här behöver du läsa om:",
+          "assessment.learner.subtest.result.wrong_item": "Fråga {n} · {lektion} · block {block}",
+          "assessment.learner.subtest.result.retry": "Gör om delprovet",
+          "assessment.learner.result.back": "Tillbaka till kursen",
+          "assessment.learner.gate.row.title": "Slutprov",
+          "assessment.learner.gate.row.locked": "Låst · {saknas}",
+          "assessment.learner.gate.row.ready": "Redo · {antal} frågor · alla rätt krävs",
+          "assessment.learner.gate.row.passed": "Klart · diplom utfärdat {datum}",
+          "assessment.learner.gate.row.credential": "Diplomerad {titel}. Diplom utfärdat av Aveli {datum}, provversion {version}. Diplomnummer {nummer}.",
+          "assessment.learner.gate.row.credential_revoked": "Diplomet är återkallat. Ditt tidigare provresultat finns kvar.",
+          "assessment.learner.gate.saknas.lessons_and_subtests": "Lektioner kvar: {lektioner} · Delprov kvar: {delprov}",
+          "assessment.learner.gate.saknas.lessons": "Lektioner kvar: {lektioner}",
+          "assessment.learner.gate.saknas.subtests": "Delprov kvar: {delprov}",
+          "assessment.learner.gate.checklist.title": "Innan slutprovet",
+          "assessment.learner.gate.checklist.course_done": "alla lektioner och delprov klara",
+          "assessment.learner.gate.item.not_completed": "Inte klar",
+          "assessment.learner.gate.item.locked": "Låst",
+          "assessment.learner.gate.item.cannot_complete": "Kan inte avslutas · läraren är underrättad",
+          "assessment.learner.gate.item.must_republish": "Måste publiceras om · läraren är underrättad",
+          "assessment.learner.gate.item.open": "Öppna",
+          "assessment.learner.gate.item.do": "Gör",
+          "assessment.learner.gate.checklist.cta": "Fortsätt där du var",
+          "assessment.learner.diploma.intro.title": "Slutprov",
+          "assessment.learner.diploma.intro.body": "{lararens} frågor från hela utbildningen och {aveli} frågor från Aveli om vad du får och inte får säga och göra som diplomerad. Alla rätt krävs. Varje nytt försök får ett nytt urval frågor. Du kan ha ett pågående slutprovsförsök i utbildningen åt gången och fortsätta det senare med samma frågor. Efter ett underkänt försök eller om du själv avbryter behöver du vänta {karens_timmar} timmar innan du kan starta ett nytt.",
+          "assessment.learner.diploma.intro.examiner": "Examinator: {namn}",
+          "assessment.learner.diploma.conduct.title": "Innan du börjar",
+          "assessment.learner.diploma.conduct.accept": "Jag har läst och godkänner",
+          "assessment.learner.diploma.intro.cta": "Starta slutprovet",
+          "assessment.learner.diploma.result.failed.title": "{procent} % rätt.",
+          "assessment.learner.diploma.result.failed.body": "Alla rätt krävs. Du kan göra om provet {tidpunkt}.",
+          "assessment.learner.diploma.result.failed.requirement": "Alla rätt krävs.",
+          "assessment.learner.diploma.cooldown": "Nästa försök: {tidpunkt}",
+          "assessment.learner.refused.gate_closed": "Slutprovet är inte öppet än. Se vad som saknas.",
+          "assessment.learner.refused.cooldown_active": "Du behöver vänta till {tidpunkt} innan du kan starta ett nytt slutprovsförsök.",
+          "assessment.learner.refused.conduct_not_accepted": "Läs och godkänn reglerna innan du börjar.",
+          "assessment.learner.refused.version_retired": "Den här versionen av provet är stängd. Läraren publicerar en ny version.",
+          "assessment.learner.gate.row.title_pending": "Slutprov",
+          "assessment.learner.loading": "Hämtar provet…",
+          "assessment.learner.load_failed": "Provet kunde inte hämtas. Försök igen.",
+          "assessment.learner.starting": "Startar provet…",
+          "assessment.learner.start_failed": "Det gick inte att bekräfta att provet startade. Hämta det senaste läget innan du försöker igen.",
+          "assessment.learner.submitting": "Lämnar in dina svar…",
+          "assessment.learner.submit_failed": "Det gick inte att bekräfta inlämningen. Dina svar finns kvar här. Hämta resultatet innan du försöker lämna in igen.",
+          "assessment.learner.result.loading": "Hämtar resultatet…",
+          "assessment.learner.result.load_failed": "Resultatet kunde inte hämtas. Försök igen.",
+          "assessment.learner.retry": "Försök igen",
+          "assessment.learner.refresh": "Hämta senaste läget",
+          "assessment.learner.result.reload": "Hämta resultatet",
+          "assessment.learner.submit": "Lämna in svaren",
+          "assessment.learner.refused.assessment_not_found": "Provet kunde inte hittas.",
+          "assessment.learner.refused.access_denied": "Du har inte tillgång till det här provet.",
+          "assessment.learner.refused.assessment_retired": "Det här provet är stängt. Gå tillbaka till kursen för att se aktuella prov.",
+          "assessment.learner.refused.surface_not_lit": "Proven är inte tillgängliga ännu.",
+          "assessment.learner.refused.already_submitted": "Försöket är redan inlämnat. Hämta resultatet.",
+          "assessment.learner.refused.attempt_not_submitted": "Försöket är inte inlämnat ännu.",
+          "assessment.learner.refused.assessment_integrity_invalid": "Provet kan inte användas just nu eftersom provunderlaget behöver kontrolleras. Dina tidigare resultat finns kvar.",
+          "assessment.learner.refused.answers_invalid": "Svaren kunde inte tas emot. Kontrollera att varje fråga har ett svar och försök igen.",
+          "assessment.learner.refused.conduct_text_version_unknown": "Reglerna har uppdaterats. Läs och godkänn den aktuella texten innan du börjar.",
+          "assessment.learner.administration.title": "Slutprovet är inte redo ännu",
+          "assessment.learner.administration.body": "Läraren eller Aveli behöver slutföra förberedelserna innan du kan börja. Dina avklarade lektioner och delprov finns kvar.",
+          "assessment.learner.administration.definition_missing": "Diplomets uppgifter är inte färdiga.",
+          "assessment.learner.administration.title_not_approved": "Diplomtiteln väntar på Avelis godkännande.",
+          "assessment.learner.administration.signature_missing": "Examinatorns signatur saknas.",
+          "assessment.learner.administration.quality_assurance_missing": "Lärarens bekräftelse av kvalitetsförsäkran saknas.",
+          "assessment.learner.administration.assessment_not_bound": "Slutprovet är ännu inte kopplat till diplomet.",
+          "assessment.learner.administration.version_not_approved": "Provversionen är ännu inte publicerad och godkänd för diplomering.",
+          "assessment.learner.administration.version_retired": "Provversionen är stängd. En ny version behöver publiceras.",
+          "assessment.learner.administration.definition_inactive": "Diplomet är inte klart för utfärdande.",
+          "assessment.learner.administration.conduct_unavailable": "Regelverkstexten är inte klar för godkännande.",
+          "assessment.learner.administration.aveli_part_missing": "Avelis kvalitetsförsäkransfrågor är ännu inte publicerade.",
+          "assessment.learner.administration.bank_too_small": "Frågebanken behöver kompletteras innan provet kan starta.",
+          "assessment.learner.administration.changed_on_submit": "Förutsättningarna för slutprovet har ändrats. Inlämningen kunde inte slutföras. Hämta det senaste läget.",
+          "assessment.learner.subtest.row.title.course": "Delprov för steg {steg} · {antal} frågor",
+          "assessment.learner.subtest.row.locked.course": "Låst · lektioner kvar i steget: {kvar}",
+          "assessment.learner.subtest.intro.title.course": "Delprov för steg {steg}",
+          "assessment.learner.subtest.purpose": "Delprovet visar att du har tagit till dig steget. Aktiva publicerade delprov ska vara godkända före slutprovet.",
+          "assessment.learner.gate.pointer.row": "Slutprov efter steg {sista} · Delprov kvar i det här steget: {kvar}",
+          "assessment.learner.gate.pointer.step_end": "Gör delprovet för steg {steg}",
+          "assessment.learner.gate.pointer.last_step_end": "Nu väntar slutprovet",
+          "assessment.learner.administration.requirements_not_published": "Slutprovet kan inte starta ännu. Utbildningens kravlista behöver publiceras.",
+          "assessment.learner.diploma.recovery.not_applicable": "Bevisåterställning gäller inte det här försöket. Hämta det senaste läget.",
+          "assessment.learner.diploma.recovery.recorded": "Aveli har tagit emot ärendet om ditt underlag. Dina tidigare resultat finns kvar. Du behöver inte göra om provet.",
+          "assessment.learner.diploma.recovery.request": "Begär hjälp med underlaget",
+          "assessment.learner.diploma.recovery.required": "Underlaget behöver återställas av Aveli. Dina tidigare resultat finns kvar. Du behöver inte göra om provet.",
+          "assessment.learner.diploma.recovery.view": "Visa ärendet",
+          "assessment.learner.diploma.restart.action": "Påbörja en ny omgång",
+          "assessment.learner.diploma.restart.body": "En ny omgång kräver ett nytt slutprov med ny accept av uppförandereglerna och därefter ny praktik. Godkända delprov behöver du inte göra om. Tidigare praktikbekräftelser räknas inte. Samma mottagare kan bekräfta igen efter den nya praktiken.",
+          "assessment.learner.diploma.result.passed_pending.action": "Visa mina krav",
+          "assessment.learner.diploma.result.passed_pending.body": "Praktiken återstår. Diplomet utfärdas automatiskt när dina praktikkrav är uppfyllda.",
+          "assessment.learner.diploma.result.passed_pending.title": "Slutprovet är godkänt.",
+          "assessment.learner.gate.row.passed_pending": "Slutprovet är godkänt · Praktik återstår",
+          "assessment.learner.requirements.continue_round": "Fortsätt din omgång",
+          "assessment.learner.requirements.final_exam": "Slutprov",
+          "assessment.learner.requirements.fulfilled": "Klart",
+          "assessment.learner.requirements.historical": "Det här diplomet utfärdades innan den nya kravlistan infördes. Diplomets historik finns kvar.",
+          "assessment.learner.requirements.material_body": "Genomför praktiken med minst {krav} mottagare. Varje mottagare räknas en gång. Varje session ska vara {minuter} minuter.",
+          "assessment.learner.requirements.material_body_qualified": "Du kan träna med alla behöriga mottagare. För att uppfylla praktikkravet krävs godkännanden från tre olika mottagare med giltigt diplom i kursfamiljen eller från en lärare som själv är mottagare. Mottagaren ska ha samma behörighetsgrund både när bokningen accepteras och när svaret lämnas. Varje session ska vara {minuter} minuter.",
+          "assessment.learner.requirements.material_title": "Så genomför du praktiken",
+          "assessment.learner.requirements.pinned": "Det här är kraven som låstes när du klarade slutprovet.",
+          "assessment.learner.requirements.practice": "Praktik",
+          "assessment.learner.requirements.practice_locked": "Praktiken öppnas när du har klarat slutprovet.",
+          "assessment.learner.requirements.practice_progress": "{antal} av {krav} mottagares bekräftelser har räknats.",
+          "assessment.learner.requirements.practice_progress_qualified": "Räknade godkännanden: {antal_diplomerade} från diplomerade mottagare (3 krävs), eller {antal_larare} från lärare (1 krävs).",
+          "assessment.learner.requirements.preview": "Kraven låses när du klarar slutprovet.",
+          "assessment.learner.requirements.pro_optional": "Aveli Pro · valfritt",
+          "assessment.learner.requirements.pro_unavailable": "Pro-valet kan inte visas just nu. Praktik och diplom påverkas inte.",
+          "assessment.learner.requirements.remaining": "Återstår",
+          "assessment.learner.requirements.restart_changed": "Läget för omstarten har ändrats. Hämta det senaste läget innan du fortsätter.",
+          "assessment.learner.requirements.restart_required": "Öppna omstarten från ditt återkallade diplom innan du startar slutprovet.",
+          "assessment.learner.requirements.subtests": "Delprov",
+          "assessment.learner.requirements.title": "Inför diplomering",
+          "assessment.learner.requirements.transition_pending": "Aveli behöver slutföra övergången för ditt pågående försök. Ditt försök finns kvar. Du behöver inte starta om det.",
+          "assessment.learner.requirements.unpublished": "Utbildningens kravlista är inte publicerad ännu.",
+          "assessment.learner.requirements.unsupported": "Kravunderlaget behöver rättas av Aveli. Dina tidigare resultat finns kvar.",
+          "assessment.learner.requirements.version_mismatch": "Länken stämmer inte med din kravlista. Öppna dina krav igen."
+        },
+        "hash": "sha256:33468bb02b56ff353e3da4383893f80d0cdae18092514ac824a201d0e6cb218c"
+      }
+    ]
+  },
+  "old_template": {
+    "course_family_id": "00000000-0000-4000-8000-000000000302",
+    "material_ref": "c3-reflection:00000000-0000-4000-8000-000000000302:sha256:6e33de4f0e6562c15328ba241fe8c207317f5b012269db6f39211f2d9e98ccc9",
+    "presentation": {
+      "title": "Synthetic Template",
+      "body": "Reflektionsmallen visas med de fält du får använda."
+    },
+    "kind": "reflection_template",
+    "template": {
+      "template_ref": "c3-reflection:00000000-0000-4000-8000-000000000302:sha256:6e33de4f0e6562c15328ba241fe8c207317f5b012269db6f39211f2d9e98ccc9",
+      "label": "Synthetic Template",
+      "fields": [
+        {
+          "field_id": "recipient",
+          "source_heading": "Recipient",
+          "label": "Recipient",
+          "access": "read_only"
+        },
+        {
+          "field_id": "session_date",
+          "source_heading": "Session date",
+          "label": "Session date",
+          "access": "read_only"
+        },
+        {
+          "field_id": "work_performed",
+          "source_heading": "Work performed",
+          "label": "Work performed",
+          "access": "editable"
+        },
+        {
+          "field_id": "feedback_given",
+          "source_heading": "Feedback given",
+          "label": "Feedback given",
+          "access": "editable"
+        },
+        {
+          "field_id": "learning",
+          "source_heading": "Learning",
+          "label": "Learning",
+          "access": "editable"
+        }
+      ],
+      "fields_restricted": true,
+      "restricted_presentation": {
+        "body": "Vissa reflektionsfält är inte tillgängliga innan Avelis granskning är klar."
+      }
+    },
+    "media": null,
+    "actions": [],
+    "text_bundles": [
+      {
+        "bundle_id": "practice.material.v1",
+        "locale": "sv-SE",
+        "version": "2026-10-30.dpp-m01-m03",
+        "texts": {
+          "practice.bootstrap.material.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+          "practice.bootstrap.material.loading": "Hämtar underlaget…",
+          "practice.bootstrap.material.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+          "practice.bootstrap.material.retry": "Försök igen",
+          "practice.bootstrap.material.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+          "practice.material.catalog.action": "Gå till mallmaterialet",
+          "practice.material.catalog.body": "Välj material som ska följa kursfamiljens praktikkrav.",
+          "practice.material.catalog.title": "Mallmaterial för praktiken",
+          "practice.material.complete.action": "Slutför uppladdningen",
+          "practice.material.filename.label": "PDF-fil",
+          "practice.material.label.label": "Mallens namn",
+          "practice.material.open.action": "Öppna PDF-mallen",
+          "practice.material.pdf.body": "Det här är PDF-mallen som hör till den valda materialversionen.",
+          "practice.material.refresh.action": "Läs kraven igen",
+          "practice.material.refused.access": "Du har inte tillgång till det här materialet.",
+          "practice.material.refused.command_conflict": "Den här begäran har redan använts för ett annat innehåll. Försök igen med en ny begäran.",
+          "practice.material.refused.expired": "Uppladdningstiden har gått ut. Starta en ny uppladdning.",
+          "practice.material.refused.invalid": "Kontrollera PDF-filen och mallens namn och försök igen.",
+          "practice.material.refused.not_found": "Materialet finns inte tillgängligt här.",
+          "practice.material.refused.not_ready": "PDF-filen är inte klar att registreras. Kontrollera uppladdningen igen.",
+          "practice.material.refused.preview_changed": "Kraven har ändrats sedan du öppnade förhandsvisningen. Läs kraven igen.",
+          "practice.material.refused.revision_conflict": "Materialet har redan en fast version. Läs materialet igen innan du fortsätter.",
+          "practice.material.refused.too_large": "PDF-filen är för stor för uppladdning.",
+          "practice.material.refused.unavailable": "Materialet kunde inte hämtas just nu. Försök igen senare.",
+          "practice.material.refused.upload_state": "Uppladdningen kan inte fortsätta i sitt nuvarande läge. Kontrollera status igen.",
+          "practice.material.register.action": "Lägg till en PDF-mall",
+          "practice.material.registered": "PDF-mallen är sparad och kan väljas i kravlistan.",
+          "practice.material.save.action": "Spara PDF-mallen",
+          "practice.material.status.action": "Kontrollera uppladdningen",
+          "practice.material.template.body": "Reflektionsmallen visas med de fält du får använda.",
+          "practice.material.upload.action": "Ladda upp PDF-filen",
+          "practice.material.upload.failed": "PDF-filen kunde inte göras klar. Du kan försöka med en ny uppladdning.",
+          "practice.material.upload.pending": "PDF-filen väntar på uppladdning.",
+          "practice.material.upload.processing": "PDF-filen bearbetas. Kontrollera status igen.",
+          "practice.material.upload.ready": "PDF-filen är klar att registreras som mall.",
+          "practice.material.upload.received": "PDF-filen har tagits emot. Slutför uppladdningen för att fortsätta.",
+          "practice.material.upload.uploaded": "Uppladdningen är slutförd. Kontrollera status för att fortsätta.",
+          "practice.reflection.feedback_given": "Hur jag återkopplade",
+          "practice.reflection.fields_restricted": "Vissa reflektionsfält är inte tillgängliga innan Avelis granskning är klar.",
+          "practice.reflection.learning": "Vad jag lärde mig",
+          "practice.reflection.recipient": "Mottagare",
+          "practice.reflection.session_date": "Datum",
+          "practice.reflection.work_performed": "Vilket energiarbete jag utförde"
+        },
+        "hash": "sha256:13ffd43d5ce00c51c8889d0e57b95f9deee5bad9a16162cdd08d6079b3ea40ff"
+      }
+    ]
+  },
+  "pinned": {
+    "read_state": "pinned",
+    "course_family_id": "00000000-0000-4000-8000-000000000302",
+    "qualification_round_ref": "59166f6a-a513-582d-ab4b-939e5da7fe9a",
+    "requirements_version_ref": "72489eb7-6fc0-5952-b189-6f17e3ae74b0",
+    "items": [
+      {
+        "requirement_type": "subtests",
+        "fulfilled": true,
+        "presentation": {
+          "title": "Delprov",
+          "body": "Klart"
+        }
+      },
+      {
+        "requirement_type": "final_exam",
+        "fulfilled": true,
+        "presentation": {
+          "title": "Slutprov",
+          "body": "Klart"
+        }
+      },
+      {
+        "requirement_type": "practice",
+        "fulfilled": false,
+        "presentation": {
+          "title": "Praktik",
+          "body": "Räknade godkännanden: 0 från diplomerade mottagare (3 krävs), eller 0 från lärare (1 krävs)."
+        }
+      }
+    ],
+    "practice_definition": {
+      "qualification_policy": {
+        "kind": "qualified_recipients_or_teacher_v1",
+        "peer_approvals_required": 3,
+        "teacher_approvals_required": 1
+      },
+      "required_duration_minutes": 45,
+      "material": {
+        "content_ref": "72489eb7-6fc0-5952-b189-6f17e3ae74b0",
+        "method_text": "Synthetic method for the transport control.",
+        "pdf_template_refs": [
+          "8cad54da-a3b9-5554-9d36-698c913bd0fb",
+          "8d8494f5-b2be-5dea-bb44-c27df132f8ea",
+          "bf2b6792-4d31-5f65-b0d3-7fa660598cc9"
+        ],
+        "reflection_template_ref": "c3-reflection:00000000-0000-4000-8000-000000000302:sha256:6e33de4f0e6562c15328ba241fe8c207317f5b012269db6f39211f2d9e98ccc9",
+        "reference_presentation": {
+          "pdf_templates": [
+            {
+              "ref": "8cad54da-a3b9-5554-9d36-698c913bd0fb",
+              "presentation": {
+                "label": "synthetic-200.pdf"
+              }
+            },
+            {
+              "ref": "8d8494f5-b2be-5dea-bb44-c27df132f8ea",
+              "presentation": {
+                "label": "synthetic-300.pdf"
+              }
+            },
+            {
+              "ref": "bf2b6792-4d31-5f65-b0d3-7fa660598cc9",
+              "presentation": {
+                "label": "Vit_magiker_feedback_.pdf"
+              }
+            }
+          ],
+          "reflection_template": {
+            "ref": "c3-reflection:00000000-0000-4000-8000-000000000302:sha256:6e33de4f0e6562c15328ba241fe8c207317f5b012269db6f39211f2d9e98ccc9",
+            "presentation": {
+              "label": "Synthetic Template"
+            }
+          }
+        },
+        "presentation": {
+          "title": "Så genomför du praktiken",
+          "body": "Du kan träna med alla behöriga mottagare. För att uppfylla praktikkravet krävs godkännanden från tre olika mottagare med giltigt diplom i kursfamiljen eller från en lärare som själv är mottagare. Mottagaren ska ha samma behörighetsgrund både när bokningen accepteras och när svaret lämnas. Varje session ska vara 45 minuter."
+        }
+      }
+    },
+    "diploma_progress": {
+      "state": "pending_practice",
+      "qualification_round_ref": "59166f6a-a513-582d-ab4b-939e5da7fe9a",
+      "requirements_version_ref": "72489eb7-6fc0-5952-b189-6f17e3ae74b0"
+    },
+    "credential": null,
+    "actions": [],
+    "optional_pro": null,
+    "presentation": {
+      "title": "Inför diplomering",
+      "body": "Det här är kraven som låstes när du klarade slutprovet."
+    },
+    "text_bundles": [
+      {
+        "bundle_id": "assessment.learner.v1",
+        "locale": "sv-SE",
+        "version": "2026-10-30.dpp-m01-m03",
+        "texts": {
+          "assessment.learner.attempt.open.title": "Du har ett pågående slutprovsförsök",
+          "assessment.learner.attempt.identity": "Provversion {version} · startat {tidpunkt}",
+          "assessment.learner.attempt.resume.body": "Fortsätt samma försök med samma frågor i samma ordning.",
+          "assessment.learner.attempt.resume": "Fortsätt försöket",
+          "assessment.learner.attempt.open": "Visa försöket",
+          "assessment.learner.attempt.unsaved_answers": "Svar som inte har lämnats in sparas inte mellan besök. När du öppnar provet igen får du samma frågor och svarar på dem på nytt.",
+          "assessment.learner.attempt.leave": "Lämna provvyn",
+          "assessment.learner.attempt.leave_hint": "Försöket är kvar tills du lämnar in, väljer att avbryta eller provversionen stängs. Svar som inte har lämnats in sparas inte när du lämnar vyn.",
+          "assessment.learner.attempt.leave_confirm.title": "Lämna provvyn?",
+          "assessment.learner.attempt.leave_confirm.body": "Svar som inte har lämnats in sparas inte när du lämnar vyn. Att lämna vyn avbryter inte försöket.",
+          "assessment.learner.attempt.leave_confirm.stay": "Stanna kvar",
+          "assessment.learner.attempt.cancel": "Avbryt försöket",
+          "assessment.learner.attempt.cancel.title": "Avbryta slutprovsförsöket?",
+          "assessment.learner.attempt.cancel.body": "Försöket avslutas utan rättning. Du behöver sedan vänta {karens_timmar} timmar innan du kan starta ett nytt slutprovsförsök i utbildningen. Vill du bara göra paus kan du lämna provvyn och fortsätta senare.",
+          "assessment.learner.attempt.cancel.confirm": "Ja, avbryt försöket",
+          "assessment.learner.attempt.cancel.keep": "Fortsätt med försöket",
+          "assessment.learner.attempt.cancelling": "Avbryter försöket…",
+          "assessment.learner.attempt.cancel_failed": "Det gick inte att bekräfta om försöket avbröts. Hämta det senaste läget innan du fortsätter.",
+          "assessment.learner.attempt.aborted.title": "Försöket är avbrutet",
+          "assessment.learner.attempt.aborted.body": "Du avbröt försöket {tidpunkt}. Det har inte rättats.",
+          "assessment.learner.attempt.next_start": "Du kan tidigast starta ett nytt slutprovsförsök {tidpunkt}. Då behöver de vanliga startvillkoren också vara uppfyllda.",
+          "assessment.learner.attempt.closed_legacy.title": "Ett tidigare försök har avslutats",
+          "assessment.learner.attempt.closed_legacy.body": "Det här försöket avslutades när Aveli gick över till ett pågående slutprovsförsök per person och utbildning. Det fick inget resultat och gav ingen ny väntetid.",
+          "assessment.learner.attempt.legacy.retained": "Försöket som behölls är på provversion {version} och startades {tidpunkt}.",
+          "assessment.learner.attempt.legacy.no_open": "Du har inget pågående slutprovsförsök kvar i utbildningen.",
+          "assessment.learner.attempt.closed_retired.title": "Provversionen är stängd",
+          "assessment.learner.attempt.closed_retired.body": "Provversion {version} har stängts och ditt pågående försök har avslutats utan rättning. Avslutet ger ingen ny väntetid.",
+          "assessment.learner.attempt.next.available": "En ny provversion är tillgänglig. Du kan starta ett nytt försök.",
+          "assessment.learner.attempt.next.unavailable": "Det finns ännu ingen tillgänglig provversion att starta.",
+          "assessment.learner.attempt.next.blocked": "Innan du kan starta ett nytt försök behöver du uppfylla de aktuella startvillkoren.",
+          "assessment.learner.attempt.next.start": "Starta ett nytt försök",
+          "assessment.learner.refused.attempt_closed": "Försöket är avslutat och kan inte fortsättas eller lämnas in. Hämta det senaste läget.",
+          "assessment.learner.refused.command_conflict": "Den här begäran stämmer inte med det registrerade försöket. Hämta det senaste läget.",
+          "assessment.learner.refused.client_refresh_required": "Provflödet har uppdaterats. Ladda om sidan innan du fortsätter.",
+          "assessment.learner.subtest.row.title": "Delprov {n} · efter lektion {lektion} · {antal} frågor",
+          "assessment.learner.subtest.row.locked": "Låst · markera lektion {lektion} som klar först",
+          "assessment.learner.subtest.row.ready": "Redo",
+          "assessment.learner.subtest.row.passed": "Klart · {rätt} av {antal} rätt · {datum}",
+          "assessment.learner.subtest.row.retired": "Stängt · läraren publicerar en ny version",
+          "assessment.learner.subtest.intro.title": "Delprov {n} av {total}",
+          "assessment.learner.subtest.intro.body": "{antal} frågor. Alla rätt krävs. Du kan göra om delprovet så många gånger du vill, och du får ett nytt urval frågor varje gång.",
+          "assessment.learner.subtest.intro.cta": "Starta delprovet",
+          "assessment.learner.question.boolean.true": "Sant",
+          "assessment.learner.question.boolean.false": "Falskt",
+          "assessment.learner.question.single.help": "Välj ett alternativ.",
+          "assessment.learner.question.multi.help": "Markera alla alternativ som stämmer.",
+          "assessment.learner.question.progress": "Fråga {n} av {total}",
+          "assessment.learner.question.next": "Nästa",
+          "assessment.learner.subtest.result.passed.title": "{rätt} av {antal} rätt.",
+          "assessment.learner.subtest.result.passed.body": "Delprovet är klart.",
+          "assessment.learner.subtest.result.failed.title": "{rätt} av {antal} rätt.",
+          "assessment.learner.subtest.result.failed.body": "Alla rätt krävs. Det här behöver du läsa om:",
+          "assessment.learner.subtest.result.wrong_item": "Fråga {n} · {lektion} · block {block}",
+          "assessment.learner.subtest.result.retry": "Gör om delprovet",
+          "assessment.learner.result.back": "Tillbaka till kursen",
+          "assessment.learner.gate.row.title": "Slutprov",
+          "assessment.learner.gate.row.locked": "Låst · {saknas}",
+          "assessment.learner.gate.row.ready": "Redo · {antal} frågor · alla rätt krävs",
+          "assessment.learner.gate.row.passed": "Klart · diplom utfärdat {datum}",
+          "assessment.learner.gate.row.credential": "Diplomerad {titel}. Diplom utfärdat av Aveli {datum}, provversion {version}. Diplomnummer {nummer}.",
+          "assessment.learner.gate.row.credential_revoked": "Diplomet är återkallat. Ditt tidigare provresultat finns kvar.",
+          "assessment.learner.gate.saknas.lessons_and_subtests": "Lektioner kvar: {lektioner} · Delprov kvar: {delprov}",
+          "assessment.learner.gate.saknas.lessons": "Lektioner kvar: {lektioner}",
+          "assessment.learner.gate.saknas.subtests": "Delprov kvar: {delprov}",
+          "assessment.learner.gate.checklist.title": "Innan slutprovet",
+          "assessment.learner.gate.checklist.course_done": "alla lektioner och delprov klara",
+          "assessment.learner.gate.item.not_completed": "Inte klar",
+          "assessment.learner.gate.item.locked": "Låst",
+          "assessment.learner.gate.item.cannot_complete": "Kan inte avslutas · läraren är underrättad",
+          "assessment.learner.gate.item.must_republish": "Måste publiceras om · läraren är underrättad",
+          "assessment.learner.gate.item.open": "Öppna",
+          "assessment.learner.gate.item.do": "Gör",
+          "assessment.learner.gate.checklist.cta": "Fortsätt där du var",
+          "assessment.learner.diploma.intro.title": "Slutprov",
+          "assessment.learner.diploma.intro.body": "{lararens} frågor från hela utbildningen och {aveli} frågor från Aveli om vad du får och inte får säga och göra som diplomerad. Alla rätt krävs. Varje nytt försök får ett nytt urval frågor. Du kan ha ett pågående slutprovsförsök i utbildningen åt gången och fortsätta det senare med samma frågor. Efter ett underkänt försök eller om du själv avbryter behöver du vänta {karens_timmar} timmar innan du kan starta ett nytt.",
+          "assessment.learner.diploma.intro.examiner": "Examinator: {namn}",
+          "assessment.learner.diploma.conduct.title": "Innan du börjar",
+          "assessment.learner.diploma.conduct.accept": "Jag har läst och godkänner",
+          "assessment.learner.diploma.intro.cta": "Starta slutprovet",
+          "assessment.learner.diploma.result.failed.title": "{procent} % rätt.",
+          "assessment.learner.diploma.result.failed.body": "Alla rätt krävs. Du kan göra om provet {tidpunkt}.",
+          "assessment.learner.diploma.result.failed.requirement": "Alla rätt krävs.",
+          "assessment.learner.diploma.cooldown": "Nästa försök: {tidpunkt}",
+          "assessment.learner.refused.gate_closed": "Slutprovet är inte öppet än. Se vad som saknas.",
+          "assessment.learner.refused.cooldown_active": "Du behöver vänta till {tidpunkt} innan du kan starta ett nytt slutprovsförsök.",
+          "assessment.learner.refused.conduct_not_accepted": "Läs och godkänn reglerna innan du börjar.",
+          "assessment.learner.refused.version_retired": "Den här versionen av provet är stängd. Läraren publicerar en ny version.",
+          "assessment.learner.gate.row.title_pending": "Slutprov",
+          "assessment.learner.loading": "Hämtar provet…",
+          "assessment.learner.load_failed": "Provet kunde inte hämtas. Försök igen.",
+          "assessment.learner.starting": "Startar provet…",
+          "assessment.learner.start_failed": "Det gick inte att bekräfta att provet startade. Hämta det senaste läget innan du försöker igen.",
+          "assessment.learner.submitting": "Lämnar in dina svar…",
+          "assessment.learner.submit_failed": "Det gick inte att bekräfta inlämningen. Dina svar finns kvar här. Hämta resultatet innan du försöker lämna in igen.",
+          "assessment.learner.result.loading": "Hämtar resultatet…",
+          "assessment.learner.result.load_failed": "Resultatet kunde inte hämtas. Försök igen.",
+          "assessment.learner.retry": "Försök igen",
+          "assessment.learner.refresh": "Hämta senaste läget",
+          "assessment.learner.result.reload": "Hämta resultatet",
+          "assessment.learner.submit": "Lämna in svaren",
+          "assessment.learner.refused.assessment_not_found": "Provet kunde inte hittas.",
+          "assessment.learner.refused.access_denied": "Du har inte tillgång till det här provet.",
+          "assessment.learner.refused.assessment_retired": "Det här provet är stängt. Gå tillbaka till kursen för att se aktuella prov.",
+          "assessment.learner.refused.surface_not_lit": "Proven är inte tillgängliga ännu.",
+          "assessment.learner.refused.already_submitted": "Försöket är redan inlämnat. Hämta resultatet.",
+          "assessment.learner.refused.attempt_not_submitted": "Försöket är inte inlämnat ännu.",
+          "assessment.learner.refused.assessment_integrity_invalid": "Provet kan inte användas just nu eftersom provunderlaget behöver kontrolleras. Dina tidigare resultat finns kvar.",
+          "assessment.learner.refused.answers_invalid": "Svaren kunde inte tas emot. Kontrollera att varje fråga har ett svar och försök igen.",
+          "assessment.learner.refused.conduct_text_version_unknown": "Reglerna har uppdaterats. Läs och godkänn den aktuella texten innan du börjar.",
+          "assessment.learner.administration.title": "Slutprovet är inte redo ännu",
+          "assessment.learner.administration.body": "Läraren eller Aveli behöver slutföra förberedelserna innan du kan börja. Dina avklarade lektioner och delprov finns kvar.",
+          "assessment.learner.administration.definition_missing": "Diplomets uppgifter är inte färdiga.",
+          "assessment.learner.administration.title_not_approved": "Diplomtiteln väntar på Avelis godkännande.",
+          "assessment.learner.administration.signature_missing": "Examinatorns signatur saknas.",
+          "assessment.learner.administration.quality_assurance_missing": "Lärarens bekräftelse av kvalitetsförsäkran saknas.",
+          "assessment.learner.administration.assessment_not_bound": "Slutprovet är ännu inte kopplat till diplomet.",
+          "assessment.learner.administration.version_not_approved": "Provversionen är ännu inte publicerad och godkänd för diplomering.",
+          "assessment.learner.administration.version_retired": "Provversionen är stängd. En ny version behöver publiceras.",
+          "assessment.learner.administration.definition_inactive": "Diplomet är inte klart för utfärdande.",
+          "assessment.learner.administration.conduct_unavailable": "Regelverkstexten är inte klar för godkännande.",
+          "assessment.learner.administration.aveli_part_missing": "Avelis kvalitetsförsäkransfrågor är ännu inte publicerade.",
+          "assessment.learner.administration.bank_too_small": "Frågebanken behöver kompletteras innan provet kan starta.",
+          "assessment.learner.administration.changed_on_submit": "Förutsättningarna för slutprovet har ändrats. Inlämningen kunde inte slutföras. Hämta det senaste läget.",
+          "assessment.learner.subtest.row.title.course": "Delprov för steg {steg} · {antal} frågor",
+          "assessment.learner.subtest.row.locked.course": "Låst · lektioner kvar i steget: {kvar}",
+          "assessment.learner.subtest.intro.title.course": "Delprov för steg {steg}",
+          "assessment.learner.subtest.purpose": "Delprovet visar att du har tagit till dig steget. Aktiva publicerade delprov ska vara godkända före slutprovet.",
+          "assessment.learner.gate.pointer.row": "Slutprov efter steg {sista} · Delprov kvar i det här steget: {kvar}",
+          "assessment.learner.gate.pointer.step_end": "Gör delprovet för steg {steg}",
+          "assessment.learner.gate.pointer.last_step_end": "Nu väntar slutprovet",
+          "assessment.learner.administration.requirements_not_published": "Slutprovet kan inte starta ännu. Utbildningens kravlista behöver publiceras.",
+          "assessment.learner.diploma.recovery.not_applicable": "Bevisåterställning gäller inte det här försöket. Hämta det senaste läget.",
+          "assessment.learner.diploma.recovery.recorded": "Aveli har tagit emot ärendet om ditt underlag. Dina tidigare resultat finns kvar. Du behöver inte göra om provet.",
+          "assessment.learner.diploma.recovery.request": "Begär hjälp med underlaget",
+          "assessment.learner.diploma.recovery.required": "Underlaget behöver återställas av Aveli. Dina tidigare resultat finns kvar. Du behöver inte göra om provet.",
+          "assessment.learner.diploma.recovery.view": "Visa ärendet",
+          "assessment.learner.diploma.restart.action": "Påbörja en ny omgång",
+          "assessment.learner.diploma.restart.body": "En ny omgång kräver ett nytt slutprov med ny accept av uppförandereglerna och därefter ny praktik. Godkända delprov behöver du inte göra om. Tidigare praktikbekräftelser räknas inte. Samma mottagare kan bekräfta igen efter den nya praktiken.",
+          "assessment.learner.diploma.result.passed_pending.action": "Visa mina krav",
+          "assessment.learner.diploma.result.passed_pending.body": "Praktiken återstår. Diplomet utfärdas automatiskt när dina praktikkrav är uppfyllda.",
+          "assessment.learner.diploma.result.passed_pending.title": "Slutprovet är godkänt.",
+          "assessment.learner.gate.row.passed_pending": "Slutprovet är godkänt · Praktik återstår",
+          "assessment.learner.requirements.continue_round": "Fortsätt din omgång",
+          "assessment.learner.requirements.final_exam": "Slutprov",
+          "assessment.learner.requirements.fulfilled": "Klart",
+          "assessment.learner.requirements.historical": "Det här diplomet utfärdades innan den nya kravlistan infördes. Diplomets historik finns kvar.",
+          "assessment.learner.requirements.material_body": "Genomför praktiken med minst {krav} mottagare. Varje mottagare räknas en gång. Varje session ska vara {minuter} minuter.",
+          "assessment.learner.requirements.material_body_qualified": "Du kan träna med alla behöriga mottagare. För att uppfylla praktikkravet krävs godkännanden från tre olika mottagare med giltigt diplom i kursfamiljen eller från en lärare som själv är mottagare. Mottagaren ska ha samma behörighetsgrund både när bokningen accepteras och när svaret lämnas. Varje session ska vara {minuter} minuter.",
+          "assessment.learner.requirements.material_title": "Så genomför du praktiken",
+          "assessment.learner.requirements.pinned": "Det här är kraven som låstes när du klarade slutprovet.",
+          "assessment.learner.requirements.practice": "Praktik",
+          "assessment.learner.requirements.practice_locked": "Praktiken öppnas när du har klarat slutprovet.",
+          "assessment.learner.requirements.practice_progress": "{antal} av {krav} mottagares bekräftelser har räknats.",
+          "assessment.learner.requirements.practice_progress_qualified": "Räknade godkännanden: {antal_diplomerade} från diplomerade mottagare (3 krävs), eller {antal_larare} från lärare (1 krävs).",
+          "assessment.learner.requirements.preview": "Kraven låses när du klarar slutprovet.",
+          "assessment.learner.requirements.pro_optional": "Aveli Pro · valfritt",
+          "assessment.learner.requirements.pro_unavailable": "Pro-valet kan inte visas just nu. Praktik och diplom påverkas inte.",
+          "assessment.learner.requirements.remaining": "Återstår",
+          "assessment.learner.requirements.restart_changed": "Läget för omstarten har ändrats. Hämta det senaste läget innan du fortsätter.",
+          "assessment.learner.requirements.restart_required": "Öppna omstarten från ditt återkallade diplom innan du startar slutprovet.",
+          "assessment.learner.requirements.subtests": "Delprov",
+          "assessment.learner.requirements.title": "Inför diplomering",
+          "assessment.learner.requirements.transition_pending": "Aveli behöver slutföra övergången för ditt pågående försök. Ditt försök finns kvar. Du behöver inte starta om det.",
+          "assessment.learner.requirements.unpublished": "Utbildningens kravlista är inte publicerad ännu.",
+          "assessment.learner.requirements.unsupported": "Kravunderlaget behöver rättas av Aveli. Dina tidigare resultat finns kvar.",
+          "assessment.learner.requirements.version_mismatch": "Länken stämmer inte med din kravlista. Öppna dina krav igen."
+        },
+        "hash": "sha256:33468bb02b56ff353e3da4383893f80d0cdae18092514ac824a201d0e6cb218c"
+      }
+    ]
+  },
+  "pinned_template": {
+    "course_family_id": "00000000-0000-4000-8000-000000000302",
+    "material_ref": "c3-reflection:00000000-0000-4000-8000-000000000302:sha256:6e33de4f0e6562c15328ba241fe8c207317f5b012269db6f39211f2d9e98ccc9",
+    "presentation": {
+      "title": "Synthetic Template",
+      "body": "Reflektionsmallen visas med de fält du får använda."
+    },
+    "kind": "reflection_template",
+    "template": {
+      "template_ref": "c3-reflection:00000000-0000-4000-8000-000000000302:sha256:6e33de4f0e6562c15328ba241fe8c207317f5b012269db6f39211f2d9e98ccc9",
+      "label": "Synthetic Template",
+      "fields": [
+        {
+          "field_id": "recipient",
+          "source_heading": "Recipient",
+          "label": "Recipient",
+          "access": "read_only"
+        },
+        {
+          "field_id": "session_date",
+          "source_heading": "Session date",
+          "label": "Session date",
+          "access": "read_only"
+        },
+        {
+          "field_id": "work_performed",
+          "source_heading": "Work performed",
+          "label": "Work performed",
+          "access": "editable"
+        },
+        {
+          "field_id": "feedback_given",
+          "source_heading": "Feedback given",
+          "label": "Feedback given",
+          "access": "editable"
+        },
+        {
+          "field_id": "learning",
+          "source_heading": "Learning",
+          "label": "Learning",
+          "access": "editable"
+        }
+      ],
+      "fields_restricted": true,
+      "restricted_presentation": {
+        "body": "Vissa reflektionsfält är inte tillgängliga innan Avelis granskning är klar."
+      }
+    },
+    "media": null,
+    "actions": [],
+    "text_bundles": [
+      {
+        "bundle_id": "practice.material.v1",
+        "locale": "sv-SE",
+        "version": "2026-10-30.dpp-m01-m03",
+        "texts": {
+          "practice.bootstrap.material.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+          "practice.bootstrap.material.loading": "Hämtar underlaget…",
+          "practice.bootstrap.material.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+          "practice.bootstrap.material.retry": "Försök igen",
+          "practice.bootstrap.material.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+          "practice.material.catalog.action": "Gå till mallmaterialet",
+          "practice.material.catalog.body": "Välj material som ska följa kursfamiljens praktikkrav.",
+          "practice.material.catalog.title": "Mallmaterial för praktiken",
+          "practice.material.complete.action": "Slutför uppladdningen",
+          "practice.material.filename.label": "PDF-fil",
+          "practice.material.label.label": "Mallens namn",
+          "practice.material.open.action": "Öppna PDF-mallen",
+          "practice.material.pdf.body": "Det här är PDF-mallen som hör till den valda materialversionen.",
+          "practice.material.refresh.action": "Läs kraven igen",
+          "practice.material.refused.access": "Du har inte tillgång till det här materialet.",
+          "practice.material.refused.command_conflict": "Den här begäran har redan använts för ett annat innehåll. Försök igen med en ny begäran.",
+          "practice.material.refused.expired": "Uppladdningstiden har gått ut. Starta en ny uppladdning.",
+          "practice.material.refused.invalid": "Kontrollera PDF-filen och mallens namn och försök igen.",
+          "practice.material.refused.not_found": "Materialet finns inte tillgängligt här.",
+          "practice.material.refused.not_ready": "PDF-filen är inte klar att registreras. Kontrollera uppladdningen igen.",
+          "practice.material.refused.preview_changed": "Kraven har ändrats sedan du öppnade förhandsvisningen. Läs kraven igen.",
+          "practice.material.refused.revision_conflict": "Materialet har redan en fast version. Läs materialet igen innan du fortsätter.",
+          "practice.material.refused.too_large": "PDF-filen är för stor för uppladdning.",
+          "practice.material.refused.unavailable": "Materialet kunde inte hämtas just nu. Försök igen senare.",
+          "practice.material.refused.upload_state": "Uppladdningen kan inte fortsätta i sitt nuvarande läge. Kontrollera status igen.",
+          "practice.material.register.action": "Lägg till en PDF-mall",
+          "practice.material.registered": "PDF-mallen är sparad och kan väljas i kravlistan.",
+          "practice.material.save.action": "Spara PDF-mallen",
+          "practice.material.status.action": "Kontrollera uppladdningen",
+          "practice.material.template.body": "Reflektionsmallen visas med de fält du får använda.",
+          "practice.material.upload.action": "Ladda upp PDF-filen",
+          "practice.material.upload.failed": "PDF-filen kunde inte göras klar. Du kan försöka med en ny uppladdning.",
+          "practice.material.upload.pending": "PDF-filen väntar på uppladdning.",
+          "practice.material.upload.processing": "PDF-filen bearbetas. Kontrollera status igen.",
+          "practice.material.upload.ready": "PDF-filen är klar att registreras som mall.",
+          "practice.material.upload.received": "PDF-filen har tagits emot. Slutför uppladdningen för att fortsätta.",
+          "practice.material.upload.uploaded": "Uppladdningen är slutförd. Kontrollera status för att fortsätta.",
+          "practice.reflection.feedback_given": "Hur jag återkopplade",
+          "practice.reflection.fields_restricted": "Vissa reflektionsfält är inte tillgängliga innan Avelis granskning är klar.",
+          "practice.reflection.learning": "Vad jag lärde mig",
+          "practice.reflection.recipient": "Mottagare",
+          "practice.reflection.session_date": "Datum",
+          "practice.reflection.work_performed": "Vilket energiarbete jag utförde"
+        },
+        "hash": "sha256:13ffd43d5ce00c51c8889d0e57b95f9deee5bad9a16162cdd08d6079b3ea40ff"
+      }
+    ]
+  },
+  "pinned_pdfs": [
+    {
+      "course_family_id": "00000000-0000-4000-8000-000000000302",
+      "material_ref": "8cad54da-a3b9-5554-9d36-698c913bd0fb",
+      "presentation": {
+        "title": "synthetic-200.pdf",
+        "body": "Det här är PDF-mallen som hör till den valda materialversionen."
+      },
+      "kind": "pdf_template",
+      "media": {
+        "media_id": "8cad54da-a3b9-5554-9d36-698c913bd0fb",
+        "state": "ready",
+        "resolved_url": "/course-families/00000000-0000-4000-8000-000000000302/qualification-rounds/59166f6a-a513-582d-ab4b-939e5da7fe9a/practice-materials/8cad54da-a3b9-5554-9d36-698c913bd0fb/content?requirements_version_ref=72489eb7-6fc0-5952-b189-6f17e3ae74b0"
+      },
+      "actions": [
+        {
+          "kind": "open_pdf",
+          "target": {
+            "method": "GET",
+            "href": "/course-families/00000000-0000-4000-8000-000000000302/qualification-rounds/59166f6a-a513-582d-ab4b-939e5da7fe9a/practice-materials/8cad54da-a3b9-5554-9d36-698c913bd0fb/content?requirements_version_ref=72489eb7-6fc0-5952-b189-6f17e3ae74b0"
+          },
+          "presentation": {
+            "label": "Öppna PDF-mallen"
+          }
+        }
+      ],
+      "text_bundles": [
+        {
+          "bundle_id": "practice.material.v1",
+          "locale": "sv-SE",
+          "version": "2026-10-30.dpp-m01-m03",
+          "texts": {
+            "practice.bootstrap.material.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+            "practice.bootstrap.material.loading": "Hämtar underlaget…",
+            "practice.bootstrap.material.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+            "practice.bootstrap.material.retry": "Försök igen",
+            "practice.bootstrap.material.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+            "practice.material.catalog.action": "Gå till mallmaterialet",
+            "practice.material.catalog.body": "Välj material som ska följa kursfamiljens praktikkrav.",
+            "practice.material.catalog.title": "Mallmaterial för praktiken",
+            "practice.material.complete.action": "Slutför uppladdningen",
+            "practice.material.filename.label": "PDF-fil",
+            "practice.material.label.label": "Mallens namn",
+            "practice.material.open.action": "Öppna PDF-mallen",
+            "practice.material.pdf.body": "Det här är PDF-mallen som hör till den valda materialversionen.",
+            "practice.material.refresh.action": "Läs kraven igen",
+            "practice.material.refused.access": "Du har inte tillgång till det här materialet.",
+            "practice.material.refused.command_conflict": "Den här begäran har redan använts för ett annat innehåll. Försök igen med en ny begäran.",
+            "practice.material.refused.expired": "Uppladdningstiden har gått ut. Starta en ny uppladdning.",
+            "practice.material.refused.invalid": "Kontrollera PDF-filen och mallens namn och försök igen.",
+            "practice.material.refused.not_found": "Materialet finns inte tillgängligt här.",
+            "practice.material.refused.not_ready": "PDF-filen är inte klar att registreras. Kontrollera uppladdningen igen.",
+            "practice.material.refused.preview_changed": "Kraven har ändrats sedan du öppnade förhandsvisningen. Läs kraven igen.",
+            "practice.material.refused.revision_conflict": "Materialet har redan en fast version. Läs materialet igen innan du fortsätter.",
+            "practice.material.refused.too_large": "PDF-filen är för stor för uppladdning.",
+            "practice.material.refused.unavailable": "Materialet kunde inte hämtas just nu. Försök igen senare.",
+            "practice.material.refused.upload_state": "Uppladdningen kan inte fortsätta i sitt nuvarande läge. Kontrollera status igen.",
+            "practice.material.register.action": "Lägg till en PDF-mall",
+            "practice.material.registered": "PDF-mallen är sparad och kan väljas i kravlistan.",
+            "practice.material.save.action": "Spara PDF-mallen",
+            "practice.material.status.action": "Kontrollera uppladdningen",
+            "practice.material.template.body": "Reflektionsmallen visas med de fält du får använda.",
+            "practice.material.upload.action": "Ladda upp PDF-filen",
+            "practice.material.upload.failed": "PDF-filen kunde inte göras klar. Du kan försöka med en ny uppladdning.",
+            "practice.material.upload.pending": "PDF-filen väntar på uppladdning.",
+            "practice.material.upload.processing": "PDF-filen bearbetas. Kontrollera status igen.",
+            "practice.material.upload.ready": "PDF-filen är klar att registreras som mall.",
+            "practice.material.upload.received": "PDF-filen har tagits emot. Slutför uppladdningen för att fortsätta.",
+            "practice.material.upload.uploaded": "Uppladdningen är slutförd. Kontrollera status för att fortsätta.",
+            "practice.reflection.feedback_given": "Hur jag återkopplade",
+            "practice.reflection.fields_restricted": "Vissa reflektionsfält är inte tillgängliga innan Avelis granskning är klar.",
+            "practice.reflection.learning": "Vad jag lärde mig",
+            "practice.reflection.recipient": "Mottagare",
+            "practice.reflection.session_date": "Datum",
+            "practice.reflection.work_performed": "Vilket energiarbete jag utförde"
+          },
+          "hash": "sha256:13ffd43d5ce00c51c8889d0e57b95f9deee5bad9a16162cdd08d6079b3ea40ff"
+        }
+      ]
+    },
+    {
+      "course_family_id": "00000000-0000-4000-8000-000000000302",
+      "material_ref": "8d8494f5-b2be-5dea-bb44-c27df132f8ea",
+      "presentation": {
+        "title": "synthetic-300.pdf",
+        "body": "Det här är PDF-mallen som hör till den valda materialversionen."
+      },
+      "kind": "pdf_template",
+      "media": {
+        "media_id": "8d8494f5-b2be-5dea-bb44-c27df132f8ea",
+        "state": "ready",
+        "resolved_url": "/course-families/00000000-0000-4000-8000-000000000302/qualification-rounds/59166f6a-a513-582d-ab4b-939e5da7fe9a/practice-materials/8d8494f5-b2be-5dea-bb44-c27df132f8ea/content?requirements_version_ref=72489eb7-6fc0-5952-b189-6f17e3ae74b0"
+      },
+      "actions": [
+        {
+          "kind": "open_pdf",
+          "target": {
+            "method": "GET",
+            "href": "/course-families/00000000-0000-4000-8000-000000000302/qualification-rounds/59166f6a-a513-582d-ab4b-939e5da7fe9a/practice-materials/8d8494f5-b2be-5dea-bb44-c27df132f8ea/content?requirements_version_ref=72489eb7-6fc0-5952-b189-6f17e3ae74b0"
+          },
+          "presentation": {
+            "label": "Öppna PDF-mallen"
+          }
+        }
+      ],
+      "text_bundles": [
+        {
+          "bundle_id": "practice.material.v1",
+          "locale": "sv-SE",
+          "version": "2026-10-30.dpp-m01-m03",
+          "texts": {
+            "practice.bootstrap.material.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+            "practice.bootstrap.material.loading": "Hämtar underlaget…",
+            "practice.bootstrap.material.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+            "practice.bootstrap.material.retry": "Försök igen",
+            "practice.bootstrap.material.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+            "practice.material.catalog.action": "Gå till mallmaterialet",
+            "practice.material.catalog.body": "Välj material som ska följa kursfamiljens praktikkrav.",
+            "practice.material.catalog.title": "Mallmaterial för praktiken",
+            "practice.material.complete.action": "Slutför uppladdningen",
+            "practice.material.filename.label": "PDF-fil",
+            "practice.material.label.label": "Mallens namn",
+            "practice.material.open.action": "Öppna PDF-mallen",
+            "practice.material.pdf.body": "Det här är PDF-mallen som hör till den valda materialversionen.",
+            "practice.material.refresh.action": "Läs kraven igen",
+            "practice.material.refused.access": "Du har inte tillgång till det här materialet.",
+            "practice.material.refused.command_conflict": "Den här begäran har redan använts för ett annat innehåll. Försök igen med en ny begäran.",
+            "practice.material.refused.expired": "Uppladdningstiden har gått ut. Starta en ny uppladdning.",
+            "practice.material.refused.invalid": "Kontrollera PDF-filen och mallens namn och försök igen.",
+            "practice.material.refused.not_found": "Materialet finns inte tillgängligt här.",
+            "practice.material.refused.not_ready": "PDF-filen är inte klar att registreras. Kontrollera uppladdningen igen.",
+            "practice.material.refused.preview_changed": "Kraven har ändrats sedan du öppnade förhandsvisningen. Läs kraven igen.",
+            "practice.material.refused.revision_conflict": "Materialet har redan en fast version. Läs materialet igen innan du fortsätter.",
+            "practice.material.refused.too_large": "PDF-filen är för stor för uppladdning.",
+            "practice.material.refused.unavailable": "Materialet kunde inte hämtas just nu. Försök igen senare.",
+            "practice.material.refused.upload_state": "Uppladdningen kan inte fortsätta i sitt nuvarande läge. Kontrollera status igen.",
+            "practice.material.register.action": "Lägg till en PDF-mall",
+            "practice.material.registered": "PDF-mallen är sparad och kan väljas i kravlistan.",
+            "practice.material.save.action": "Spara PDF-mallen",
+            "practice.material.status.action": "Kontrollera uppladdningen",
+            "practice.material.template.body": "Reflektionsmallen visas med de fält du får använda.",
+            "practice.material.upload.action": "Ladda upp PDF-filen",
+            "practice.material.upload.failed": "PDF-filen kunde inte göras klar. Du kan försöka med en ny uppladdning.",
+            "practice.material.upload.pending": "PDF-filen väntar på uppladdning.",
+            "practice.material.upload.processing": "PDF-filen bearbetas. Kontrollera status igen.",
+            "practice.material.upload.ready": "PDF-filen är klar att registreras som mall.",
+            "practice.material.upload.received": "PDF-filen har tagits emot. Slutför uppladdningen för att fortsätta.",
+            "practice.material.upload.uploaded": "Uppladdningen är slutförd. Kontrollera status för att fortsätta.",
+            "practice.reflection.feedback_given": "Hur jag återkopplade",
+            "practice.reflection.fields_restricted": "Vissa reflektionsfält är inte tillgängliga innan Avelis granskning är klar.",
+            "practice.reflection.learning": "Vad jag lärde mig",
+            "practice.reflection.recipient": "Mottagare",
+            "practice.reflection.session_date": "Datum",
+            "practice.reflection.work_performed": "Vilket energiarbete jag utförde"
+          },
+          "hash": "sha256:13ffd43d5ce00c51c8889d0e57b95f9deee5bad9a16162cdd08d6079b3ea40ff"
+        }
+      ]
+    },
+    {
+      "course_family_id": "00000000-0000-4000-8000-000000000302",
+      "material_ref": "bf2b6792-4d31-5f65-b0d3-7fa660598cc9",
+      "presentation": {
+        "title": "Vit_magiker_feedback_.pdf",
+        "body": "Det här är PDF-mallen som hör till den valda materialversionen."
+      },
+      "kind": "pdf_template",
+      "media": {
+        "media_id": "bf2b6792-4d31-5f65-b0d3-7fa660598cc9",
+        "state": "ready",
+        "resolved_url": "/course-families/00000000-0000-4000-8000-000000000302/qualification-rounds/59166f6a-a513-582d-ab4b-939e5da7fe9a/practice-materials/bf2b6792-4d31-5f65-b0d3-7fa660598cc9/content?requirements_version_ref=72489eb7-6fc0-5952-b189-6f17e3ae74b0"
+      },
+      "actions": [
+        {
+          "kind": "open_pdf",
+          "target": {
+            "method": "GET",
+            "href": "/course-families/00000000-0000-4000-8000-000000000302/qualification-rounds/59166f6a-a513-582d-ab4b-939e5da7fe9a/practice-materials/bf2b6792-4d31-5f65-b0d3-7fa660598cc9/content?requirements_version_ref=72489eb7-6fc0-5952-b189-6f17e3ae74b0"
+          },
+          "presentation": {
+            "label": "Öppna PDF-mallen"
+          }
+        }
+      ],
+      "text_bundles": [
+        {
+          "bundle_id": "practice.material.v1",
+          "locale": "sv-SE",
+          "version": "2026-10-30.dpp-m01-m03",
+          "texts": {
+            "practice.bootstrap.material.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+            "practice.bootstrap.material.loading": "Hämtar underlaget…",
+            "practice.bootstrap.material.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+            "practice.bootstrap.material.retry": "Försök igen",
+            "practice.bootstrap.material.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+            "practice.material.catalog.action": "Gå till mallmaterialet",
+            "practice.material.catalog.body": "Välj material som ska följa kursfamiljens praktikkrav.",
+            "practice.material.catalog.title": "Mallmaterial för praktiken",
+            "practice.material.complete.action": "Slutför uppladdningen",
+            "practice.material.filename.label": "PDF-fil",
+            "practice.material.label.label": "Mallens namn",
+            "practice.material.open.action": "Öppna PDF-mallen",
+            "practice.material.pdf.body": "Det här är PDF-mallen som hör till den valda materialversionen.",
+            "practice.material.refresh.action": "Läs kraven igen",
+            "practice.material.refused.access": "Du har inte tillgång till det här materialet.",
+            "practice.material.refused.command_conflict": "Den här begäran har redan använts för ett annat innehåll. Försök igen med en ny begäran.",
+            "practice.material.refused.expired": "Uppladdningstiden har gått ut. Starta en ny uppladdning.",
+            "practice.material.refused.invalid": "Kontrollera PDF-filen och mallens namn och försök igen.",
+            "practice.material.refused.not_found": "Materialet finns inte tillgängligt här.",
+            "practice.material.refused.not_ready": "PDF-filen är inte klar att registreras. Kontrollera uppladdningen igen.",
+            "practice.material.refused.preview_changed": "Kraven har ändrats sedan du öppnade förhandsvisningen. Läs kraven igen.",
+            "practice.material.refused.revision_conflict": "Materialet har redan en fast version. Läs materialet igen innan du fortsätter.",
+            "practice.material.refused.too_large": "PDF-filen är för stor för uppladdning.",
+            "practice.material.refused.unavailable": "Materialet kunde inte hämtas just nu. Försök igen senare.",
+            "practice.material.refused.upload_state": "Uppladdningen kan inte fortsätta i sitt nuvarande läge. Kontrollera status igen.",
+            "practice.material.register.action": "Lägg till en PDF-mall",
+            "practice.material.registered": "PDF-mallen är sparad och kan väljas i kravlistan.",
+            "practice.material.save.action": "Spara PDF-mallen",
+            "practice.material.status.action": "Kontrollera uppladdningen",
+            "practice.material.template.body": "Reflektionsmallen visas med de fält du får använda.",
+            "practice.material.upload.action": "Ladda upp PDF-filen",
+            "practice.material.upload.failed": "PDF-filen kunde inte göras klar. Du kan försöka med en ny uppladdning.",
+            "practice.material.upload.pending": "PDF-filen väntar på uppladdning.",
+            "practice.material.upload.processing": "PDF-filen bearbetas. Kontrollera status igen.",
+            "practice.material.upload.ready": "PDF-filen är klar att registreras som mall.",
+            "practice.material.upload.received": "PDF-filen har tagits emot. Slutför uppladdningen för att fortsätta.",
+            "practice.material.upload.uploaded": "Uppladdningen är slutförd. Kontrollera status för att fortsätta.",
+            "practice.reflection.feedback_given": "Hur jag återkopplade",
+            "practice.reflection.fields_restricted": "Vissa reflektionsfält är inte tillgängliga innan Avelis granskning är klar.",
+            "practice.reflection.learning": "Vad jag lärde mig",
+            "practice.reflection.recipient": "Mottagare",
+            "practice.reflection.session_date": "Datum",
+            "practice.reflection.work_performed": "Vilket energiarbete jag utförde"
+          },
+          "hash": "sha256:13ffd43d5ce00c51c8889d0e57b95f9deee5bad9a16162cdd08d6079b3ea40ff"
+        }
+      ]
+    }
+  ]
+}

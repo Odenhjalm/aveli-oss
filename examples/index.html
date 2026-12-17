@@ -1,0 +1,407 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<style>
+:root{color-scheme:light dark;--paper:light-dark(#f6f5ee,#111b1c);--card:light-dark(#fffefa,#192525);--ink:light-dark(#152e2f,#e8eee8);--soft:light-dark(#495f61,#afc3c4);--rule:light-dark(#ced8d4,#405353);--accent:light-dark(#006452,#83e6c6);--wash:light-dark(#e1f3eb,#193e36);--flag:light-dark(#883e14,#ffc09c)}*{box-sizing:border-box}body{margin:0 auto;padding:24px clamp(14px,4vw,60px) 48px;max-width:1220px;background:var(--paper);color:var(--ink);font:16px/1.53 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main,section,article,aside,nav,div{min-width:0}body,code{overflow-wrap:anywhere}header,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{border-bottom:1px solid var(--rule);padding-bottom:14px}a{color:var(--accent);text-underline-offset:3px}small,.muted,footer{color:var(--soft);font-size:14px}h1,h2,h3,p{margin:0 0 12px}h1{font-size:clamp(30px,4.1vw,54px);line-height:1.04;letter-spacing:-.043em;margin:28px 0 12px}h2{font-size:clamp(23px,2.4vw,30px);letter-spacing:-.025em;line-height:1.18}h3{font-size:16px;margin:17px 0 4px}b.tag,.kicker,code{font:600 12px/1.55 ui-monospace,Menlo,monospace;letter-spacing:.04em;color:var(--accent)}.kicker{text-transform:uppercase;display:block;margin:0 0 7px}.panel{background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:clamp(14px,2vw,26px)}.band{background:var(--wash);padding:14px 18px;border-radius:12px;color:var(--accent)}.warn{color:var(--flag)}button,select,input{font:inherit;max-width:100%;color:var(--ink);background:var(--card);border:1px solid var(--rule);border-radius:9px;padding:10px 13px;min-height:44px}button{cursor:pointer;font-size:15px;font-weight:550}button:hover,button[aria-pressed=true]{border-color:var(--accent);background:var(--wash)}button[aria-pressed=true]{box-shadow:inset 0 -3px var(--accent)}button.primary{background:var(--accent);color:var(--paper)}:disabled{opacity:.55;cursor:default}input,select{width:100%}details,footer{border-top:1px solid var(--rule);padding-top:14px;margin-top:20px}summary{cursor:pointer;font-weight:600;margin-bottom:8px}.actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.grid{display:grid;grid-template-columns: minmax(0,1.05fr) minmax(0,1fr);gap:22px;margin-top:18px;align-items:start}.tabular{font-variant-numeric:tabular-nums}hr{border:0;border-top:1px solid var(--rule);margin:18px 0}label{font-weight:550;display:block;margin:12px 0 6px}.quiet{font-size:14px}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--flag);outline-offset:2px}
+@media(max-width:780px){.grid{grid-template-columns:1fr;gap:16px}body{padding-top:14px}}
+</style><title>Aveli · Review lab</title><style>
+nav{margin:24px 0 16px}nav button{flex:1 1 152px;text-align:left}.cards{margin:14px 0}dl{margin:0}dl div{border-top:1px solid var(--rule);padding:10px 0}dt{font-size:14px;color:var(--soft)}dd{margin:0;font:600 clamp(15px,2.1vw,20px)/1.45 ui-monospace,Menlo,monospace}.panel p:last-child{margin-bottom:0}#result{font-weight:550;margin-top:12px}.lead{max-width:740px}.quote{font-size:18px;line-height:1.4}label{margin-top:22px}
+</style></head>
+<body><header><b class="tag">AVELI &nbsp;/&nbsp; REVIEW LAB</b><small>Open source &nbsp;·&nbsp; Offline demo</small></header>
+<main><h1>Would you merge this change?</h1>
+<p class="lead">Compare 21 recorded observations from selected Aveli functions. Each proposed AI edit is a fictional review exercise. Choose a different input to inspect what the current code returned.</p>
+<nav class="actions" aria-label="Review case" id="nav"></nav>
+<section class="grid"><article class="panel"><span class="kicker" id="kicker"></span><h2 id="question"></h2>
+<h3>Proposed edit</h3><div class="quote" id="patch"></div><label for="scenario">Synthetic input</label><select id="scenario"></select>
+<div aria-live="polite"><div class="cards"><dl id="readout"></dl></div><div class="band" id="result"></div></div></article>
+<article class="panel"><span class="kicker warn" id="verdict"></span><h2 id="decision"></h2><p id="reason"></p>
+<h3>Smallest safe change</h3><p id="fix"></p><h3>Regression test to add or verify</h3><p id="test"></p><h3>What still needs proof</h3><p class="muted" id="limit"></p><hr><span class="kicker">Read the source</span><a id="source" style="display:block;overflow-wrap:anywhere"></a></article></section>
+<details><summary>How to read these results</summary><p>The Python runner executes selected functions from this repository with synthetic inputs and in-memory substitutes. The selector displays previously captured values. It cannot run the application or contact any provider.</p><p>Each decision is a review recommendation. No patch has been merged, and these observations do not certify a production deployment. In the delivery case the purchase and registration calls are separate experiments. No registration was attempted in the two consent boundary scenarios. A zero in those receipt rows means no call.</p><a href="observations.json">Inspect scenario names, function locations and recorded outputs</a></details>
+<footer>Reproduce these observations from the repository root with <code>python3 -IB examples/review_lab.py --check</code></footer></main>
+<script>
+const measured={
+  "cases": [
+    {
+      "case": "one",
+      "group": "meta",
+      "observed": [
+        "sent",
+        "already_sent",
+        1,
+        "sent",
+        1
+      ]
+    },
+    {
+      "case": "zero",
+      "group": "meta",
+      "observed": [
+        "sent",
+        "already_sent",
+        1,
+        "sent",
+        0
+      ]
+    },
+    {
+      "case": "missing",
+      "group": "meta",
+      "observed": [
+        "sent",
+        "already_sent",
+        1,
+        "sent",
+        0
+      ]
+    },
+    {
+      "case": "invalid",
+      "group": "meta",
+      "observed": [
+        "sent",
+        "already_sent",
+        1,
+        "sent",
+        0
+      ]
+    },
+    {
+      "case": "string",
+      "group": "meta",
+      "observed": [
+        "sent",
+        "already_sent",
+        1,
+        "sent",
+        0
+      ]
+    },
+    {
+      "case": "timeout",
+      "group": "meta",
+      "observed": [
+        "failed",
+        "failed",
+        2,
+        "failed",
+        0
+      ]
+    },
+    {
+      "case": "server_error",
+      "group": "meta",
+      "observed": [
+        "failed",
+        "failed",
+        2,
+        "failed",
+        0
+      ]
+    },
+    {
+      "case": "declined",
+      "group": "meta",
+      "observed": [
+        "revoked",
+        "revoked",
+        0,
+        null,
+        0
+      ]
+    },
+    {
+      "case": "ledger_gap",
+      "group": "meta",
+      "observed": [
+        "ledger_unreadable",
+        "ledger_unreadable",
+        0,
+        null,
+        0
+      ]
+    },
+    {
+      "case": "owner",
+      "group": "recording",
+      "observed": "live"
+    },
+    {
+      "case": "other",
+      "group": "recording",
+      "observed": "forbidden"
+    },
+    {
+      "case": "cancelled",
+      "group": "recording",
+      "observed": "conflict"
+    },
+    {
+      "case": "ambiguous",
+      "group": "recording",
+      "observed": "conflict"
+    },
+    {
+      "case": "available",
+      "group": "booking",
+      "observed": [
+        "payment_booked",
+        "payment_already_booked",
+        true,
+        false,
+        ""
+      ]
+    },
+    {
+      "case": "released",
+      "group": "booking",
+      "observed": [
+        "unbooked_refund_requested",
+        "unbooked_refund_requested",
+        false,
+        true,
+        "released"
+      ]
+    },
+    {
+      "case": "transient",
+      "group": "booking",
+      "observed": [
+        "retry",
+        "payment_booked",
+        true,
+        false,
+        ""
+      ]
+    },
+    {
+      "case": "confirmed",
+      "group": "campaign",
+      "observed": true
+    },
+    {
+      "case": "revision",
+      "group": "campaign",
+      "observed": false
+    },
+    {
+      "case": "author",
+      "group": "campaign",
+      "observed": false
+    },
+    {
+      "case": "content",
+      "group": "campaign",
+      "observed": false
+    },
+    {
+      "case": "replacement",
+      "group": "campaign",
+      "observed": false
+    }
+  ],
+  "files": {
+    "backend/app/services/classroom_recording_control_service.py": {
+      "digest": "828a7d57f754141d34ec44b13f27078e7fcc53a0436cc07bef02a5eb8c56b90a",
+      "segments": {
+        "RecordingControlConflictError": [
+          46,
+          47
+        ],
+        "RecordingControlError": [
+          34,
+          35
+        ],
+        "RecordingControlForbiddenError": [
+          42,
+          43
+        ],
+        "RecordingControlNotFoundError": [
+          38,
+          39
+        ],
+        "_ACTIVE_LIVE_STATUSES": [
+          21,
+          21
+        ],
+        "_single_runtime_session": [
+          62,
+          65
+        ],
+        "_text": [
+          58,
+          59
+        ],
+        "_validate_context": [
+          68,
+          106
+        ]
+      }
+    },
+    "backend/app/services/meta_capi_service.py": {
+      "digest": "b3b99549a32fafea5a51dae435f8b81bd50c2bc7bfdb6cdd9ae8cba68f0b7899",
+      "segments": {
+        "EVENT_COMPLETE_REGISTRATION": [
+          25,
+          25
+        ],
+        "EVENT_PURCHASE": [
+          24,
+          24
+        ],
+        "LEDGER_DECLINED": [
+          148,
+          148
+        ],
+        "LEDGER_OPEN": [
+          147,
+          147
+        ],
+        "LEDGER_UNREADABLE": [
+          149,
+          149
+        ],
+        "MAX_EVENT_AGE_SECONDS": [
+          40,
+          40
+        ],
+        "MAX_SEND_ATTEMPTS": [
+          41,
+          41
+        ],
+        "METADATA_KEY": [
+          23,
+          23
+        ],
+        "MIN_CONSENT_VERSION_FOR_IDENTITY": [
+          36,
+          36
+        ],
+        "MetaCapiError": [
+          80,
+          81
+        ],
+        "RETRYABLE_STATUSES": [
+          58,
+          58
+        ],
+        "SOURCE_PATH_PURCHASE": [
+          45,
+          45
+        ],
+        "SOURCE_PATH_REGISTRATION": [
+          46,
+          46
+        ],
+        "STALE_CLAIM_SECONDS": [
+          60,
+          60
+        ],
+        "STATUS_EXPIRED": [
+          52,
+          52
+        ],
+        "STATUS_FAILED": [
+          51,
+          51
+        ],
+        "STATUS_GIVEN_UP": [
+          53,
+          53
+        ],
+        "STATUS_PENDING": [
+          48,
+          48
+        ],
+        "STATUS_REVOKED": [
+          54,
+          54
+        ],
+        "STATUS_SENDING": [
+          49,
+          49
+        ],
+        "STATUS_SENT": [
+          50,
+          50
+        ],
+        "_entry_of": [
+          532,
+          539
+        ],
+        "_minimised": [
+          514,
+          529
+        ],
+        "_parse_datetime": [
+          502,
+          511
+        ],
+        "_write_status": [
+          542,
+          555
+        ],
+        "event_is_too_old": [
+          413,
+          417
+        ],
+        "purchase_custom_data": [
+          445,
+          456
+        ],
+        "report_complete_registration": [
+          819,
+          878
+        ],
+        "report_purchase_for_order": [
+          633,
+          760
+        ],
+        "send_events": [
+          464,
+          494
+        ]
+      }
+    },
+    "backend/app/services/session_stripe_receipts.py": {
+      "digest": "1b19888f2b8ddcbd943822f86476956e990e2cdb2322098a0d32ee604913e15c",
+      "segments": {
+        "Retry": [
+          36,
+          37
+        ],
+        "_owe_unbooked_refund": [
+          380,
+          406
+        ],
+        "_unbooked_basis": [
+          371,
+          377
+        ],
+        "fulfill": [
+          409,
+          440
+        ]
+      }
+    },
+    "backend/app/services/teacher_offer_campaign_generation_worker.py": {
+      "digest": "e60f15c4c463f290c3b829606cf02396b2a7768984e7ccda524d5bc4026de4b6",
+      "segments": {
+        "_content_matches_snapshot": [
+          643,
+          660
+        ]
+      }
+    }
+  }
+}, el=id=>document.getElementById(id),put=(id,val)=>el(id).textContent=val;
+const c={
+booking:['01 · Booking','What happens to a late payment?','“If the slot was released, discard the payment event and return success.”','Request changes · payment integrity','Keep the payment traceable','The payment receipt refers to a released reservation. Two calls record one refund request and no booking. Discarding the event leaves no reliable route to settle the debt. An error that can still be retried is a different case.','Preserve the verified charge. For a terminal conflict, record one refund obligation linked to that charge. Retry reversible failures without charging again.','In a separate concurrency test, deliver the same event twice after a slot is resold. Require one verified payment, no extra booking, one refund obligation and no completed refund until a separate receipt arrives. Add a concurrent delivery case.','The runner calls the fulfillment branch twice for one reservation in a scripted store. It does not simulate another buyer. Database locks, signature verification, uniqueness across concurrent deliveries and actual refunds require separate tests.','session_stripe_receipts.py','released',['First result','Repeat result','Booking in test store','Refund requested in test store','Reason']],
+meta:['02 · Meta','Did a successful request reach its destination?','“Count every successful HTTP response as a confirmed conversion.”','Request changes · measurement integrity','Keep transport and receipt separate','A response with zero accepted events still yields sent. A repeated purchase call returns already_sent. The separate registration path checks the response more strictly before recording a receipt. A dashboard could overstate confirmations.','Define sent explicitly, store acknowledgement separately and preserve unknown outcomes for reconciliation. Recheck consent and deduplicate by event identity before any permitted retry. Never replay a payment.','Compare zero, missing, malformed, string and integer counts. Distinguish an explicit zero from an unknown response. Test duplicate and withdrawn-consent paths. Prove what the downstream report actually counts.','The transport, ledger, payload preparation and storage were simulated. This does not establish a lost event, provider attribution, campaign delivery or advertising spend.','meta_capi_service.py','zero',['Purchase result','Purchase repeated','Purchase transport calls','Registration result','Registration receipt calls']],
+recording:['03 · Live access','Can any teacher start recording?','“The caller already has a teacher role. Remove the classroom owner check.”','Request changes · authorization','Check the specific classroom','The owner and another teacher can share a role. A role-only decision would ignore the resource relationship. A cancelled class or an ambiguous live session also changes the outcome.','Keep the owner and session checks at the action boundary. Persist intent before dispatch and preserve idempotency when the client retries.','Run two authenticated teachers through the public API. Assert no write and no dispatch for the non-owner, one durable intent for the owner and a conflict when two live sessions match.','The selected context validator ran against simulated records. This does not exercise login, tokens, the database, a live broadcast, the recorder or replay.','classroom_recording_control_service.py','other',['Context result']],
+campaign:['04 · AI offers','Can a delayed generation overwrite a teacher’s edit?','“Apply the latest generated offer whenever the job finishes.”','Request changes · content integrity','Respect the edit made after the job started','A teacher may edit the offer while generation is running. The snapshot predicate also checks content provenance, the content hash and the replacement target. Completion order alone cannot identify the intended version.','Keep the snapshot comparison inside the final write boundary. If the content changed, retain the human edit and present a reviewable suggestion.','Pause a job, edit the offer manually and resume. Verify that finalization preserves the edit and that a duplicate worker cannot overwrite it. Test the unchanged control.','Only the comparison predicate ran. No model was called and no transaction, interface or campaign publication was tested.','teacher_offer_campaign_generation_worker.py','revision',['Snapshot matches']]
+};
+const labels={available:['The reservation can convert','The second call recognized the existing booking.'],released:['Payment after the reservation was released','The test store recorded one refund request across two calls. Settlement was not tested.'],transient:['Temporary storage failure on the first attempt','The first call requested a retry. The second booked the slot.'],one:['HTTP 200 · events_received = 1','One receipt call was observed for registration. This does not prove attribution.'],zero:['HTTP 200 · events_received = 0','The purchase was marked sent. The registration recorded no receipt.'],missing:['HTTP 200 · empty object','The purchase still received a terminal sent status without a count.'],invalid:['HTTP 200 · invalid JSON','The response could not be decoded. The purchase still returned sent.'],string:['HTTP 200 · events_received = "1"','The string did not trigger a registration receipt.'],timeout:['Transport timeout','Calling the function twice produced two attempts. Provider receipt is unknown.'],server_error:['HTTP 503','Both explicit attempts failed.'],declined:['Consent declined','No purchase request was made.'],ledger_gap:['Consent ledger unavailable','The absent consent decision prevented dispatch.'],owner:['Classroom owner · active session','The active owner context was accepted.'],other:['Another teacher · same role','The validator rejected a teacher who did not own this classroom.'],cancelled:['Owner · cancelled class','Ownership alone did not authorize this state.'],ambiguous:['Owner · two active sessions','The validator declined to guess which session to use.'],confirmed:['Confirmed snapshot unchanged','The unchanged comparison matched.'],revision:['Revision number changed','The old version no longer matched.'],author:['Provenance changed from generated to manual','The manual edit invalidated the generated snapshot.'],content:['Content hash changed','The changed text no longer matched.'],replacement:['Replacement target changed','The snapshot referred to a different generation item.']};
+let active;
+function show(){const id=el('scenario').value,s=measured.cases.find(x=>x.group===active&&x.case===id);el('readout').replaceChildren();const values=[s.observed].flat();values.forEach((v,i)=>{const a=document.createElement('div'),b=document.createElement('dt'),d=document.createElement('dd');b.textContent=c[active][11][i];d.textContent=v===null?'Not sampled':v===''?'—':String(v);a.append(b,d);el('readout').append(a)});put('result',labels[id][1])}
+function pick(k){active=k;const t=c[k];['kicker','question','patch','verdict','decision','reason','fix','test','limit'].forEach((id,i)=>put(id,t[i]));const path='backend/app/services/'+t[9], names={booking:['fulfill','_owe_unbooked_refund'],meta:['report_purchase_for_order','report_complete_registration','_write_status'],recording:['_validate_context'],campaign:['_content_matches_snapshot']};el('source').href='../'+path;put('source',t[9]+' · '+names[k].map(n=>measured.files[path].segments[n].join('–')).join(', '));const menu=el('scenario');menu.replaceChildren();for(const x of measured.cases.filter(x=>x.group===k))menu.add(new Option(labels[x.case][0],x.case));menu.value=t[10];for(const b of el('nav').children)b.setAttribute('aria-pressed',String(b.dataset.key===k));show()}
+for(const [k,v] of Object.entries(c)){const b=document.createElement('button');b.textContent=v[0];b.dataset.key=k;b.onclick=()=>pick(k);el('nav').append(b)}
+el('scenario').onchange=show;pick('booking');
+</script></body></html>

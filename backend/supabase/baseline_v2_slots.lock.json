@@ -1,0 +1,1463 @@
+{
+  "manifest_version": 1,
+  "baseline_id": "baseline_v2_public_sources",
+  "status": "SOURCE_ONLY",
+  "baseline_dir": "backend/supabase/baseline_v2_slots",
+  "lock_file": "backend/supabase/baseline_v2_slots.lock.json",
+  "hash_strategy": "sha256_lf_normalized_utf8",
+  "verification": {
+    "scope": "Source integrity only. No release or startup authorization.",
+    "replay": "NOT_MEASURED",
+    "runtime_schema_hash": "NOT_MEASURED",
+    "post_state_hash": "NOT_MEASURED",
+    "post_counts": "NOT_MEASURED",
+    "intended_predecessor": "empty_local_database"
+  },
+  "replay_ownership": {
+    "canonical_schema_scope": "app_owned_schema_only",
+    "replay_owned_schemas": [
+      "app"
+    ],
+    "external_substrate_schemas": [
+      "auth",
+      "storage"
+    ],
+    "provider_owned_objects": [
+      "auth.users",
+      "storage.buckets",
+      "storage.objects"
+    ],
+    "local_substrate_scope": "locked compatibility substrate outside the canonical slot set"
+  },
+  "substrate_interfaces": {
+    "auth.users": {
+      "ownership": "provider_owned_in_hosted_supabase",
+      "required_columns": [
+        "id",
+        "email",
+        "encrypted_password",
+        "created_at",
+        "updated_at"
+      ]
+    },
+    "storage.buckets": {
+      "ownership": "provider_owned_in_hosted_supabase",
+      "required_columns": [
+        "id",
+        "name",
+        "public"
+      ]
+    },
+    "storage.objects": {
+      "ownership": "provider_owned_in_hosted_supabase",
+      "required_columns": [
+        "id",
+        "bucket_id",
+        "name",
+        "metadata",
+        "created_at",
+        "updated_at"
+      ]
+    }
+  },
+  "local_dev_substrate_files": [
+    {
+      "filename": "minimal_auth_substrate.sql",
+      "path": "ops/sql/minimal_auth_substrate.sql",
+      "sha256": "04d9d1024be74df3463a16f6912241b5190c65beda26075acae4a45f265e7cab"
+    },
+    {
+      "filename": "minimal_storage_substrate.sql",
+      "path": "ops/sql/minimal_storage_substrate.sql",
+      "sha256": "2c575c4f95446974cea2a107b650ab2a824430e8964e6fe461d768fef0599fbf"
+    }
+  ],
+  "slots": [
+    {
+      "slot": 1,
+      "filename": "V2_0001_foundation_enums.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0001_foundation_enums.sql",
+      "sha256": "bec74d76a409f4d960f92d4b4f2f6c3ea1e6111b43f6a38ea06dc9d7d184534f"
+    },
+    {
+      "slot": 2,
+      "filename": "V2_0002_auth_subjects.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0002_auth_subjects.sql",
+      "sha256": "5b1696ee8531d877f32328694b89a03e68394dff267b988ef0465f0bd0d3cb57"
+    },
+    {
+      "slot": 3,
+      "filename": "V2_0003_media_assets.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0003_media_assets.sql",
+      "sha256": "e3b0d4f0490e40f1c3f866ee8de5bccd8c3c23b513a45a4becbc6d339b157ada"
+    },
+    {
+      "slot": 4,
+      "filename": "V2_0004_courses_and_public_content.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0004_courses_and_public_content.sql",
+      "sha256": "9e93cd8514487bfe208ef9d341060dfac789a37a6cbcf1a0fb7ee3f3edf938cd"
+    },
+    {
+      "slot": 5,
+      "filename": "V2_0005_lessons_content_and_access.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0005_lessons_content_and_access.sql",
+      "sha256": "227a4b3a1ccb135a00ac1845efd5a3b8e8d807e1360af4313cdb3145446d029a"
+    },
+    {
+      "slot": 6,
+      "filename": "V2_0006_media_placement_and_home_audio.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0006_media_placement_and_home_audio.sql",
+      "sha256": "b19f4ce0a86969cf11c221ec44849dd9a7518e266b355be4e2e004933f9b925c"
+    },
+    {
+      "slot": 7,
+      "filename": "V2_0007_profile_media.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0007_profile_media.sql",
+      "sha256": "43fff3a840d41001e00135ec1b45c9b8e21b5e54bbb1480e32c2314dc90e4ac2"
+    },
+    {
+      "slot": 8,
+      "filename": "V2_0008_commerce_membership.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0008_commerce_membership.sql",
+      "sha256": "f28a431025605c1aad36b46e2c6a451fe55b8dd41429aea33b43e6424fc21bc4"
+    },
+    {
+      "slot": 9,
+      "filename": "V2_0009_runtime_support_inert.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0009_runtime_support_inert.sql",
+      "sha256": "32da9b38d3d8005481f9b8031899cffbcbf030df7f82e60707b048f81a5d5a0a"
+    },
+    {
+      "slot": 10,
+      "filename": "V2_0010_read_projections.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0010_read_projections.sql",
+      "sha256": "97548c0b77da58eb82cd941936a646305c06be57879dd290c1147b354663e74a"
+    },
+    {
+      "slot": 11,
+      "filename": "V2_0011_auth_session_and_subject_authority.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0011_auth_session_and_subject_authority.sql",
+      "sha256": "4e12f28c937fea3596161a184676efb6ea54ee9a8a7b0e74fb35443669a0ba4a"
+    },
+    {
+      "slot": 12,
+      "filename": "V2_0012_core_substrate_profiles_storage_referrals.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0012_core_substrate_profiles_storage_referrals.sql",
+      "sha256": "19010be1b2926d2fe3c876b6320c4f81ec3b1415849709e7e240b1813427f59e"
+    },
+    {
+      "slot": 13,
+      "filename": "V2_0013_workers.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0013_workers.sql",
+      "sha256": "d23221fc997c74a2847b36a7f86719e20cffce419fb209ce8726d5f1ffd7eb66"
+    },
+    {
+      "slot": 14,
+      "filename": "V2_0014_media_asset_content_identity.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0014_media_asset_content_identity.sql",
+      "sha256": "9a43f5d8db6acf8084bb2ec12209a793e84e0d5e6da12dc93fdce8ff529bc697"
+    },
+    {
+      "slot": 15,
+      "filename": "V2_0015_media_worker_lifecycle_functions.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0015_media_worker_lifecycle_functions.sql",
+      "sha256": "89a929da0e794af860e43e69ccbc8de20517580d6b435da841788f2d1f98ec73"
+    },
+    {
+      "slot": 16,
+      "filename": "V2_0016_media_worker_failed_requeue.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0016_media_worker_failed_requeue.sql",
+      "sha256": "7c926a424747359718f4e5077660057947e661d94df46d7affbb8a4a26780884"
+    },
+    {
+      "slot": 17,
+      "filename": "V2_0017_bundle_order_courses.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0017_bundle_order_courses.sql",
+      "sha256": "9047f7c29d27460bf838015f428d29c939e98af3b280c388e30113ee7eee5164"
+    },
+    {
+      "slot": 18,
+      "filename": "V2_0018_course_access_classification.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0018_course_access_classification.sql",
+      "sha256": "ac7f2fc9a4a92b75c8f9c9878bf40900b78507ba131b7aea0387633b25a7b6a0"
+    },
+    {
+      "slot": 19,
+      "filename": "V2_0019_media_worker_stale_lock_release_parity.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0019_media_worker_stale_lock_release_parity.sql",
+      "sha256": "31bc2f145c4fdc1a7f616637d12da8ded20bacff2ce7873c018d093d1070eb21"
+    },
+    {
+      "slot": 20,
+      "filename": "V2_0020_media_ready_format_matrix.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0020_media_ready_format_matrix.sql",
+      "sha256": "17edc4ed1a715b8f749e354be5fa8a3e9db529f28094208c58aa299597eede94"
+    },
+    {
+      "slot": 21,
+      "filename": "V2_0021_special_offer_substrate.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0021_special_offer_substrate.sql",
+      "sha256": "69bb1c2d6622f70ba307ba2f2a5cbc2ed498b9139ad1509da8c164d9c25ae214"
+    },
+    {
+      "slot": 22,
+      "filename": "V2_0022_special_offer_sync_ready_media.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0022_special_offer_sync_ready_media.sql",
+      "sha256": "1bbb1471e1b746fc4d12ddeeb44e2eb4d9717a84618e5cf7ee9ad6bc9e650aed"
+    },
+    {
+      "slot": 23,
+      "filename": "V2_0023_course_family_ordering.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0023_course_family_ordering.sql",
+      "sha256": "77fd77cb2574ef3109301b7223ab4df5d1dcacab3e16fa4949ab9f78211c12ba"
+    },
+    {
+      "slot": 24,
+      "filename": "V2_0024_course_families.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0024_course_families.sql",
+      "sha256": "50eb8f17bb9dc18c6186e2c592ba1034186873ce05833cd3d9439d6b9465ce5f"
+    },
+    {
+      "slot": 25,
+      "filename": "V2_0025_custom_drip_substrate.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0025_custom_drip_substrate.sql",
+      "sha256": "33c4b528110bb0743b6b9149dfa743a3c33dba209e871688fa953e7749942955"
+    },
+    {
+      "slot": 26,
+      "filename": "V2_0026_custom_drip_runtime_alignment.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0026_custom_drip_runtime_alignment.sql",
+      "sha256": "dd7437465d973de34d39c360d71fa9b54140a25cd794a1047a1755623beb9fb7"
+    },
+    {
+      "slot": 27,
+      "filename": "V2_0027_media_asset_ingest_metadata.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0027_media_asset_ingest_metadata.sql",
+      "sha256": "e0a4917a49b22028abaf59d1c75f708bc1ffb85584b26ffa9a9f29d39882769e"
+    },
+    {
+      "slot": 28,
+      "filename": "V2_0028_course_next_unlock_projection.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0028_course_next_unlock_projection.sql",
+      "sha256": "1ab301b562506cbb1d909c73f89a79065a1a8b923dc24582d7a6b78dc526bb28"
+    },
+    {
+      "slot": 29,
+      "filename": "V2_0029_lesson_document_content.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0029_lesson_document_content.sql",
+      "sha256": "0110cf23adc31535a8976ad0ced6610832c9d1fc82e3140ff30c596ed0dd94ae"
+    },
+    {
+      "slot": 30,
+      "filename": "V2_0030_intro_course_progression.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0030_intro_course_progression.sql",
+      "sha256": "b1bbb3f7cf4e322a82cf7cdf80fe5e0720e653786dfef93850f94acd9bb44639"
+    },
+    {
+      "slot": 31,
+      "filename": "V2_0031_notifications.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0031_notifications.sql",
+      "sha256": "fdd90974b7a28c59cf5028c3cd6d6b3f97fac56e9e9e2576bd30fd1d4391048b"
+    },
+    {
+      "slot": 32,
+      "filename": "V2_0032_notification_push_device_deliveries.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0032_notification_push_device_deliveries.sql",
+      "sha256": "6392b9b24949c0e8dcdcab19e34bc4e983da4e04fac76387bfe19f1a5709cdc9"
+    },
+    {
+      "slot": 33,
+      "filename": "V2_0033_notification_read_state_preferences.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0033_notification_read_state_preferences.sql",
+      "sha256": "a820d2319873864739a1f3cd156b9a5e8dd9b130f3c00f23cd9e3e5ccc173f87"
+    },
+    {
+      "slot": 34,
+      "filename": "V2_0034_intro_source_canonicalization.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0034_intro_source_canonicalization.sql",
+      "sha256": "3aab0a4ac070e2bd6c044054d80763765ef2f4320f221b5093150ec99a4e11fb"
+    },
+    {
+      "slot": 35,
+      "filename": "V2_0035_course_public_description_substrate.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0035_course_public_description_substrate.sql",
+      "sha256": "78225ec719958e8b03ff59c6fe557f8111827b4369b3bd69d2e5ca8c893d8184"
+    },
+    {
+      "slot": 36,
+      "filename": "V2_0036_media_upload_sessions.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0036_media_upload_sessions.sql",
+      "sha256": "00df81e3cea15db6270364a1f2d009bd525bf09f5bf3d973395b6a3fbafae5d3"
+    },
+    {
+      "slot": 37,
+      "filename": "V2_0037_media_pipeline_status.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0037_media_pipeline_status.sql",
+      "sha256": "1f5293c9d6e85b451e037ddcace07aa81dd6fa8569a0fccb782cd21e954cea74"
+    },
+    {
+      "slot": 38,
+      "filename": "V2_0038_course_price_currency.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0038_course_price_currency.sql",
+      "sha256": "2e1a651dc00cd3f9f20c8f4563decaad65cf82ebfe55902a23083af74303d83c"
+    },
+    {
+      "slot": 39,
+      "filename": "V2_0039_course_public_content_invariant.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0039_course_public_content_invariant.sql",
+      "sha256": "5776fd8fa9d02d62af47d999a4c39c923d3bd79f22f08534151ae4b9baebb5d1"
+    },
+    {
+      "slot": 40,
+      "filename": "V2_0040_allow_hls_video_playback.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0040_allow_hls_video_playback.sql",
+      "sha256": "c0a8b029f95e2e0043f6b87f0a1d1ec114c2507f01104d785714e3de22dad456"
+    },
+    {
+      "slot": 41,
+      "filename": "V2_0041_media_pipeline_event_ledger.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0041_media_pipeline_event_ledger.sql",
+      "sha256": "448a8cdce1def67f0b26267eee7a2d79f4a7b15a66b58494fbf8b6e5745c4718"
+    },
+    {
+      "slot": 42,
+      "filename": "V2_0042_media_asset_failure_lifecycle.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0042_media_asset_failure_lifecycle.sql",
+      "sha256": "bf7ae270369de07017375aa92a82abac478562ab9b7eb56691772a5c938655b9"
+    },
+    {
+      "slot": 43,
+      "filename": "V2_0043_invitation_token_system_v2.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0043_invitation_token_system_v2.sql",
+      "sha256": "a2075cb3dfc8f9acb7fb4cd474f96a1a16c02cd5aa0846f35d56d40ae6a180bc"
+    },
+    {
+      "slot": 44,
+      "filename": "V2_0044_enforce_hls_video_ready_contract.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0044_enforce_hls_video_ready_contract.sql",
+      "sha256": "73071ea5da2b8bf0ddc537ab40d57db31643dfedbf537b105b0f7c3214ec3560"
+    },
+    {
+      "slot": 45,
+      "filename": "V2_0045_lesson_video_retry_processing.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0045_lesson_video_retry_processing.sql",
+      "sha256": "ec61c8a6cab86e3b28c7fae1846f721d4593f585d6f5a40b94af7da4e0aae60e"
+    },
+    {
+      "slot": 46,
+      "filename": "V2_0046_lesson_exercise_substrate.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0046_lesson_exercise_substrate.sql",
+      "sha256": "16dd569f164e1bb21ef0b351b8ffc7abf1b77babfb61d227f009070d1f51c94e"
+    },
+    {
+      "slot": 47,
+      "filename": "V2_0047_lesson_exercise_media_enablement.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0047_lesson_exercise_media_enablement.sql",
+      "sha256": "758f9a5c22d66d8d371412e9a3d27d6e8d15661e0875c0fa237de5c9063f9342"
+    },
+    {
+      "slot": 48,
+      "filename": "V2_0048_special_offer_phase4b_prepare_sellability.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0048_special_offer_phase4b_prepare_sellability.sql",
+      "sha256": "2143ae540979e9c1fd9bebd56f376eee2556c24fc48e4d5ff69d7faffa0b23ca"
+    },
+    {
+      "slot": 49,
+      "filename": "V2_0049_auth_event_invitation_activation_events.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0049_auth_event_invitation_activation_events.sql",
+      "sha256": "b83c7e4145e3c288ae53176b26cb8dcd7ad74098504741b961e48864f9bccea4"
+    },
+    {
+      "slot": 50,
+      "filename": "V2_0050_special_offer_lifecycle_events.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0050_special_offer_lifecycle_events.sql",
+      "sha256": "29b05a84c4793207903b039a2b0f5e5e32f3dfb44426ffe50d42215f0bfb17a3"
+    },
+    {
+      "slot": 51,
+      "filename": "V2_0051_special_offer_product_surface_fields.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0051_special_offer_product_surface_fields.sql",
+      "sha256": "ec382259bb223e28f175ca78780d5e498ea135b3725b86709d5d24642db84dda"
+    },
+    {
+      "slot": 52,
+      "filename": "V2_0052_lesson_video_display_orientation.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0052_lesson_video_display_orientation.sql",
+      "sha256": "0f76b2b271fe9aa5d0260857923504910b5b656fd221543494514c900552559d"
+    },
+    {
+      "slot": 53,
+      "filename": "V2_0053_special_offer_compositor_output_versioning.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0053_special_offer_compositor_output_versioning.sql",
+      "sha256": "05c90574104b0a7a3bdfb6e7c342c8dabe6e088b01cb381cd64af8695eae2d9f"
+    },
+    {
+      "slot": 54,
+      "filename": "V2_0054_special_offer_key_art_source_generations.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0054_special_offer_key_art_source_generations.sql",
+      "sha256": "037b80f7db996191ea60e00a8666e99ff9a1dcd2a8e965478656fac596cec42c"
+    },
+    {
+      "slot": 55,
+      "filename": "V2_0055_live_classroom_identity_schedule_session.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0055_live_classroom_identity_schedule_session.sql",
+      "sha256": "1fcc1645437ff265ab1f9829f18df7c54929fc028b65e6493bf1367f14a96e22"
+    },
+    {
+      "slot": 56,
+      "filename": "V2_0056_live_classroom_participant_current_state.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0056_live_classroom_participant_current_state.sql",
+      "sha256": "bfd6af85b81d0ff9be3a1a9d3938c6c8cd1c10a39586af483bf791a2b24604bc"
+    },
+    {
+      "slot": 57,
+      "filename": "V2_0057_e2e_trace_management.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0057_e2e_trace_management.sql",
+      "sha256": "3a7e3e4dbf4ea1a6b0a537364933b5b5eae86439a694097f1e7d105324b2aacd"
+    },
+    {
+      "slot": 58,
+      "filename": "V2_0058_e2e_trace_app_entry_eligibility.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0058_e2e_trace_app_entry_eligibility.sql",
+      "sha256": "9641abaa9f35781079f3999216bdef75b50f852676bba78ec8796a5a08408b62"
+    },
+    {
+      "slot": 59,
+      "filename": "V2_0059_lesson_exercise_safe_optional_append.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0059_lesson_exercise_safe_optional_append.sql",
+      "sha256": "e8f9d5e6417619c9fce5714d1c130dd86701313ab44758466cf39736b162d50b"
+    },
+    {
+      "slot": 60,
+      "filename": "V2_0060_e2e_trace_operator_authority.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0060_e2e_trace_operator_authority.sql",
+      "sha256": "d0fb53f3b42f3f813ec31c40f66ceae24720495702f3e534c761e7fbdacab370"
+    },
+    {
+      "slot": 61,
+      "filename": "V2_0061_e2e_trace_operator_granted_by_user_id.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0061_e2e_trace_operator_granted_by_user_id.sql",
+      "sha256": "812d119ba882d41aa2fbf1755c7ae1a7d8f61b89fe2d697209413eabbc551e0e"
+    },
+    {
+      "slot": 62,
+      "filename": "V2_0062_phase_2a_safe_course_content_removal.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0062_phase_2a_safe_course_content_removal.sql",
+      "sha256": "b861eea2f43568ea10a3b233a89d2822a516d42087b33785df3ed716a63b42fb"
+    },
+    {
+      "slot": 63,
+      "filename": "V2_0063_account_deletion_substrate.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0063_account_deletion_substrate.sql",
+      "sha256": "b54906b4ec29037f27d7381a1b499efb2b22a13ee4f1233f6234fcc84307b9a8"
+    },
+    {
+      "slot": 64,
+      "filename": "V2_0064_account_deletion_executor_guards.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0064_account_deletion_executor_guards.sql",
+      "sha256": "34c1f05e2b776d0e7c13097dde2bdd2635470e1f8702f5bf7df228a5de518971"
+    },
+    {
+      "slot": 65,
+      "filename": "V2_0065_course_withdrawn_notification_preferences.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0065_course_withdrawn_notification_preferences.sql",
+      "sha256": "e53feef3d81747645be7048bd6c7278bb23a916b2d6f676dae7a21c51eea6b6a"
+    },
+    {
+      "slot": 66,
+      "filename": "V2_0066_m4a_audio_failed_requeue.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0066_m4a_audio_failed_requeue.sql",
+      "sha256": "ad19ae54a859ca1ccf78a4f7b8523cb26ace2a95ab3b25323fd4e897edd07304"
+    },
+    {
+      "slot": 67,
+      "filename": "V2_0067_account_deletion_lifecycle_reauth.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0067_account_deletion_lifecycle_reauth.sql",
+      "sha256": "74ca6682f29ed217df7879764f5dd7688060fe19e1b77f101f3aa0a4332d0cf3"
+    },
+    {
+      "slot": 68,
+      "filename": "V2_0068_account_deletion_billing_resolution.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0068_account_deletion_billing_resolution.sql",
+      "sha256": "7d11a6d4e98ad8e4d9c94a883e611a85e27b95267befaf064f775a3677b0fdaa"
+    },
+    {
+      "slot": 69,
+      "filename": "V2_0069_account_deletion_self_service_execution_replay.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0069_account_deletion_self_service_execution_replay.sql",
+      "sha256": "c110f16caede3e95404ab1ad2c061ef2ef690b6877db50eceb41b87d250a5735"
+    },
+    {
+      "slot": 70,
+      "filename": "V2_0070_account_deletion_stripe_billing_execution.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0070_account_deletion_stripe_billing_execution.sql",
+      "sha256": "4230be7227e30790c08f607b12ec7f99b3a5cfd469fb8f28486f86e3527e2e5c"
+    },
+    {
+      "slot": 71,
+      "filename": "V2_0071_account_deletion_rollout_hardening_convergence.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0071_account_deletion_rollout_hardening_convergence.sql",
+      "sha256": "d10d11457542fa76a087302540b84d64885e961b75ac56330025deaa2e045a28"
+    },
+    {
+      "slot": 72,
+      "filename": "V2_0072_membership_provider_identity.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0072_membership_provider_identity.sql",
+      "sha256": "453818310c880301ead30ab0b4539297945272b49562571905f6a31d5c92c777"
+    },
+    {
+      "slot": 73,
+      "filename": "V2_0073_direct_storage_upload_sessions.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0073_direct_storage_upload_sessions.sql",
+      "sha256": "3848dbfb9b4b28d68d7a8e524626deb2c3fc17065db0702a0b83ab2f20b26c49"
+    },
+    {
+      "slot": 74,
+      "filename": "V2_0074_onboarding_checkout_attempts.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0074_onboarding_checkout_attempts.sql",
+      "sha256": "8fc243f5e0ed43a4b01eb2dd0a4298f978b1227128bad52860e5029b9d9e9efc"
+    },
+    {
+      "slot": 75,
+      "filename": "V2_0075_continue_learning_state.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0075_continue_learning_state.sql",
+      "sha256": "43c98440f286bbeaaf1af2787d70604ff0527a8a180f67ab08c6f1e7283250f4"
+    },
+    {
+      "slot": 76,
+      "filename": "V2_0076_special_offer_package_description_lifecycle.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0076_special_offer_package_description_lifecycle.sql",
+      "sha256": "266612b0ca35b9068b26a78fecdae71cd8a3c030f0ffa5a234407f4994383597"
+    },
+    {
+      "slot": 77,
+      "filename": "V2_0077_special_offer_activation_lifecycle.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0077_special_offer_activation_lifecycle.sql",
+      "sha256": "95e83f5954bc50fd5c0f4f3a4dda013cb7c282d46f93b1506329aefbcc378965"
+    },
+    {
+      "slot": 78,
+      "filename": "V2_0078_special_offer_checkout_order_contract.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0078_special_offer_checkout_order_contract.sql",
+      "sha256": "9dd1634403533769653e638a2b004a2c7cf029b6d067e451708131429471436e"
+    },
+    {
+      "slot": 79,
+      "filename": "V2_0079_acquisition_intents.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0079_acquisition_intents.sql",
+      "sha256": "dbe68ebb94a4f79444d0284d13bdacd7309565de5ff8d2cbb429c28c14c527bb"
+    },
+    {
+      "slot": 80,
+      "filename": "V2_0080_special_offer_share_links.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0080_special_offer_share_links.sql",
+      "sha256": "f2290da8d3f7a6465de4196649f506efd72ef172aa44d29602cefd92ac7e2233"
+    },
+    {
+      "slot": 81,
+      "filename": "V2_0081_special_offer_package_description_generation_idempotency.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0081_special_offer_package_description_generation_idempotency.sql",
+      "sha256": "afaef54120e39d1317b9f232c55b4eee1a5863f5dfdc70fa16e47d21b21655e0"
+    },
+    {
+      "slot": 82,
+      "filename": "V2_0082_teacher_identity_domain.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0082_teacher_identity_domain.sql",
+      "sha256": "f50cdd51f798a9ca94110313beffdbd126168d0cbf83b638410ce34aa81f837d"
+    },
+    {
+      "slot": 83,
+      "filename": "V2_0083_teacher_identity_media_worker_contract.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0083_teacher_identity_media_worker_contract.sql",
+      "sha256": "beb4682b95a64c8830222caee92b1f2110a2c8376ce4565b48f1ff426ba679f6"
+    },
+    {
+      "slot": 84,
+      "filename": "V2_0084_enrollment_lesson_access_substrate.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0084_enrollment_lesson_access_substrate.sql",
+      "sha256": "952f4ca838c4c4b171265cf544411667c9cae820bbd2553f552ab32acda3a7d3"
+    },
+    {
+      "slot": 85,
+      "filename": "V2_0085_enrollment_lesson_access_dual_write.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0085_enrollment_lesson_access_dual_write.sql",
+      "sha256": "b33107e24edcb4b50fb0fa233782e7e6d11040d239de63f643398535a736cc92"
+    },
+    {
+      "slot": 86,
+      "filename": "V2_0086_enrollment_lesson_access_drip_dual_write.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0086_enrollment_lesson_access_drip_dual_write.sql",
+      "sha256": "001a95ff5d0e79bdb16a1bff51518c3e93b8f6fffa52c497250786896dca8ba4"
+    },
+    {
+      "slot": 87,
+      "filename": "V2_0087_enrollment_lesson_access_catchup_reconciliation.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0087_enrollment_lesson_access_catchup_reconciliation.sql",
+      "sha256": "a0aea7620bc18bb18c0062d2f958805c35f768bda56820fa548ef3efcd7919d9"
+    },
+    {
+      "slot": 88,
+      "filename": "V2_0088_identity_lesson_access_rls_cutover.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0088_identity_lesson_access_rls_cutover.sql",
+      "sha256": "d2acb628c2685ab558605948e84ca4428147fbdb83f14386cbe6a2755918e712"
+    },
+    {
+      "slot": 89,
+      "filename": "V2_0089_identity_drip_runtime.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0089_identity_drip_runtime.sql",
+      "sha256": "76d40cdba326fcc94b935862ead8b77d560b828d6c68b057b195f4cf29235dd6"
+    },
+    {
+      "slot": 90,
+      "filename": "V2_0090_active_course_lesson_reorder.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0090_active_course_lesson_reorder.sql",
+      "sha256": "8370c7354b5f481b614e0ba3b41ebebdb8e59d5d031614f7eef3a7ecec6b6d1a"
+    },
+    {
+      "slot": 91,
+      "filename": "V2_0091_direct_access_grant_phase1.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0091_direct_access_grant_phase1.sql",
+      "sha256": "0ed39d6a71f77d56186469042cbe2563ab68aaed31ada4af12c37f1dbc528a85"
+    },
+    {
+      "slot": 92,
+      "filename": "V2_0092_direct_access_grant_runtime_alignment.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0092_direct_access_grant_runtime_alignment.sql",
+      "sha256": "aeca97651fc94acf19ade8274539eb65637b036e395da7d5e033955fcdc512fa"
+    },
+    {
+      "slot": 93,
+      "filename": "V2_0093_intro_completion_special_offer_eligibility.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0093_intro_completion_special_offer_eligibility.sql",
+      "sha256": "734f84895f3b7c3822f99a6c0e582d5e3ee904993870bcd110b8c12e9aa0c994"
+    },
+    {
+      "slot": 94,
+      "filename": "V2_0094_intro_transition_milestone.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0094_intro_transition_milestone.sql",
+      "sha256": "8e377d29b9f8fe3597cfd58c0977c1f783d649e4c9d119678c151758de3d4c1a"
+    },
+    {
+      "slot": 95,
+      "filename": "V2_0095_intro_enrollment_lesson_basis.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0095_intro_enrollment_lesson_basis.sql",
+      "sha256": "90a4ca20514a145a22b37a03fb455a7909ec504ebc726695a884b95bdecc0f9d"
+    },
+    {
+      "slot": 96,
+      "filename": "V2_0096_premium_offer_family_binding.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0096_premium_offer_family_binding.sql",
+      "sha256": "7f193d33587b729042392a3cdb7a4d49be9a3c6fabcec60c4ca8af993a65396e"
+    },
+    {
+      "slot": 97,
+      "filename": "V2_0097_commerce_catalog_storekit_substrate.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0097_commerce_catalog_storekit_substrate.sql",
+      "sha256": "d140af627be6db204ead820030a546f7a93741aa9e9bcc394d1b615d67aafa91"
+    },
+    {
+      "slot": 98,
+      "filename": "V2_0098_apple_jws_notification_substrate.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0098_apple_jws_notification_substrate.sql",
+      "sha256": "4572c4edcf3ce1ec45d3ed2b1a6f036a8db43623a6f1a8ef68bd237a2e03f322"
+    },
+    {
+      "slot": 99,
+      "filename": "V2_0099_lesson_completion_repair_authority.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0099_lesson_completion_repair_authority.sql",
+      "sha256": "690c34c66fc41115c568a2cac2241660b76d893f9680fc9babe8ea5ba92a499b"
+    },
+    {
+      "slot": 100,
+      "filename": "V2_0100_invitation_deliverability.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0100_invitation_deliverability.sql",
+      "sha256": "a5e01142e3dba205150c3c21e4fac70f81d67be2174a4cc1f309e23caa28b4ac"
+    },
+    {
+      "slot": 101,
+      "filename": "V2_0101_intro_transition_window_intro_reselection_gate.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0101_intro_transition_window_intro_reselection_gate.sql",
+      "sha256": "9458f9e2f0906ca15ff6cc18bd126b7338055ce6fc9b9036b0b3e0cda970fe23"
+    },
+    {
+      "slot": 102,
+      "filename": "V2_0102_invitation_enrollment_initial_lesson_access.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0102_invitation_enrollment_initial_lesson_access.sql",
+      "sha256": "c76147808ab41fe104f189a2a5934a1c69186c75448c5fe6318faccc39d0fd49"
+    },
+    {
+      "slot": 103,
+      "filename": "V2_0103_enrollment_lesson_access_repair_authority.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0103_enrollment_lesson_access_repair_authority.sql",
+      "sha256": "77f888c94a09a5c59c5d766416ae846a0355b5cbfbe325443ff7f582da9ad793"
+    },
+    {
+      "slot": 104,
+      "filename": "V2_0104_no_drip_late_added_lesson_access_repair_authority.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0104_no_drip_late_added_lesson_access_repair_authority.sql",
+      "sha256": "7a03f79e238572e400a0a06d639ea282ac62299e7ac14a0e1159cdfe0ddd7a9b"
+    },
+    {
+      "slot": 105,
+      "filename": "V2_0105_classroom_course_family_identity.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0105_classroom_course_family_identity.sql",
+      "sha256": "817bbaa14d659a186ec87b2408c96b498009f85e5298ead10e9b2d03ce4d7140"
+    },
+    {
+      "slot": 106,
+      "filename": "V2_0106_classroom_teacher_board.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0106_classroom_teacher_board.sql",
+      "sha256": "4d4dac9d5a475633f800b7ef1bed4385d48437db470e33328180f2eb235f87a4"
+    },
+    {
+      "slot": 107,
+      "filename": "V2_0107_classroom_conversation.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0107_classroom_conversation.sql",
+      "sha256": "318e86753f035d9642ccedfc28b41bd5e65611f5fe6f3fd752a8561e5bedce1a"
+    },
+    {
+      "slot": 108,
+      "filename": "V2_0108_classroom_course_material.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0108_classroom_course_material.sql",
+      "sha256": "3d5a482d9cd8f29953e10a1419e0e7d7489117abc8ae0f4b2669f96fb4f1aa14"
+    },
+    {
+      "slot": 109,
+      "filename": "V2_0109_provider_evidence_substrate.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0109_provider_evidence_substrate.sql",
+      "sha256": "34f3d2d9e61e3d06b31360c16efffcd97196019c4b5f14fc19ac7dd1a8fb12e6"
+    },
+    {
+      "slot": 110,
+      "filename": "V2_0110_classroom_replay_recording_artifact.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0110_classroom_replay_recording_artifact.sql",
+      "sha256": "52ef2380ce2a7f3e15a6d897041ad314d295f898273cf5d4a2aec6e03dd601ed"
+    },
+    {
+      "slot": 111,
+      "filename": "V2_0111_teacher_classroom_next_gathering_metadata.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0111_teacher_classroom_next_gathering_metadata.sql",
+      "sha256": "54618aade2fdcc2298a77d8c68f449539a27ff0f9e03ee88b9b0526086a7af52"
+    },
+    {
+      "slot": 112,
+      "filename": "V2_0112_teacher_classroom_recording_control.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0112_teacher_classroom_recording_control.sql",
+      "sha256": "ecd020c03b4a024fbfa2645d85e674e5bdfbd8ba72e42249aef67a7035f69517"
+    },
+    {
+      "slot": 113,
+      "filename": "V2_0113_teacher_classroom_notification_intent.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0113_teacher_classroom_notification_intent.sql",
+      "sha256": "7bd56b1638b36aa4ec9946c00f40fe76916bde15c68811d7bc1246bbeb5e1c95"
+    },
+    {
+      "slot": 114,
+      "filename": "V2_0114_cross_classroom_gathering_identity.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0114_cross_classroom_gathering_identity.sql",
+      "sha256": "0fe37108d2dde9f1e0aaaccaf207bb71d968a2bf50b60bf8f956786c7124dc43"
+    },
+    {
+      "slot": 115,
+      "filename": "V2_0115_cross_classroom_audience_resolution_engine.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0115_cross_classroom_audience_resolution_engine.sql",
+      "sha256": "9e521b7fd81d7a0a3b3f5b7f657b03c1b30312a1133ee38787a85da5e2d56a99"
+    },
+    {
+      "slot": 116,
+      "filename": "V2_0116_communication_intent_foundation.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0116_communication_intent_foundation.sql",
+      "sha256": "94761699460d50618866ef593a0d234958fbf8a1f8a0fa2784912ac49a08e44b"
+    },
+    {
+      "slot": 117,
+      "filename": "V2_0117_communication_campaign_foundation.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0117_communication_campaign_foundation.sql",
+      "sha256": "40a47e27a4539e9ae4a2c4fc48ffa20b184df222170312d6ecaeff1997e0fc8c"
+    },
+    {
+      "slot": 118,
+      "filename": "V2_0118_recipient_resolution_engine.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0118_recipient_resolution_engine.sql",
+      "sha256": "920578b7d736dbd5a5dd80514786ef51eae2dab70b453978ee4d999249cf1ab4"
+    },
+    {
+      "slot": 119,
+      "filename": "V2_0119_preferences_scheduling_foundation.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0119_preferences_scheduling_foundation.sql",
+      "sha256": "0c455a6e1858a6df751215af73e2e2312942cb8ad1f9d15da6295e2e4ab6ba0a"
+    },
+    {
+      "slot": 120,
+      "filename": "V2_0120_channel_routing_foundation.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0120_channel_routing_foundation.sql",
+      "sha256": "231464ffa30c185526a4ca928b35824f97b151e8344d557200f2b0730b7d2a9e"
+    },
+    {
+      "slot": 121,
+      "filename": "V2_0121_communication_delivery_engine.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0121_communication_delivery_engine.sql",
+      "sha256": "719770e1aa74748b223b58cc618d84ac0eec12606e8805cd4663b6ba288c8b0e"
+    },
+    {
+      "slot": 122,
+      "filename": "V2_0122_communication_provider_adapter_layer.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0122_communication_provider_adapter_layer.sql",
+      "sha256": "ac71853bde858de471ca0e86b75f4914446d76432a3ed2883158dc4bb691e7d1"
+    },
+    {
+      "slot": 123,
+      "filename": "V2_0123_communication_delivery_evidence_failure.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0123_communication_delivery_evidence_failure.sql",
+      "sha256": "d2dd10f4330c4930307451cef935444d2551422d132151eb5c9b0d97e0145c88"
+    },
+    {
+      "slot": 124,
+      "filename": "V2_0124_communication_delivery_evidence_engine_boundary.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0124_communication_delivery_evidence_engine_boundary.sql",
+      "sha256": "d5449c46767830e6642ffb5c91049cd0a998fe119894baa6d8fd2dc8a6fabd44"
+    },
+    {
+      "slot": 125,
+      "filename": "V2_0125_communication_history_engine.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0125_communication_history_engine.sql",
+      "sha256": "725ac66d9c6b04cae47a2c658957fa2de5f35f1114aefc34d9a8619158f6cdbd"
+    },
+    {
+      "slot": 126,
+      "filename": "V2_0126_communication_retry_recovery_engine.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0126_communication_retry_recovery_engine.sql",
+      "sha256": "c1c8fc61c239d73d350fc43677d586974ab13b218db55f286fbd7dc649dfe28b"
+    },
+    {
+      "slot": 127,
+      "filename": "V2_0127_communication_projection_foundation.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0127_communication_projection_foundation.sql",
+      "sha256": "4722a161308d075216d3f9a099286154cf5aaaf6f2ecbd5c14c5993a59e39f67"
+    },
+    {
+      "slot": 128,
+      "filename": "V2_0128_saf_trace_artifact_vocabulary.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0128_saf_trace_artifact_vocabulary.sql",
+      "sha256": "8eabd6df25b83a350bb1766a8eaf91b3cfe4c36548dac603539001b1ebd30639"
+    },
+    {
+      "slot": 129,
+      "filename": "V2_0129_teacher_presence_assets.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0129_teacher_presence_assets.sql",
+      "sha256": "dd73c6ebfc4045fecc9065818e63fd37e5e6ce46f2ac504956414eaa1c7f04dd"
+    },
+    {
+      "slot": 130,
+      "filename": "V2_0130_canonical_gathering_recording_runtime.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0130_canonical_gathering_recording_runtime.sql",
+      "sha256": "d9ed95041388d780ad16452d16976548c1a83a466c643c9bc04b3cf06ebd4e8d"
+    },
+    {
+      "slot": 131,
+      "filename": "V2_0131_canonical_gathering_recording_artifact_runtime.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0131_canonical_gathering_recording_artifact_runtime.sql",
+      "sha256": "b79091e5b923a0bde80364172afb4821a2b070f64d9429d53796095c9294c1f4"
+    },
+    {
+      "slot": 132,
+      "filename": "V2_0132_canonical_recording_artifact_media_promotion_runtime.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0132_canonical_recording_artifact_media_promotion_runtime.sql",
+      "sha256": "f480dc7b813530a532ce8960eb298c808e7c9132fa8a29167221ab91e86fd20e"
+    },
+    {
+      "slot": 133,
+      "filename": "V2_0133_intro_transition_milestone_operator_accepted_historical_window.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0133_intro_transition_milestone_operator_accepted_historical_window.sql",
+      "sha256": "cbd6aa308b5800a05a92415ce66d7aa69b8b1f718cbe95d727f92c71bc515ce9"
+    },
+    {
+      "slot": 134,
+      "filename": "V2_0134_gathering_conversation_substrate.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0134_gathering_conversation_substrate.sql",
+      "sha256": "5dc279962b79c4db2adf42938d534cbf3ebb8272ac9d20a7945ed6688a23c377"
+    },
+    {
+      "slot": 135,
+      "filename": "V2_0135_gathering_conversation_message_events.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0135_gathering_conversation_message_events.sql",
+      "sha256": "761355a7456bcddd866e95c7e6044bfbcf2b210ede1b30431bcb4d6eee7a3e8a"
+    },
+    {
+      "slot": 136,
+      "filename": "V2_0136_classroom_conversation_promotion_provenance.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0136_classroom_conversation_promotion_provenance.sql",
+      "sha256": "23b34f8692302d72f5e098740a522f10965569ec77731b9319fee14f938f372d"
+    },
+    {
+      "slot": 137,
+      "filename": "V2_0137_notification_preferences_email_consent.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0137_notification_preferences_email_consent.sql",
+      "sha256": "360b1460fa5a9544549c40dcff5ec2cf57dd9d822a8f59b7dc1a72e97b8cb2be"
+    },
+    {
+      "slot": 138,
+      "filename": "V2_0138_special_offer_class_authority.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0138_special_offer_class_authority.sql",
+      "sha256": "61e48ea0de554fbbbc36b65ea76193605fd19ad17dd038e16670c78ab39845e7"
+    },
+    {
+      "slot": 139,
+      "filename": "V2_0139_drip_unlock_debt_invariant.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0139_drip_unlock_debt_invariant.sql",
+      "sha256": "c2a2d72345cfa3b10c0a49e7139213a59577f5bf0026bb7f027640984b1c899d"
+    },
+    {
+      "slot": 140,
+      "filename": "V2_0140_worker_heartbeat_observability.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0140_worker_heartbeat_observability.sql",
+      "sha256": "1e618c0b49ab3dcf8366b06772b3a6745b8ac725a5447cfb99b4ab273c2a14d1"
+    },
+    {
+      "slot": 141,
+      "filename": "V2_0141_read_path_repair_grant_attribution.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0141_read_path_repair_grant_attribution.sql",
+      "sha256": "780941bc3451b251a37cf009159beb823417dd136fb07b1e53db9ac12fb0472e"
+    },
+    {
+      "slot": 142,
+      "filename": "V2_0142_intro_reselection_without_transition_window.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0142_intro_reselection_without_transition_window.sql",
+      "sha256": "5d6f219ba62a12ee2cb680b0bb5da04caf9597fbdaa8eef1ae0a636d209223e7"
+    },
+    {
+      "slot": 143,
+      "filename": "V2_0143_intro_transition_stranded_learners.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0143_intro_transition_stranded_learners.sql",
+      "sha256": "a43088e940313ad068ee4129618a8f478d4563ad3493b5a8a422fed7abc3a792"
+    },
+    {
+      "slot": 144,
+      "filename": "V2_0144_intro_transition_reconciliation_outcomes.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0144_intro_transition_reconciliation_outcomes.sql",
+      "sha256": "91860df5079717fbbd528ebf2f8d338f74ef2e21c065f8565a3a79948cc65462"
+    },
+    {
+      "slot": 145,
+      "filename": "V2_0145_intro_transition_stranded_learners_can_alarm.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0145_intro_transition_stranded_learners_can_alarm.sql",
+      "sha256": "285d2b7fded6ac79379da4fe59f1b2fd9ef516200eac1f5519f6c933e4543d85"
+    },
+    {
+      "slot": 146,
+      "filename": "V2_0146_intro_course_end_state.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0146_intro_course_end_state.sql",
+      "sha256": "2657e70b7d478a6a8245015419b9ebb267d7e2b3cb47315596928eefae6154d9"
+    },
+    {
+      "slot": 147,
+      "filename": "V2_0147_intro_serial_gate.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0147_intro_serial_gate.sql",
+      "sha256": "081f32fc2e6112b1ff75d51e74f9a04c46ea05c5efcd19f0e6eb25457078d037"
+    },
+    {
+      "slot": 148,
+      "filename": "V2_0148_intro_offer_ownership_suppression.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0148_intro_offer_ownership_suppression.sql",
+      "sha256": "f7065f4050a77fdbbf18d03d0619a36136e7d5d989ebf03d7fbbdc9461811710"
+    },
+    {
+      "slot": 149,
+      "filename": "V2_0149_intro_final_unlock_timeout_day_start.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0149_intro_final_unlock_timeout_day_start.sql",
+      "sha256": "2089286748ffc768c94506b666f75fc28312049c06dc7866d0a442be81910c65"
+    },
+    {
+      "slot": 150,
+      "filename": "V2_0150_canonical_gathering_replay_runtime.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0150_canonical_gathering_replay_runtime.sql",
+      "sha256": "4f97eb604b1a7b59ebb669404850f97581f3736f4eaa9b1f1fd6ac06b6f245c2"
+    },
+    {
+      "slot": 151,
+      "filename": "V2_0151_no_drip_unlock_debt_visibility.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0151_no_drip_unlock_debt_visibility.sql",
+      "sha256": "b6d8902604a7869692c33614ca06db2c28a59d23a43dc351edab36b2b17d84db"
+    },
+    {
+      "slot": 152,
+      "filename": "V2_0152_teacher_offer_campaign.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0152_teacher_offer_campaign.sql",
+      "sha256": "20e1520a1575037b3fa666cdc56cd6c148ea63cc233192a8eb1397ea08a1b302"
+    },
+    {
+      "slot": 153,
+      "filename": "V2_0153_intro_offer_email_preference_surface.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0153_intro_offer_email_preference_surface.sql",
+      "sha256": "55d5247789334f14f62ae14be1c860b84d68f6af37a08ef5233799b6c050743a"
+    },
+    {
+      "slot": 154,
+      "filename": "V2_0154_intro_transition_milestone_learner_open_anchor.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0154_intro_transition_milestone_learner_open_anchor.sql",
+      "sha256": "8159407db5b2221a5a91e03459bbf5ef4407cbdcbf90e717b82e4ab838f422c4"
+    },
+    {
+      "slot": 155,
+      "filename": "V2_0155_replay_guard_reconciliation_hardening.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0155_replay_guard_reconciliation_hardening.sql",
+      "sha256": "fdc1ab93e1a224596cddd8ece1fcb586de179fdd9b79ed46972e20125b5d5c71"
+    },
+    {
+      "slot": 156,
+      "filename": "V2_0156_durable_controller_narration.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0156_durable_controller_narration.sql",
+      "sha256": "5c1d5c5b4f8fd8504b2d4b1454449e45f57a75be8507cc5aeae93c8ece7d27cb"
+    },
+    {
+      "slot": 157,
+      "filename": "V2_0157_teacher_offer_campaign_discard_preview.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0157_teacher_offer_campaign_discard_preview.sql",
+      "sha256": "26fb4d933657f6804ac4d92612de0a9dd94454b1d2a15b4c6709d24c31695b08"
+    },
+    {
+      "slot": 158,
+      "filename": "V2_0158_teacher_offer_campaign_explicit_occurrence_sequence.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0158_teacher_offer_campaign_explicit_occurrence_sequence.sql",
+      "sha256": "b0a949a95917e985fc0fc5461cb65944c194bb22db6a4f0af192f53f961fef92"
+    },
+    {
+      "slot": 159,
+      "filename": "V2_0159_special_offer_usable_data_readiness.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0159_special_offer_usable_data_readiness.sql",
+      "sha256": "2e4db64340e345fe6539a8333c3e7b8b83f5cf2102c54f3ff8e4a46e810aba30"
+    },
+    {
+      "slot": 160,
+      "filename": "V2_0160_teacher_offer_campaign_multiline_generation_snapshot.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0160_teacher_offer_campaign_multiline_generation_snapshot.sql",
+      "sha256": "2a243e8191b8374c77d4a1ed55bf0ef2e5464000d583f3fe4e866f1c166cc91d"
+    },
+    {
+      "slot": 161,
+      "filename": "V2_0161_payments_ledger_zero_amount.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0161_payments_ledger_zero_amount.sql",
+      "sha256": "39b00433ce11d344bc228d5da8cf645b6847c98636fd6f90b0bc2e03d85e9eef"
+    },
+    {
+      "slot": 162,
+      "filename": "V2_0162_teacher_onboarding_recovery.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0162_teacher_onboarding_recovery.sql",
+      "sha256": "d012ba5f2bb8ba5adcdc8c4daccd06705facbe6527ed379299ed0afbd207155d"
+    },
+    {
+      "slot": 163,
+      "filename": "V2_0163_free_membership_source_and_tier_election.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0163_free_membership_source_and_tier_election.sql",
+      "sha256": "9aa47dc16a1e75f437014ac837bba04489dfd26067023954dcf78b09446268d9"
+    },
+    {
+      "slot": 164,
+      "filename": "V2_0164_nyfiken_winback_unsubscribe.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0164_nyfiken_winback_unsubscribe.sql",
+      "sha256": "e0c43c2998ed266f5ba8fb8ae078ecfd711cb3b01aca7108ee0b3c5e1a054671"
+    },
+    {
+      "slot": 165,
+      "filename": "V2_0165_special_offer_zero_order_amount.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0165_special_offer_zero_order_amount.sql",
+      "sha256": "2f20a99c44034818ea2f40f678d5b7becd348a71256a60b17b4456b1c66288cc"
+    },
+    {
+      "slot": 166,
+      "filename": "V2_0166_intro_per_teacher_gate.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0166_intro_per_teacher_gate.sql",
+      "sha256": "c4c20a00dc5b1980019e7bdffd6dfb9eadc4b68a6a22a369a0b8bec422673a26"
+    },
+    {
+      "slot": 167,
+      "filename": "V2_0167_marketing_consent_decisions.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0167_marketing_consent_decisions.sql",
+      "sha256": "fc2b75e66fb0a567a743f0b0ec295ad7f691fd0ff78ca597330faad35c6aa3d9"
+    },
+    {
+      "slot": 168,
+      "filename": "V2_0168_intro_reach_only_enrollment_origin.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0168_intro_reach_only_enrollment_origin.sql",
+      "sha256": "c577984bc36fc8e935edd8aa9719292eb438c2481a41e71910b971203bd17be6"
+    },
+    {
+      "slot": 169,
+      "filename": "V2_0169_intro_reach_only_default_and_promotion.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0169_intro_reach_only_default_and_promotion.sql",
+      "sha256": "90c17af5a472245d9ed8e10dccf58f07e067556ca6f21293b47783cc9c7d53b5"
+    },
+    {
+      "slot": 170,
+      "filename": "V2_0170_marketing_attribution.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0170_marketing_attribution.sql",
+      "sha256": "153b4fa523caa3af26333588880c27a42bbd69c8ca23a841dad53ceaa733e496"
+    },
+    {
+      "slot": 171,
+      "filename": "V2_0171_campaign_active_learners.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0171_campaign_active_learners.sql",
+      "sha256": "819166674d6f92fdebb6868855a2db15586e3334e94f9d07d64356db3b4f9a08"
+    },
+    {
+      "slot": 172,
+      "filename": "V2_0172_campaign_audience_supplement.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0172_campaign_audience_supplement.sql",
+      "sha256": "5924842a2bb5f42e1485a66c01ebe12a50feb6352e6f50a3232f6c3d52c300ed"
+    },
+    {
+      "slot": 173,
+      "filename": "V2_0173_assessment_substrate.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0173_assessment_substrate.sql",
+      "sha256": "fa975c0f91de191ecf44785fc4b508634691206d36158941ce7987d3e2f7f585"
+    },
+    {
+      "slot": 174,
+      "filename": "V2_0174_assessment_author_user_id.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0174_assessment_author_user_id.sql",
+      "sha256": "75f2ecf2cef76bc36ea98b2f099d72c350a56c33a896aaab7f10ab4844e3a0d2"
+    },
+    {
+      "slot": 175,
+      "filename": "V2_0175_credential_substrate.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0175_credential_substrate.sql",
+      "sha256": "55cc9adb6c367d31128f2ab237e86b46b463e82538a9dec9a062cfe442370018"
+    },
+    {
+      "slot": 176,
+      "filename": "V2_0176_dipl_completion_substrate.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0176_dipl_completion_substrate.sql",
+      "sha256": "dce3589c2325b4a5965748c9db2b2045ddd5f5f6d72753775affc901713fc406"
+    },
+    {
+      "slot": 177,
+      "filename": "V2_0177_assessment_validation_parity.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0177_assessment_validation_parity.sql",
+      "sha256": "00225db6ef69ff1143eccba4bcf93ca76a439a2257abb3a93466b1c5e7a828cb"
+    },
+    {
+      "slot": 178,
+      "filename": "V2_0178_credential_email_preference.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0178_credential_email_preference.sql",
+      "sha256": "cf2f1d03721abdb984f10b5c212bae7a4ae45de60fd7486e0722a91323436c8b"
+    },
+    {
+      "slot": 179,
+      "filename": "V2_0179_course_achievement_boolean_classification.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0179_course_achievement_boolean_classification.sql",
+      "sha256": "747a8388cc6564dab0755349fe3be819e154e0e209bf364b9cac6e600ad08e26"
+    },
+    {
+      "slot": 180,
+      "filename": "V2_0180_living_course_identity_access.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0180_living_course_identity_access.sql",
+      "sha256": "55b1e2e09ebe16963999bc632a2a3202b4f49479622a60b7f814499f0793bbe7"
+    },
+    {
+      "slot": 181,
+      "filename": "V2_0181_diploma_comparison_evidence.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0181_diploma_comparison_evidence.sql",
+      "sha256": "fad9781eab62c818b678f00500b77178040c78bf6d102b7c44540b4ba301736e"
+    },
+    {
+      "slot": 182,
+      "filename": "V2_0182_course_achievement_atomic_import.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0182_course_achievement_atomic_import.sql",
+      "sha256": "fb45ac91416e75321fe8e9ff1831ebafa9837c0e2f9263e1b23ce7a4bde14bf4"
+    },
+    {
+      "slot": 183,
+      "filename": "V2_0183_living_course_cursor_prefix.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0183_living_course_cursor_prefix.sql",
+      "sha256": "35614bf02e8b964512eeb4b5f4fc5d6b55175d267bfef3dc48966f828ee1aa6f"
+    },
+    {
+      "slot": 184,
+      "filename": "V2_0184_credential_family_name.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0184_credential_family_name.sql",
+      "sha256": "2ca700667e9383c06bff7a9591640519cec9e7bea64426a628e5b0921bb93e52"
+    },
+    {
+      "slot": 185,
+      "filename": "V2_0185_education_package_membership.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0185_education_package_membership.sql",
+      "sha256": "f6cf18dbaae0ea2325028d948f4df54ca9ad38a6f59a6453f8c8a9071f28f8c7"
+    },
+    {
+      "slot": 186,
+      "filename": "V2_0186_education_refund_repair_history.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0186_education_refund_repair_history.sql",
+      "sha256": "c0986e01405977a06858b83b315444153e43cd54548808b0e3ed4b6cfea876f3"
+    },
+    {
+      "slot": 187,
+      "filename": "V2_0187_education_rendered_facts.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0187_education_rendered_facts.sql",
+      "sha256": "a55760f85bdf600c9e80a0a39b7913071f5017c8d0e02f399033054a19578c46"
+    },
+    {
+      "slot": 188,
+      "filename": "V2_0188_special_offer_commerce_mapping_identity.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0188_special_offer_commerce_mapping_identity.sql",
+      "sha256": "13b8ebcea30753991e74fda2a79cd888af4c6b854d55b11f866efda762682c7f"
+    },
+    {
+      "slot": 189,
+      "filename": "V2_0189_diploma_practice_pro_connect_substrate.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0189_diploma_practice_pro_connect_substrate.sql",
+      "sha256": "2f34dc8c6eb5329d72dfdb2e0a676ffab53c037d6570d161dd9817c590362f84"
+    },
+    {
+      "slot": 190,
+      "filename": "V2_0190_practice_material_media_worker_ready.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0190_practice_material_media_worker_ready.sql",
+      "sha256": "9484f67474d1e503cc99a2fcfe834a527bfd6fd3bda53532fee734ecae5c4808"
+    },
+    {
+      "slot": 191,
+      "filename": "V2_0191_evidence_case_without_round.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0191_evidence_case_without_round.sql",
+      "sha256": "e5c022ec614e0a98a17f0be238d40886e9ee6440c591fa9c2b74abd3ce490480"
+    },
+    {
+      "slot": 192,
+      "filename": "V2_0192_special_offer_video.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0192_special_offer_video.sql",
+      "sha256": "d1cc0aefb27b358868261178d52612f36b70f06ab8572f0dccdd481183e2323f"
+    },
+    {
+      "slot": 193,
+      "filename": "V2_0193_connect_decision_guard_errata.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0193_connect_decision_guard_errata.sql",
+      "sha256": "48f9c88eafd4a6778a76ab6548b6852941b7f721c909ac421aecc80b92c06bcc"
+    },
+    {
+      "slot": 194,
+      "filename": "V2_0194_email_opt_outs.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0194_email_opt_outs.sql",
+      "sha256": "c91a0f51e2ed7d0730fc4da951ca6a26c6d3a03bf6299cc8401f37fc50ac0a97"
+    },
+    {
+      "slot": 195,
+      "filename": "V2_0195_connect_operator_access.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0195_connect_operator_access.sql",
+      "sha256": "62eb73e675a0c34a9834727c859cdf376fcc28780a4ef9f69b3a95a74264bd4e"
+    },
+    {
+      "slot": 196,
+      "filename": "V2_0196_dpp_booking_accounting.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0196_dpp_booking_accounting.sql",
+      "sha256": "bfe93d4c16b005053f286952d125819d87bb274fe5d312299684467d23bf0d84"
+    },
+    {
+      "slot": 197,
+      "filename": "V2_0197_dpp_stripe_session_receipts.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0197_dpp_stripe_session_receipts.sql",
+      "sha256": "b6d5fa6f7276ff7e86bc9cd48986fa64e5970a058d97418ea7cbe2c50076b533"
+    },
+    {
+      "slot": 198,
+      "filename": "V2_0198_dpp_test_partial_refunds.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0198_dpp_test_partial_refunds.sql",
+      "sha256": "734ae52e4a8e9db576eb3e2531591dcfa248e865b00cc4f823844085b108efbb"
+    },
+    {
+      "slot": 199,
+      "filename": "V2_0199_assessment_optional_teacher_sources.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0199_assessment_optional_teacher_sources.sql",
+      "sha256": "6a6b4435dd6824a8bb36de3cb0b81c35cb1779d0bf2fedfba7325f1bbdb59c7a"
+    },
+    {
+      "slot": 200,
+      "filename": "V2_0200_pro_review_bases.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0200_pro_review_bases.sql",
+      "sha256": "85cc7136949cfbfd8b861ca2c89f84a3d1a445f414e47d94d945bc058a90a406"
+    },
+    {
+      "slot": 201,
+      "filename": "V2_0201_practice_teacher_set_threshold.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0201_practice_teacher_set_threshold.sql",
+      "sha256": "f10db6fb54b8a5d90ab5424aa10f4be2b2b8890fdbecb17b2f0f0368a3e8a087"
+    },
+    {
+      "slot": 202,
+      "filename": "V2_0202_pro_review_terms_version_order.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0202_pro_review_terms_version_order.sql",
+      "sha256": "90dc11eb0312558ef89e9a287ac1eaa03c2a3a3d6fb759cefea26ec0733878a9"
+    },
+    {
+      "slot": 203,
+      "filename": "V2_0203_gift_cards.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0203_gift_cards.sql",
+      "sha256": "15f37e41e15a959e96a99f5e1224b671148b581d494934ba001a17c5b2a4e447"
+    },
+    {
+      "slot": 204,
+      "filename": "V2_0204_teacher_connect_origin.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0204_teacher_connect_origin.sql",
+      "sha256": "065221459eabfd8da69e157f6f0764fae551e9a0eaf31e99b811e911b465baa5"
+    },
+    {
+      "slot": 205,
+      "filename": "V2_0205_teacher_sessions.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0205_teacher_sessions.sql",
+      "sha256": "aff0f0f797d76fb9bb74fecd5a08eca9260ad24afaba3b082de79694afb534cb"
+    },
+    {
+      "slot": 206,
+      "filename": "V2_0206_dpp_terms_versions.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0206_dpp_terms_versions.sql",
+      "sha256": "022703c58e25ab7cf112cd2d26f84baf1901d68ee23de4f5343eaa1767f3a217"
+    },
+    {
+      "slot": 207,
+      "filename": "V2_0207_dpp_booking_money_commands.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0207_dpp_booking_money_commands.sql",
+      "sha256": "dd25eb1ca85b729e957482f23746bf342d9d8759a56b2b91eef37da1c34a31d6"
+    },
+    {
+      "slot": 208,
+      "filename": "V2_0208_advent_gift_cards.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0208_advent_gift_cards.sql",
+      "sha256": "0ec5f9252b0b88fcf58ba07bcf34c0b319b1bb4947e543750e680eca9259a06a"
+    },
+    {
+      "slot": 209,
+      "filename": "V2_0209_dpp_pro_sessions.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0209_dpp_pro_sessions.sql",
+      "sha256": "20629314d66bf7a862fef3fb0498b789321d09eb0c52d54e9d4cf90334ac0452"
+    },
+    {
+      "slot": 210,
+      "filename": "V2_0210_dpp_seller_transfers.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0210_dpp_seller_transfers.sql",
+      "sha256": "4a657d8f07c558c032c4c1844e58b5f107de43635075fd074ed35b4043f718da"
+    },
+    {
+      "slot": 211,
+      "filename": "V2_0211_dpp_cancelled_time_released.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0211_dpp_cancelled_time_released.sql",
+      "sha256": "728ae4401027f79fc4ac81159c24ec31f5907fcccaa809e6823d02749c12d6f1"
+    },
+    {
+      "slot": 212,
+      "filename": "V2_0212_dpp_compensation_after_transfer.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0212_dpp_compensation_after_transfer.sql",
+      "sha256": "7d067fa37c5f0bc821b409d6b37ce51076a67b127fba934c442f9ace6ff64a2c"
+    },
+    {
+      "slot": 213,
+      "filename": "V2_0213_dpp_debt_writeoff_and_fee_invoices.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0213_dpp_debt_writeoff_and_fee_invoices.sql",
+      "sha256": "2ecaa5b5de6709ba264bf55e0b56b6a3ebbdfaf7c1f85ebad43452e18299f8f5"
+    },
+    {
+      "slot": 214,
+      "filename": "V2_0214_dpp_seller_debt_request_and_stop.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0214_dpp_seller_debt_request_and_stop.sql",
+      "sha256": "18229b35d943f121cd757d42345a82939ecda0b2b60c1c0249f36215f64be347"
+    },
+    {
+      "slot": 215,
+      "filename": "V2_0215_dpp_session_disputes.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0215_dpp_session_disputes.sql",
+      "sha256": "a8b1016598878fd034133082dcc673bbae60a6a70d9d10c5721a879e1a02b47d"
+    },
+    {
+      "slot": 216,
+      "filename": "V2_0216_dpp_error_recovery_partial_dispute_early_start.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0216_dpp_error_recovery_partial_dispute_early_start.sql",
+      "sha256": "5dd539dfad0db61dfe00e97ca7bfc4a188cdfc28d289be6eaeba66fe1919f4ae"
+    },
+    {
+      "slot": 217,
+      "filename": "V2_0217_aveli_own_sessions.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0217_aveli_own_sessions.sql",
+      "sha256": "3fea6276f0ee0425a4c0cd66f0f5368e96d7ee44820a3139eec63b0fa4360a22"
+    },
+    {
+      "slot": 218,
+      "filename": "V2_0218_aveli_session_administration.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0218_aveli_session_administration.sql",
+      "sha256": "576a81b25065ab8bf196e421b20c1e454cdbdae2edd5284aeeb238bec34bac83"
+    },
+    {
+      "slot": 219,
+      "filename": "V2_0219_company_session_availability.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0219_company_session_availability.sql",
+      "sha256": "d44c97298866515338198ca2795d684dfb1130587f6b9b0b7fc052daa421a430"
+    },
+    {
+      "slot": 220,
+      "filename": "V2_0220_company_session_breaks.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0220_company_session_breaks.sql",
+      "sha256": "76b21f3c4de1b951bffd217298bfc77d5d5c68781a37bedede723f72044de150"
+    },
+    {
+      "slot": 221,
+      "filename": "V2_0221_company_session_preparation.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0221_company_session_preparation.sql",
+      "sha256": "7c1cac077a01f20e7178e78ea049f44b8d4c5ff366810cb90d49a7e71010d5b8"
+    },
+    {
+      "slot": 222,
+      "filename": "V2_0222_company_session_offer_changes.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0222_company_session_offer_changes.sql",
+      "sha256": "75ec9a1495796a216fd210643d4084de492bc6f0597139166523597fd63dfdc8"
+    },
+    {
+      "slot": 223,
+      "filename": "V2_0223_company_session_sms.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0223_company_session_sms.sql",
+      "sha256": "b4936b20b56898535dc445fb206138884a611819ff54e0b12f78e241593a65c5"
+    },
+    {
+      "slot": 224,
+      "filename": "V2_0224_company_session_variants.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0224_company_session_variants.sql",
+      "sha256": "8adab5db4501b226bc3e8ba02640ec7fd16815d357f8a947be561f0a3a2da16c"
+    },
+    {
+      "slot": 225,
+      "filename": "V2_0225_company_session_payment_recovery.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0225_company_session_payment_recovery.sql",
+      "sha256": "0ff2ee9dec2fed3f04acfc2bcb2d65f66fcc1cec0ce5e1e46e5d6dc76efa1463"
+    },
+    {
+      "slot": 226,
+      "filename": "V2_0226_company_session_performer_notices.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0226_company_session_performer_notices.sql",
+      "sha256": "aa056bf6240013fe13d192b43a4c27cc1e16ea2b87b78ae1a37b7edb2c495da3"
+    },
+    {
+      "slot": 227,
+      "filename": "V2_0227_practice_terms_receipt_erasure.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0227_practice_terms_receipt_erasure.sql",
+      "sha256": "c7992e3400f7d0ba3c1f1f98721241753af1c3b10f64255db1984262b168ec59"
+    },
+    {
+      "slot": 228,
+      "filename": "V2_0228_paid_session_resale_refund.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0228_paid_session_resale_refund.sql",
+      "sha256": "dd5bd5cece8fffddd54cbb64948cf7977981923507eab53af1d06a010cb42a8d"
+    },
+    {
+      "slot": 229,
+      "filename": "V2_0229_seller_session_scheduling.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0229_seller_session_scheduling.sql",
+      "sha256": "3b374a054226997a16c33986adc950d693366571f9fa46dcd25353dbe8ab23ac"
+    },
+    {
+      "slot": 230,
+      "filename": "V2_0230_seller_directory_listing_choice.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0230_seller_directory_listing_choice.sql",
+      "sha256": "b45ed389caff528a6b2eb7d83b6d0b08158972c057292810357c80dd9fd27ad9"
+    },
+    {
+      "slot": 231,
+      "filename": "V2_0231_seller_listing_lifecycle.sql",
+      "path": "backend/supabase/baseline_v2_slots/V2_0231_seller_listing_lifecycle.sql",
+      "sha256": "0bfe932a08b1583d277ea3d33d6f7168288c711a9419b0c198f5c2086004d3fa"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+# Example step for inspecting local flags from the repository root.
+env:
+  FLUTTER_AVELI_PURCHASES_ENABLED: "true"
+  FLUTTER_AVELI_LIVE_CLASSROOM_RUNTIME_ENABLED: "true"
+  SUBSCRIPTIONS_ENABLED: "true"
+run: bash frontend/tool/web_flags.sh

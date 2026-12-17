@@ -1,0 +1,375 @@
+{
+  "cases": [
+    {
+      "case": "one",
+      "group": "meta",
+      "observed": [
+        "sent",
+        "already_sent",
+        1,
+        "sent",
+        1
+      ]
+    },
+    {
+      "case": "zero",
+      "group": "meta",
+      "observed": [
+        "sent",
+        "already_sent",
+        1,
+        "sent",
+        0
+      ]
+    },
+    {
+      "case": "missing",
+      "group": "meta",
+      "observed": [
+        "sent",
+        "already_sent",
+        1,
+        "sent",
+        0
+      ]
+    },
+    {
+      "case": "invalid",
+      "group": "meta",
+      "observed": [
+        "sent",
+        "already_sent",
+        1,
+        "sent",
+        0
+      ]
+    },
+    {
+      "case": "string",
+      "group": "meta",
+      "observed": [
+        "sent",
+        "already_sent",
+        1,
+        "sent",
+        0
+      ]
+    },
+    {
+      "case": "timeout",
+      "group": "meta",
+      "observed": [
+        "failed",
+        "failed",
+        2,
+        "failed",
+        0
+      ]
+    },
+    {
+      "case": "server_error",
+      "group": "meta",
+      "observed": [
+        "failed",
+        "failed",
+        2,
+        "failed",
+        0
+      ]
+    },
+    {
+      "case": "declined",
+      "group": "meta",
+      "observed": [
+        "revoked",
+        "revoked",
+        0,
+        null,
+        0
+      ]
+    },
+    {
+      "case": "ledger_gap",
+      "group": "meta",
+      "observed": [
+        "ledger_unreadable",
+        "ledger_unreadable",
+        0,
+        null,
+        0
+      ]
+    },
+    {
+      "case": "owner",
+      "group": "recording",
+      "observed": "live"
+    },
+    {
+      "case": "other",
+      "group": "recording",
+      "observed": "forbidden"
+    },
+    {
+      "case": "cancelled",
+      "group": "recording",
+      "observed": "conflict"
+    },
+    {
+      "case": "ambiguous",
+      "group": "recording",
+      "observed": "conflict"
+    },
+    {
+      "case": "available",
+      "group": "booking",
+      "observed": [
+        "payment_booked",
+        "payment_already_booked",
+        true,
+        false,
+        ""
+      ]
+    },
+    {
+      "case": "released",
+      "group": "booking",
+      "observed": [
+        "unbooked_refund_requested",
+        "unbooked_refund_requested",
+        false,
+        true,
+        "released"
+      ]
+    },
+    {
+      "case": "transient",
+      "group": "booking",
+      "observed": [
+        "retry",
+        "payment_booked",
+        true,
+        false,
+        ""
+      ]
+    },
+    {
+      "case": "confirmed",
+      "group": "campaign",
+      "observed": true
+    },
+    {
+      "case": "revision",
+      "group": "campaign",
+      "observed": false
+    },
+    {
+      "case": "author",
+      "group": "campaign",
+      "observed": false
+    },
+    {
+      "case": "content",
+      "group": "campaign",
+      "observed": false
+    },
+    {
+      "case": "replacement",
+      "group": "campaign",
+      "observed": false
+    }
+  ],
+  "files": {
+    "backend/app/services/classroom_recording_control_service.py": {
+      "digest": "828a7d57f754141d34ec44b13f27078e7fcc53a0436cc07bef02a5eb8c56b90a",
+      "segments": {
+        "RecordingControlConflictError": [
+          46,
+          47
+        ],
+        "RecordingControlError": [
+          34,
+          35
+        ],
+        "RecordingControlForbiddenError": [
+          42,
+          43
+        ],
+        "RecordingControlNotFoundError": [
+          38,
+          39
+        ],
+        "_ACTIVE_LIVE_STATUSES": [
+          21,
+          21
+        ],
+        "_single_runtime_session": [
+          62,
+          65
+        ],
+        "_text": [
+          58,
+          59
+        ],
+        "_validate_context": [
+          68,
+          106
+        ]
+      }
+    },
+    "backend/app/services/meta_capi_service.py": {
+      "digest": "b3b99549a32fafea5a51dae435f8b81bd50c2bc7bfdb6cdd9ae8cba68f0b7899",
+      "segments": {
+        "EVENT_COMPLETE_REGISTRATION": [
+          25,
+          25
+        ],
+        "EVENT_PURCHASE": [
+          24,
+          24
+        ],
+        "LEDGER_DECLINED": [
+          148,
+          148
+        ],
+        "LEDGER_OPEN": [
+          147,
+          147
+        ],
+        "LEDGER_UNREADABLE": [
+          149,
+          149
+        ],
+        "MAX_EVENT_AGE_SECONDS": [
+          40,
+          40
+        ],
+        "MAX_SEND_ATTEMPTS": [
+          41,
+          41
+        ],
+        "METADATA_KEY": [
+          23,
+          23
+        ],
+        "MIN_CONSENT_VERSION_FOR_IDENTITY": [
+          36,
+          36
+        ],
+        "MetaCapiError": [
+          80,
+          81
+        ],
+        "RETRYABLE_STATUSES": [
+          58,
+          58
+        ],
+        "SOURCE_PATH_PURCHASE": [
+          45,
+          45
+        ],
+        "SOURCE_PATH_REGISTRATION": [
+          46,
+          46
+        ],
+        "STALE_CLAIM_SECONDS": [
+          60,
+          60
+        ],
+        "STATUS_EXPIRED": [
+          52,
+          52
+        ],
+        "STATUS_FAILED": [
+          51,
+          51
+        ],
+        "STATUS_GIVEN_UP": [
+          53,
+          53
+        ],
+        "STATUS_PENDING": [
+          48,
+          48
+        ],
+        "STATUS_REVOKED": [
+          54,
+          54
+        ],
+        "STATUS_SENDING": [
+          49,
+          49
+        ],
+        "STATUS_SENT": [
+          50,
+          50
+        ],
+        "_entry_of": [
+          532,
+          539
+        ],
+        "_minimised": [
+          514,
+          529
+        ],
+        "_parse_datetime": [
+          502,
+          511
+        ],
+        "_write_status": [
+          542,
+          555
+        ],
+        "event_is_too_old": [
+          413,
+          417
+        ],
+        "purchase_custom_data": [
+          445,
+          456
+        ],
+        "report_complete_registration": [
+          819,
+          878
+        ],
+        "report_purchase_for_order": [
+          633,
+          760
+        ],
+        "send_events": [
+          464,
+          494
+        ]
+      }
+    },
+    "backend/app/services/session_stripe_receipts.py": {
+      "digest": "1b19888f2b8ddcbd943822f86476956e990e2cdb2322098a0d32ee604913e15c",
+      "segments": {
+        "Retry": [
+          36,
+          37
+        ],
+        "_owe_unbooked_refund": [
+          380,
+          406
+        ],
+        "_unbooked_basis": [
+          371,
+          377
+        ],
+        "fulfill": [
+          409,
+          440
+        ]
+      }
+    },
+    "backend/app/services/teacher_offer_campaign_generation_worker.py": {
+      "digest": "e60f15c4c463f290c3b829606cf02396b2a7768984e7ccda524d5bc4026de4b6",
+      "segments": {
+        "_content_matches_snapshot": [
+          643,
+          660
+        ]
+      }
+    }
+  }
+}

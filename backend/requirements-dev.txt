@@ -1,0 +1,4 @@
+-e .
+pytest>=9.1.1,<10
+pytest-cov>=7.0,<8
+pytest-split==0.11.0

@@ -1,0 +1,19 @@
+name: Offline source checks
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+
+jobs:
+  source:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Validate source and reproduce the review cases
+        run: python3 -IB tools/check_source.py
+      - name: Check campaign handoff and web consent behavior
+        run: node --test tools/marketing/handoff.test.mjs frontend/test/support/*.test.mjs

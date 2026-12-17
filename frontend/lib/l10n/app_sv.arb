@@ -1,0 +1,146 @@
+{
+  "appTitle": "Aveli",
+  "navHomeTooltip": "Hem",
+  "navCourseCatalogTooltip": "Alla kurser",
+  "navAveliJourneyTooltip": "Aveli Journey",
+  "navTeacherHomeTooltip": "Lärarhem",
+  "navStudioTooltip": "Studio",
+  "navMediaControlTooltip": "Mediekontroll",
+  "navProfileTooltip": "Profil",
+  "commonBack": "Tillbaka",
+  "commonLogin": "Logga in",
+  "commonLogout": "Logga ut",
+  "commonCreateAccount": "Skapa konto",
+  "commonEmailAddress": "E-postadress",
+  "commonEmailHint": "demo-03ab67d@example.invalid",
+  "commonPassword": "Lösenord",
+  "commonPasswordHint": "Minst 6 tecken",
+  "commonOptional": "Valfritt",
+  "authEmailRequired": "Ange en e-postadress.",
+  "authEmailInvalid": "Ogiltig e-postadress.",
+  "authPasswordMinLength": "Lösenordet måste vara minst 6 tecken.",
+  "authLoginDisabledMessage": "{envMessage} Logga in är avstängt tills konfigurationen är klar.",
+  "@authLoginDisabledMessage": {
+    "placeholders": {
+      "envMessage": {
+        "type": "String"
+      }
+    }
+  },
+  "authLoginSuccess": "Inloggad som {email}",
+  "@authLoginSuccess": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "authLoginFailureGeneric": "Inloggning misslyckades.",
+  "authForgotPasswordAction": "Glömt lösenord?",
+  "authSignupPrompt": "Har du konto? Logga in",
+  "authSignupDisabledMessage": "{envMessage} Nyregistrering är avstängd tills konfigurationen är klar.",
+  "@authSignupDisabledMessage": {
+    "placeholders": {
+      "envMessage": {
+        "type": "String"
+      }
+    }
+  },
+  "authSignupSuccessMessage": "Kontot är skapat.",
+  "authAlternativesTitle": "Alternativ",
+  "authMagicLinksUnavailableSnack": "Magiska länkar kommer tillbaka när e-postflödet är klart.",
+  "authMagicLinkUnavailableButton": "Skicka magisk länk (ej tillgängligt)",
+  "authGenericFailure": "Något gick fel. Försök igen.",
+  "authForgotPasswordTitle": "Glömt lösenord",
+  "authForgotPasswordHeading": "Glömt lösenord?",
+  "authForgotPasswordInstructions": "Ange din e-postadress så skickar vi instruktioner för hur du återställer ditt lösenord.",
+  "authForgotPasswordDisabledMessage": "{envMessage} Återställning av lösenord är avstängd tills konfigurationen är klar.",
+  "@authForgotPasswordDisabledMessage": {
+    "placeholders": {
+      "envMessage": {
+        "type": "String"
+      }
+    }
+  },
+  "authForgotPasswordSubmit": "Skicka återställningsinstruktioner",
+  "authBackToLogin": "Tillbaka till logga in",
+  "authResetInstructionsSent": "Om adressen finns skickar vi nu instruktioner till {email}.",
+  "@authResetInstructionsSent": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "authNewPasswordTitle": "Nytt lösenord",
+  "authInvalidResetLinkTitle": "Länken är ogiltig",
+  "authInvalidResetLinkBody": "Återställningslänken saknas eller har gått ut. Be om en ny länk för att fortsätta.",
+  "authRequestNewLink": "Be om ny länk",
+  "authPasswordChangeDisabledMessage": "{envMessage} Lösenordsbyte är avstängt tills konfigurationen är klar.",
+  "@authPasswordChangeDisabledMessage": {
+    "placeholders": {
+      "envMessage": {
+        "type": "String"
+      }
+    }
+  },
+  "authSetNewPasswordHeading": "Sätt nytt lösenord",
+  "authNewPasswordInstructions": "Välj ett nytt lösenord för ditt konto.",
+  "authNewPasswordLabel": "Nytt lösenord",
+  "authConfirmNewPasswordLabel": "Bekräfta nytt lösenord",
+  "authSaveNewPassword": "Spara nytt lösenord",
+  "authPasswordUpdatedMessage": "Lösenord uppdaterat. Du kan nu logga in.",
+  "authConfirmPasswordRequired": "Bekräfta ditt nya lösenord.",
+  "authPasswordsDoNotMatch": "Lösenorden matchar inte.",
+  "authVerifyEmailTitle": "Verifiera e-post",
+  "authVerifyEmailLoading": "Verifierar din e-post...",
+  "authVerifyEmailCheckTitle": "Verifieringslänk skickad",
+  "authVerifyEmailSentTo": "Vi har skickat en verifieringslänk till {email}. Kontot kan användas direkt.",
+  "@authVerifyEmailSentTo": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "authVerifyEmailGenericInstruction": "Kontot kan användas direkt. Länken verifierar bara e-postadressen.",
+  "authVerifyEmailFailedTitle": "Verifieringslänken gick inte att använda",
+  "authVerifyEmailFailedBody": "Begär ett nytt verifieringsmail och försök igen.",
+  "authVerifyEmailUnableGeneric": "Kunde inte verifiera e-postadressen.",
+  "authVerifyEmailMissingTarget": "Kunde inte avgöra vilken e-postadress som ska användas.",
+  "authVerifyEmailSentAgain": "En ny verifieringslänk har skickats.",
+  "authVerifyEmailSendFailed": "Kunde inte skicka verifieringsmail.",
+  "authVerifyEmailSuccessTitle": "E-postadressen är verifierad",
+  "authVerifyEmailSuccessLoginBody": "Logga in för att fortsätta onboardingflödet.",
+  "authVerifyEmailSuccessAutoBody": "Vi uppdaterar ditt konto och skickar dig vidare automatiskt.",
+  "authGoToLogin": "Till inloggning",
+  "authResendVerification": "Skicka ny verifieringslänk",
+  "settingsTitle": "Inställningar",
+  "settingsAccountTitle": "Konto",
+  "settingsViewProfile": "Visa profil",
+  "settingsLoggedOutSnack": "Utloggad",
+  "settingsNotLoggedIn": "Du är inte inloggad.",
+  "settingsPrivacyTitle": "Integritet",
+  "settingsPrivacyPolicy": "Integritetspolicy",
+  "settingsTerms": "Villkor",
+  "onboardingProfileTitle": "Skapa profil",
+  "onboardingProfileHeading": "Vad ska vi kalla dig?",
+  "onboardingProfileBody": "Skriv ditt namn så kan vi välkomna dig rätt. Bio är valfritt och profilbild kan läggas till nu eller senare.",
+  "onboardingProfileReferralNote": "Din referenskod kopplas när profilen sparas.",
+  "onboardingProfileNameLabel": "Namn",
+  "onboardingProfileNameHint": "Ditt namn",
+  "onboardingProfileBioLabel": "Bio",
+  "onboardingProfileContinue": "Fortsätt",
+  "onboardingProfileAvatarSemantics": "Välj profilbild",
+  "onboardingProfileAvatarSaved": "Profilbilden är sparad.",
+  "onboardingProfileAvatarSaveFailed": "Kunde inte spara profilbilden. Försök igen.",
+  "onboardingProfileNameRequired": "Skriv ditt namn för att fortsätta.",
+  "onboardingProfileSaveFailed": "Kunde inte spara profilen: {message}",
+  "@onboardingProfileSaveFailed": {
+    "placeholders": {
+      "message": {
+        "type": "String"
+      }
+    }
+  }
+}

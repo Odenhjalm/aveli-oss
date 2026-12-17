@@ -1,0 +1,334 @@
+{
+  "bootstrap": {
+    "bundle_id": "practice.presentation.v1",
+    "locale": "sv-SE",
+    "version": "synthetic-catalog-copy",
+    "hash": "synthetic",
+    "texts": {
+      "practice.bootstrap.material.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+      "practice.bootstrap.material.loading": "Hämtar underlaget…",
+      "practice.bootstrap.material.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+      "practice.bootstrap.material.retry": "Försök igen",
+      "practice.bootstrap.material.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+      "practice.bootstrap.member.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+      "practice.bootstrap.member.loading": "Hämtar underlaget…",
+      "practice.bootstrap.member.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+      "practice.bootstrap.member.retry": "Försök igen",
+      "practice.bootstrap.member.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+      "practice.bootstrap.operator.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+      "practice.bootstrap.operator.loading": "Hämtar underlaget…",
+      "practice.bootstrap.operator.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+      "practice.bootstrap.operator.retry": "Försök igen",
+      "practice.bootstrap.operator.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+      "practice.bootstrap.recipient.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+      "practice.bootstrap.recipient.loading": "Hämtar underlaget…",
+      "practice.bootstrap.recipient.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+      "practice.bootstrap.recipient.retry": "Försök igen",
+      "practice.bootstrap.recipient.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+      "practice.bootstrap.studio.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+      "practice.bootstrap.studio.loading": "Hämtar underlaget…",
+      "practice.bootstrap.studio.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+      "practice.bootstrap.studio.retry": "Försök igen",
+      "practice.bootstrap.studio.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen."
+    }
+  },
+  "list": {
+    "data": {
+      "items": [
+        {
+          "booking_ref": "booking-a",
+          "qualification_round_ref": "round-a",
+          "student_display_name": "Alex Exempel (testdata)",
+          "student_name_presentation": null,
+          "recipient_display_name": "Demo 2cf90d3",
+          "recipient_name_presentation": null,
+          "schedule_display": "30 oktober 2026 kl. 10:00–10:45",
+          "qualification": {
+            "state": "pending_practice",
+            "qualification_progress": {
+              "qualification_policy_kind": "qualified_recipients_or_teacher_v1",
+              "diploma_peers": {
+                "qualified_count": 2,
+                "required_count": 3,
+                "presentation": {
+                  "body": "Bekräftelser från olika diplomerade elever i utbildningen: 2 av 3."
+                }
+              },
+              "teacher": {
+                "qualified_count": 0,
+                "required_count": 1,
+                "presentation": {
+                  "body": "Lärarbekräftelser: 0 av 1."
+                }
+              },
+              "fulfilled": false,
+              "presentation": {
+                "body": "Praktikkravet uppfylls av bekräftelser från tre olika diplomerade elever i samma utbildning eller från en lärare."
+              }
+            },
+            "presentation": {
+              "body": "Slutprovet är godkänt. Praktiken följer den låsta kravversionen."
+            }
+          },
+          "own_teacher_recipient": false,
+          "mutual_confirmation": false,
+          "relationship_presentations": [],
+          "actions": [
+            {
+              "kind": "view_teacher_reflection",
+              "target": {
+                "course_family_id": "family-a",
+                "booking_ref": "booking-a"
+              },
+              "presentation": {
+                "label": "Läs praktikrapporten"
+              }
+            }
+          ]
+        }
+      ],
+      "next_cursor": null,
+      "list_presentation": null,
+      "presentation": {
+        "title": "Elevernas praktik",
+        "body": "Här visas praktik i din egen utbildningsfamilj och de praktikrapporter du har rätt att läsa."
+      }
+    },
+    "text_bundles": [
+      {
+        "bundle_id": "practice.studio.v1",
+        "locale": "sv-SE",
+        "version": "synthetic-catalog-copy",
+        "texts": {
+          "practice.action.more": "Visa fler",
+          "practice.action.view_teacher_reflection": "Läs praktikrapporten",
+          "practice.bootstrap.studio.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+          "practice.bootstrap.studio.loading": "Hämtar underlaget…",
+          "practice.bootstrap.studio.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+          "practice.bootstrap.studio.retry": "Försök igen",
+          "practice.bootstrap.studio.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+          "practice.error.access_denied": "Du har inte behörighet till detta.",
+          "practice.error.not_found": "Det du söker kunde inte hittas.",
+          "practice.error.request_invalid": "Uppgifterna kunde inte läsas. Kontrollera de tillåtna fälten och försök igen.",
+          "practice.identity.unavailable": "Namnet är inte tillgängligt.",
+          "practice.qualification.unavailable": "Kvalificeringens underlag kan inte visas just nu.",
+          "practice.reflection.body": "Beskriv en egen lärdom från övningen.",
+          "practice.reflection.feedback_given": "Hur jag återkopplade",
+          "practice.reflection.fields_restricted": "Vissa reflektionsfält är inte tillgängliga innan Avelis granskning är klar.",
+          "practice.reflection.learning": "Vad jag lärde mig",
+          "practice.reflection.recipient": "Mottagare",
+          "practice.reflection.session_date": "Datum",
+          "practice.reflection.title": "Praktikrapport",
+          "practice.reflection.work_performed": "Vilket energiarbete jag utförde",
+          "practice.relationship.mutual": "Eleverna har bekräftat varandras praktik.",
+          "practice.relationship.own_teacher": "Elevens egen lärare är mottagare.",
+          "practice.teacher.body": "Här visas praktik i din egen utbildningsfamilj och de praktikrapporter du har rätt att läsa.",
+          "practice.teacher.title": "Elevernas praktik",
+          "practice.workspace.issued": "Diplomet är utfärdat. Praktiken och utfärdandet finns kvar i historiken.",
+          "practice.workspace.pending": "Slutprovet är godkänt. Praktiken följer den låsta kravversionen.",
+          "practice.workspace.progress": "{counted_recipient_count} av {required_count} mottagares bekräftelser har räknats.",
+          "practice.workspace.progress.diploma_peers": "Bekräftelser från olika diplomerade elever i utbildningen: {qualified_count} av 3.",
+          "practice.workspace.progress.qualified_rule": "Praktikkravet uppfylls av bekräftelser från tre olika diplomerade elever i samma utbildning eller från en lärare.",
+          "practice.workspace.progress.teacher": "Lärarbekräftelser: {qualified_count} av 1.",
+          "practice.workspace.revoked": "Diplomet är återkallat. Den här omgångens praktik finns kvar i historiken."
+        },
+        "hash": "d9b4b84bc8a9d9951522915a97a26ca0fcf36f8637f3205c12bbcfcbc421ca64"
+      }
+    ]
+  },
+  "teacher_report": {
+    "data": {
+      "schema": "C3_FAMILY_REFLECTION_VIEW_V2",
+      "booking_ref": "booking-a",
+      "qualification_round_ref": "round-a",
+      "template_ref": "c3-reflection:00000000-0000-4000-8000-000000000201:sha256:0859808be27d5fb497e505f3d8f8d08b4c5dca359a405345b52a6ea00627905d",
+      "revision_ref": "revision-a",
+      "saved_at": "2026-10-30T10:00:00Z",
+      "variant_id": "scanning",
+      "variant_label": "Scanning",
+      "fields": [
+        {
+          "field_id": "scanning_preparation",
+          "label": "Scanning preparation",
+          "help": "Använd ett fiktivt exempel.",
+          "value": "Syntetiskt övningssvar: Jag lyssnade, ställde öppna frågor och sammanfattade mitt arbetssätt.",
+          "access": "editable",
+          "source_heading": "Scanning preparation",
+          "required": false,
+          "value_presentation": null
+        },
+        {
+          "field_id": "scanning_limits",
+          "label": "Scanning limits",
+          "help": "Använd ett fiktivt exempel.",
+          "value": null,
+          "access": "editable",
+          "source_heading": "Scanning limits",
+          "required": false,
+          "value_presentation": null
+        },
+        {
+          "field_id": "own_development",
+          "label": "Own development",
+          "help": "Använd ett fiktivt exempel.",
+          "value": null,
+          "access": "editable",
+          "source_heading": "Own development",
+          "required": false,
+          "value_presentation": null
+        }
+      ],
+      "fields_restricted": false,
+      "presentation": {
+        "title": "Mina anteckningar",
+        "body": "Sammanfatta övningen i några egna ord.",
+        "optional": "Du kan lämna fälten tomma.",
+        "privacy": "Skriv inga personuppgifter i övningen.",
+        "readers": "Kontrollera läsbehörigheten innan du sparar.",
+        "storage": "Använd endast övningsdata."
+      },
+      "actions": [],
+      "student_display_name": "Alex Exempel (testdata)",
+      "student_name_presentation": null
+    },
+    "text_bundles": [
+      {
+        "bundle_id": "practice.studio.v1",
+        "locale": "sv-SE",
+        "version": "synthetic-catalog-copy",
+        "texts": {
+          "practice.action.more": "Visa fler",
+          "practice.action.view_teacher_reflection": "Läs praktikrapporten",
+          "practice.bootstrap.studio.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+          "practice.bootstrap.studio.loading": "Hämtar underlaget…",
+          "practice.bootstrap.studio.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+          "practice.bootstrap.studio.retry": "Försök igen",
+          "practice.bootstrap.studio.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+          "practice.error.access_denied": "Du har inte behörighet till detta.",
+          "practice.error.not_found": "Det du söker kunde inte hittas.",
+          "practice.error.request_invalid": "Uppgifterna kunde inte läsas. Kontrollera de tillåtna fälten och försök igen.",
+          "practice.identity.unavailable": "Namnet är inte tillgängligt.",
+          "practice.qualification.unavailable": "Kvalificeringens underlag kan inte visas just nu.",
+          "practice.reflection.body": "Beskriv en egen lärdom från övningen.",
+          "practice.reflection.feedback_given": "Hur jag återkopplade",
+          "practice.reflection.fields_restricted": "Vissa reflektionsfält är inte tillgängliga innan Avelis granskning är klar.",
+          "practice.reflection.learning": "Vad jag lärde mig",
+          "practice.reflection.recipient": "Mottagare",
+          "practice.reflection.session_date": "Datum",
+          "practice.reflection.title": "Praktikrapport",
+          "practice.reflection.work_performed": "Vilket energiarbete jag utförde",
+          "practice.relationship.mutual": "Eleverna har bekräftat varandras praktik.",
+          "practice.relationship.own_teacher": "Elevens egen lärare är mottagare.",
+          "practice.teacher.body": "Här visas praktik i din egen utbildningsfamilj och de praktikrapporter du har rätt att läsa.",
+          "practice.teacher.title": "Elevernas praktik",
+          "practice.workspace.issued": "Diplomet är utfärdat. Praktiken och utfärdandet finns kvar i historiken.",
+          "practice.workspace.pending": "Slutprovet är godkänt. Praktiken följer den låsta kravversionen.",
+          "practice.workspace.progress": "{counted_recipient_count} av {required_count} mottagares bekräftelser har räknats.",
+          "practice.workspace.progress.diploma_peers": "Bekräftelser från olika diplomerade elever i utbildningen: {qualified_count} av 3.",
+          "practice.workspace.progress.qualified_rule": "Praktikkravet uppfylls av bekräftelser från tre olika diplomerade elever i samma utbildning eller från en lärare.",
+          "practice.workspace.progress.teacher": "Lärarbekräftelser: {qualified_count} av 1.",
+          "practice.workspace.revoked": "Diplomet är återkallat. Den här omgångens praktik finns kvar i historiken."
+        },
+        "hash": "d9b4b84bc8a9d9951522915a97a26ca0fcf36f8637f3205c12bbcfcbc421ca64"
+      },
+      {
+        "bundle_id": "practice.reflection.variants.v2",
+        "locale": "sv-SE",
+        "version": "2026-10-29.2",
+        "texts": {
+          "practice.reflection.title": "Mina anteckningar",
+          "practice.reflection.body": "Sammanfatta övningen i några egna ord.",
+          "practice.reflection.optional": "Du kan lämna fälten tomma.",
+          "practice.reflection.privacy": "Skriv inga personuppgifter i övningen.",
+          "practice.reflection.readers": "Kontrollera läsbehörigheten innan du sparar.",
+          "practice.action.save_reflection": "Spara anteckning",
+          "practice.reflection.placeholder": "Skriv här",
+          "practice.reflection.variant.label": "Välj formulär",
+          "practice.reflection.variant.help": "Välj ett övningsformulär.",
+          "practice.reflection.variant.change_title": "Byta formulär?",
+          "practice.reflection.variant.change_body": "Ett annat formulär har egna svar.",
+          "practice.reflection.variant.change_confirm": "Byt formulär",
+          "practice.reflection.variant.change_cancel": "Behåll formuläret",
+          "practice.reflection.storage": "Använd endast övningsdata."
+        },
+        "hash": "c634da6279b13932ad0de310a076b59c0f6e2ff2647fb34df4bf9279a9d6409f"
+      }
+    ]
+  },
+  "staff_report": {
+    "data": {
+      "schema": "C3_STAFF_REFLECTION_READ_V1",
+      "case_ref": "case-a",
+      "report_ref": "report-a",
+      "revision_ref": "revision-a",
+      "template_ref": "c3-reflection:00000000-0000-4000-8000-000000000201:sha256:0859808be27d5fb497e505f3d8f8d08b4c5dca359a405345b52a6ea00627905d",
+      "saved_at": "2026-10-30T10:00:00Z",
+      "variant_id": "scanning",
+      "variant_label": "Scanning",
+      "fields": [
+        {
+          "field_id": "scanning_preparation",
+          "label": "Scanning preparation",
+          "help": "Använd ett fiktivt exempel.",
+          "value": "Syntetiskt övningssvar: Jag lyssnade, ställde öppna frågor och sammanfattade mitt arbetssätt."
+        }
+      ],
+      "fields_restricted": false,
+      "presentation": {
+        "title": "Mina anteckningar",
+        "body": "Sammanfatta övningen i några egna ord.",
+        "optional": "Du kan lämna fälten tomma.",
+        "privacy": "Skriv inga personuppgifter i övningen.",
+        "readers": "Kontrollera läsbehörigheten innan du sparar.",
+        "storage": "Använd endast övningsdata."
+      },
+      "actions": []
+    },
+    "text_bundles": [
+      {
+        "bundle_id": "practice.operator.v1",
+        "locale": "sv-SE",
+        "version": "synthetic-catalog-copy",
+        "texts": {
+          "practice.action.more": "Visa fler",
+          "practice.bootstrap.operator.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+          "practice.bootstrap.operator.loading": "Hämtar underlaget…",
+          "practice.bootstrap.operator.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+          "practice.bootstrap.operator.retry": "Försök igen",
+          "practice.bootstrap.operator.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+          "practice.error.access_denied": "Du har inte behörighet till detta.",
+          "practice.error.not_found": "Det du söker kunde inte hittas.",
+          "practice.error.request_invalid": "Uppgifterna kunde inte läsas. Kontrollera de tillåtna fälten och försök igen.",
+          "practice.quality.body": "Här visas textfria fakta efter utfärdat diplom.",
+          "practice.quality.title": "Praktikens kvalitetsunderlag",
+          "practice.quality.warning": "Ett svar har rättats efter utfärdandet. Diplomets historik är oförändrad.",
+          "practice.relationship.mutual": "Eleverna har bekräftat varandras praktik.",
+          "practice.relationship.own_teacher": "Elevens egen lärare är mottagare."
+        },
+        "hash": "f558c721dfc7efbc50acebf52084b595d9f994bbc73b1a3f2e2169679c598f8c"
+      },
+      {
+        "bundle_id": "practice.reflection.variants.v2",
+        "locale": "sv-SE",
+        "version": "2026-10-29.2",
+        "texts": {
+          "practice.reflection.title": "Mina anteckningar",
+          "practice.reflection.body": "Sammanfatta övningen i några egna ord.",
+          "practice.reflection.optional": "Du kan lämna fälten tomma.",
+          "practice.reflection.privacy": "Skriv inga personuppgifter i övningen.",
+          "practice.reflection.readers": "Kontrollera läsbehörigheten innan du sparar.",
+          "practice.action.save_reflection": "Spara anteckning",
+          "practice.reflection.placeholder": "Skriv här",
+          "practice.reflection.variant.label": "Välj formulär",
+          "practice.reflection.variant.help": "Välj ett övningsformulär.",
+          "practice.reflection.variant.change_title": "Byta formulär?",
+          "practice.reflection.variant.change_body": "Ett annat formulär har egna svar.",
+          "practice.reflection.variant.change_confirm": "Byt formulär",
+          "practice.reflection.variant.change_cancel": "Behåll formuläret",
+          "practice.reflection.storage": "Använd endast övningsdata."
+        },
+        "hash": "c634da6279b13932ad0de310a076b59c0f6e2ff2647fb34df4bf9279a9d6409f"
+      }
+    ]
+  }
+}

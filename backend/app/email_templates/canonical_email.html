@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="sv"{% if card_body_html is not none or explicit_language %} dir="ltr"{% endif %} xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="x-apple-disable-message-reformatting">
+    <title>{{document_title}}</title>
+  </head>
+  <body style="margin:0;padding:0;background-color:{{theme.body_background}};color:{{theme.body_text}};font-family:{{theme.font_family}};">
+    <table{% if card_body_html is not none or explicit_language %} lang="sv" dir="ltr"{% endif %} role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="width:100%;margin:0;padding:0;background-color:{{theme.body_background}};">
+      <tr>
+        <td align="center" style="padding:{{theme.outer_padding}};">
+          <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="width:100%;max-width:{{theme.container_max_width}};margin:0 auto;">
+            <tr>
+              <td align="center" style="padding:0 0 {{theme.logo_margin_bottom}};">
+                <img src="{{logo_url}}" alt="{{logo_alt}}" height="{{theme.logo_height}}" style="display:block;max-height:{{theme.logo_height}}px;width:auto;height:{{theme.logo_height}}px;border:0;outline:none;text-decoration:none;">
+              </td>
+            </tr>
+            <tr>
+              <td style="border-radius:{{theme.card_radius}};background-color:{{theme.card_background}};box-shadow:{{theme.card_shadow}};overflow:hidden;">
+                <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="width:100%;border-collapse:separate;">
+                  <tr>
+                    <td style="height:{{theme.top_bar_height}};line-height:{{theme.top_bar_height}};font-size:0;background-color:{{theme.primary}};background-image:linear-gradient(90deg,{{theme.primary}} 0%,{{theme.accent}} 100%);">&nbsp;</td>
+                  </tr>
+                  <tr>
+                    <td style="padding:{{theme.card_body_padding}};">
+{% if hero_image_url and hero_facts_lines %}                      <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="width:100%;margin:0;border-collapse:collapse;">
+                        <tr>
+                          <td style="padding:0 0 24px;">
+                            <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="width:100%;margin:0;border-collapse:separate;">
+                              <tr>
+                                <td align="center" bgcolor="{{theme.hero_facts_background}}" style="padding:0;font-size:0;line-height:0;mso-line-height-rule:exactly;background-color:{{theme.hero_facts_background}};border-radius:{{theme.hero_image_radius}} {{theme.hero_image_radius}} 0 0;"><img src="{{hero_image_url}}" alt="{{hero_image_alt}}" width="{{theme.hero_image_width}}"{% if hero_image_height %} height="{{hero_image_height}}"{% endif %} style="display:block;width:100%;max-width:{{theme.hero_image_width}}px;height:auto;border:0;outline:none;text-decoration:none;border-radius:{{theme.hero_image_radius}} {{theme.hero_image_radius}} 0 0;font-family:{{theme.font_family}};font-size:16px;line-height:20px;color:{{theme.hero_facts_text}};"></td>
+                              </tr>
+                              <tr>
+                                <td align="left" bgcolor="{{theme.hero_facts_background}}" style="padding:12px 20px;text-align:left;background-color:{{theme.hero_facts_background}};border-radius:0 0 {{theme.hero_image_radius}} {{theme.hero_image_radius}};">
+{% for line in hero_facts_lines %}                                  <p style="margin:0{% if not loop.last %} 0 4px{% endif %};font-family:{{theme.font_family}};font-size:14px;line-height:20px;font-weight:700;color:{{theme.hero_facts_text}};">{{line}}</p>
+{% endfor %}                                </td>
+                              </tr>
+                            </table>
+                          </td>
+                        </tr>
+                      </table>
+{% elif hero_image_url %}                      <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="width:100%;margin:0 0 24px;border-collapse:collapse;">
+                        <tr>
+                          <td align="center" style="padding:0;">
+                            <img src="{{hero_image_url}}" alt="{{hero_image_alt}}" width="{{theme.hero_image_width}}" style="display:block;width:100%;max-width:{{theme.hero_image_width}}px;height:auto;border:0;outline:none;text-decoration:none;border-radius:{{theme.hero_image_radius}};">
+                          </td>
+                        </tr>
+                      </table>
+{% endif %}{% if eyebrow_html %}                      <p style="margin:0 0 14px;font-size:13px;line-height:18px;letter-spacing:{{theme.eyebrow_letter_spacing}};text-transform:uppercase;color:{{theme.eyebrow}};font-weight:700;">{{eyebrow_html}}</p>
+{% endif %}{% if title_html %}                      <p style="margin:0 0 14px;font-size:18px;line-height:24px;color:{{theme.eyebrow}};font-weight:700;">{{title_html}}</p>
+{% endif %}                      <h1 style="margin:0 0 18px;font-size:28px;line-height:34px;font-weight:700;color:{{theme.body_text}};{% if paragraph_after_cta_html is not none %}overflow-wrap:anywhere;word-break:break-word;{% endif %}">{{heading_html}}</h1>
+{% if card_body_html is not none %}{{card_body_html}}
+{% else %}                      <p style="margin:0 0 18px;font-size:16px;line-height:25px;color:{{theme.body_text_muted}};">{{paragraph_primary_html}}</p>
+{% if description_html %}                      <table role="presentation" cellspacing="0" cellpadding="0" border="0" style="margin:0 0 18px;border-collapse:collapse;">
+                        <tr>
+                          <td width="3" bgcolor="{{theme.primary}}" style="width:3px;background-color:{{theme.primary}};font-size:0;line-height:0;">&nbsp;</td>
+                          <td style="padding-left:14px;font-size:16px;line-height:25px;color:{{theme.body_text_muted}};">{{description_html}}</td>
+                        </tr>
+                      </table>
+{% endif %}{% if price_html %}                      <p style="margin:0 0 18px;font-size:16px;line-height:25px;color:{{theme.body_text}};">{{price_html}}</p>
+{% endif %}{% if paragraph_after_cta_html is none %}                      <p style="margin:0 0 30px;font-size:16px;line-height:25px;color:{{theme.body_text_muted}};">{{paragraph_secondary_html}}</p>
+{% endif %}{% if cta.url %}                      <table role="presentation" cellspacing="0" cellpadding="0" border="0" style="margin:0 0 30px;border-collapse:separate;">
+                        <tr>
+                          <td align="center" bgcolor="{{theme.primary}}" style="border-radius:{{theme.cta_radius}};background-color:{{theme.primary}};background-image:linear-gradient(90deg,{{theme.primary}} 0%,{{theme.accent}} 100%);">
+                            <!--[if mso]>
+                            <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="{{cta.url}}" style="height:{{theme.cta_vml_height}};v-text-anchor:middle;width:{{cta.width}};" arcsize="50%" strokecolor="{{theme.primary}}" fillcolor="{{theme.primary}}">
+                              <w:anchorlock/>
+                              <center style="color:{{theme.cta_text}};font-family:{{theme.font_family}};font-size:16px;font-weight:bold;">{{cta.label_html}}</center>
+                            </v:roundrect>
+                            <![endif]-->
+                            <!--[if !mso]><!-- -->
+                            <a href="{{cta.url}}" style="display:inline-block;padding:{{theme.cta_padding}};border-radius:{{theme.cta_radius}};background-color:{{theme.primary}};background-image:linear-gradient(90deg,{{theme.primary}} 0%,{{theme.accent}} 100%);color:{{theme.cta_text}};font-size:16px;line-height:20px;font-weight:700;text-decoration:none;">{{cta.label_html}}</a>
+                            <!--<![endif]-->
+                          </td>
+                        </tr>
+                      </table>
+{% endif %}{% if paragraph_after_cta_html is not none %}{% if paragraph_after_cta_html %}                      <p style="margin:0 0 18px;font-size:16px;line-height:25px;color:{{theme.body_text_muted}};">{{paragraph_after_cta_html}}</p>
+{% endif %}                      <p style="margin:0 0 30px;font-size:16px;line-height:25px;color:{{theme.body_text_muted}};">{{paragraph_secondary_html}}</p>
+{% endif %}{% if repeat_cta and cta.url %}                      <table role="presentation" cellspacing="0" cellpadding="0" border="0" style="margin:0 0 30px;border-collapse:separate;">
+                        <tr>
+                          <td align="center" bgcolor="{{theme.primary}}" style="border-radius:{{theme.cta_radius}};background-color:{{theme.primary}};background-image:linear-gradient(90deg,{{theme.primary}} 0%,{{theme.accent}} 100%);">
+                            <!--[if mso]>
+                            <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="{{cta.url}}" style="height:{{theme.cta_vml_height}};v-text-anchor:middle;width:{{cta.width}};" arcsize="50%" strokecolor="{{theme.primary}}" fillcolor="{{theme.primary}}">
+                              <w:anchorlock/>
+                              <center style="color:{{theme.cta_text}};font-family:{{theme.font_family}};font-size:16px;font-weight:bold;">{{cta.label_html}}</center>
+                            </v:roundrect>
+                            <![endif]-->
+                            <!--[if !mso]><!-- -->
+                            <a href="{{cta.url}}" style="display:inline-block;padding:{{theme.cta_padding}};border-radius:{{theme.cta_radius}};background-color:{{theme.primary}};background-image:linear-gradient(90deg,{{theme.primary}} 0%,{{theme.accent}} 100%);color:{{theme.cta_text}};font-size:16px;line-height:20px;font-weight:700;text-decoration:none;">{{cta.label_html}}</a>
+                            <!--<![endif]-->
+                          </td>
+                        </tr>
+                      </table>
+{% endif %}{% if cta.url %}                      <p style="margin:0 0 10px;font-size:14px;line-height:22px;color:{{theme.body_text_subtle}};">{{fallback.intro_html}}</p>
+                      <p style="margin:0;font-size:14px;line-height:22px;word-break:break-word;"><a href="{{fallback.url}}" style="color:{{theme.link}};text-decoration:underline;">{{fallback.url}}</a></p>
+{% endif %}{% endif %}                    </td>
+                  </tr>
+{% if not hide_footer %}                  <tr>
+                    <td style="padding:{{theme.footer_padding}};background-color:{{theme.footer_background}};border-top:1px solid {{theme.footer_border}};">
+                      <p style="margin:0 0 12px;font-size:13px;line-height:21px;color:{{theme.footer_text}};">{{footer.note_html}}</p>
+                      <p style="margin:0;font-size:13px;line-height:18px;color:{{theme.footer_signature}};">{{footer.signature_html}}</p>
+                    </td>
+                  </tr>
+{% endif %}                </table>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>

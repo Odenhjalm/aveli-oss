@@ -1,0 +1,236 @@
+{
+  "bundle": {
+    "bundle_id": "pro.operator.v1",
+    "locale": "sv-SE",
+    "version": "2026-10-30.dpp-p03",
+    "hash": "sha256:synthetic",
+    "texts": {
+      "pro.operator.queue.title": "Ansökningar om Aveli Pro",
+      "pro.operator.queue.pending": "Ansökningarna väntar på granskning.",
+      "pro.operator.queue.empty": "Inga ansökningar väntar på granskning.",
+      "pro.operator.accounts.title": "Konton med Aveli Pro",
+      "pro.operator.accounts.pending": "Konton som matchar urvalet.",
+      "pro.operator.accounts.empty": "Inga konton matchar urvalet.",
+      "pro.operator.review.title": "Ansökan om Aveli Pro",
+      "pro.operator.account.title": "Aveli Pro för kontot",
+      "pro.operator.status.not_chosen": "Inte vald",
+      "pro.operator.status.chosen": "Vald, ansökan inte inskickad",
+      "pro.operator.status.applied": "Ansökan väntar på granskning",
+      "pro.operator.status.approved": "Ansökan godkänd",
+      "pro.operator.status.active": "Aveli Pro öppet",
+      "pro.operator.status.rejected": "Ansökan avslagen",
+      "pro.operator.status.suspended": "Suspenderat",
+      "pro.operator.status.suspension_persists": "Suspension består",
+      "pro.operator.action.approve": "Godkänn",
+      "pro.operator.action.reject": "Avslå",
+      "pro.operator.action.suspend": "Suspendera",
+      "pro.operator.action.reinstate": "Häv suspensionen",
+      "pro.operator.action.keep_suspended": "Behåll suspensionen",
+      "pro.operator.reason.label": "Välj skäl",
+      "pro.action.read_command": "Hämta registrerat utfall",
+      "pro.action.more": "Visa fler",
+      "pro.command.recorded": "Din begäran är registrerad.",
+      "pro.error.processing_unavailable": "Det går inte att bekräfta om begäran registrerades. Hämta det registrerade utfallet eller skicka samma begäran igen.",
+      "pro.bootstrap.operator.loading": "Hämtar underlaget…",
+      "pro.bootstrap.operator.load_failed": "Granskningsunderlaget kunde inte hämtas. Försök igen.",
+      "pro.bootstrap.operator.retry": "Försök igen",
+      "pro.bootstrap.operator.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+      "pro.bootstrap.operator.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta."
+    }
+  },
+  "queue": {
+    "data": {
+      "presentation": {
+        "title": "Ansökningar om Aveli Pro",
+        "body": "Ansökningarna väntar på granskning."
+      },
+      "items": [
+        {
+          "application_ref": "app-1",
+          "subject_ref": "subject-1",
+          "submitted_at": "2026-10-30T10:00:00+00:00",
+          "submitted_display": "30 oktober 2026 11:00",
+          "subject_display": "Demo 7b710d0",
+          "decision_block": "none",
+          "decision_block_presentation": null
+        },
+        {
+          "application_ref": "app-2",
+          "subject_ref": "subject-2",
+          "submitted_at": "2026-10-30T10:05:00+00:00",
+          "submitted_display": "30 oktober 2026 11:05",
+          "subject_display": null,
+          "decision_block": "conflict",
+          "decision_block_presentation": {
+            "body": "Du kan inte fatta beslut om det här kontot eftersom du är sökanden."
+          }
+        }
+      ],
+      "next_cursor": null,
+      "list_presentation": null
+    }
+  },
+  "review": {
+    "data": {
+      "application_ref": "app-1",
+      "subject_ref": "subject-1",
+      "state": "submitted",
+      "status": "applied",
+      "presentation": {
+        "title": "Ansökan om Aveli Pro",
+        "body": "Ansökan väntar på granskning"
+      },
+      "submitted_at": "2026-10-30T10:00:00+00:00",
+      "submitted_display": "30 oktober 2026 11:00",
+      "terms_version_ref": "terms-1",
+      "review_basis": {
+        "status": "applied",
+        "suspension_persists": false,
+        "applications": [
+          {
+            "application_ref": "app-1",
+            "state": "submitted",
+            "state_label": "Inskickad"
+          }
+        ],
+        "decisions": [],
+        "family_rights": [],
+        "valid_diplomas": [
+          {
+            "course_family_id": "family-1",
+            "family_title": "Syntetisk utbildning",
+            "exists": true
+          }
+        ]
+      },
+      "k1_profile": {
+        "display_name": "Demo 7b710d0",
+        "photo_url": null,
+        "bio": "Syntetisk presentation"
+      },
+      "decision_block": "none",
+      "decision_block_presentation": null,
+      "revision": "3",
+      "actions": [
+        {
+          "kind": "approve",
+          "presentation": {
+            "label": "Godkänn"
+          }
+        }
+      ]
+    }
+  },
+  "receipt": {
+    "data": {
+      "decision_ref": "decision-1",
+      "subject_ref": "subject-1",
+      "status_after": "approved",
+      "status_after_label": "Ansökan godkänd",
+      "decided_at": "2026-10-30T10:30:00+00:00",
+      "decided_display": "30 oktober 2026 11:30",
+      "presentation": {
+        "body": "Ansökan godkändes."
+      }
+    }
+  },
+  "account": {
+    "data": {
+      "subject_ref": "subject-1",
+      "status": "suspended",
+      "revision": "7",
+      "k1_profile": {
+        "display_name": "Demo 7b710d0",
+        "photo_url": null,
+        "bio": null
+      },
+      "valid_diplomas": [
+        {
+          "course_family_id": "family-1",
+          "family_title": "Syntetisk utbildning",
+          "exists": true
+        }
+      ],
+      "suspension_persists": true,
+      "suspension_label": "Suspension består",
+      "presentation": {
+        "title": "Aveli Pro för kontot",
+        "body": "Suspenderat"
+      },
+      "subject_display": "Demo 7b710d0",
+      "applications": [
+        {
+          "application_ref": "app-1",
+          "state": "approved",
+          "state_label": "Godkänd"
+        }
+      ],
+      "decisions": [
+        {
+          "decision_ref": "decision-1",
+          "kind": "review",
+          "decided_at": "2026-10-30T10:30:00+00:00",
+          "decided_display": "30 oktober 2026 11:30",
+          "presentation": {
+            "body": "Ansökan godkändes."
+          }
+        },
+        {
+          "decision_ref": "decision-2",
+          "kind": "suspension",
+          "decided_at": "2026-10-30T12:00:00+00:00",
+          "decided_display": "30 oktober 2026 13:00",
+          "presentation": {
+            "body": "Aveli Pro suspenderades för kontot."
+          }
+        }
+      ],
+      "family_rights": [
+        {
+          "course_family_id": "family-1",
+          "family_title": "Syntetisk utbildning",
+          "state": "saved",
+          "presentation": {
+            "body": "Säljrätt sparad"
+          }
+        }
+      ],
+      "decision_block": "none",
+      "decision_block_presentation": null,
+      "actions": [
+        {
+          "kind": "reinstate",
+          "presentation": {
+            "label": "Häv suspensionen"
+          }
+        },
+        {
+          "kind": "keep_suspended",
+          "presentation": {
+            "label": "Behåll suspensionen"
+          }
+        }
+      ]
+    }
+  },
+  "accounts": {
+    "data": {
+      "presentation": {
+        "title": "Konton med Aveli Pro",
+        "body": "Konton som matchar urvalet."
+      },
+      "items": [
+        {
+          "subject_ref": "subject-1",
+          "status": "suspended",
+          "status_label": "Suspenderat",
+          "suspension_persists": true,
+          "suspension_label": "Suspension består",
+          "subject_display": "Demo 7b710d0"
+        }
+      ],
+      "next_cursor": null,
+      "list_presentation": null
+    }
+  }
+}

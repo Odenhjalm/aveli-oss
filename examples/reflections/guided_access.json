@@ -1,0 +1,427 @@
+{
+  "families": [
+    {
+      "definition": {
+        "schema": "C3_FAMILY_REFLECTION_DEFINITION_V2",
+        "family_id": "00000000-0000-4000-8000-000000000201",
+        "label": "Övningsformulär 1",
+        "source_lesson_id": "203640d4-f39d-5580-ac25-3fdb01a55157",
+        "variant_selection": {
+          "meaning": "private_report_perspective_not_booking_method_evidence",
+          "writer": "booking_provider",
+          "binding": "full_reflection_answer_revision",
+          "required_for_empty_report": false,
+          "default_variant": null,
+          "changes_create_new_full_answer_revision": true,
+          "copy_answers_on_variant_change": false,
+          "qualification_effect": "none"
+        },
+        "presentation_binding": {
+          "bundle_id": "practice.reflection.variants.v2",
+          "locale": "sv-SE",
+          "version": "2026-10-29.2",
+          "hash": "c634da6279b13932ad0de310a076b59c0f6e2ff2647fb34df4bf9279a9d6409f",
+          "text_ids": {
+            "title": "practice.reflection.title",
+            "body": "practice.reflection.body",
+            "optional": "practice.reflection.optional",
+            "privacy": "practice.reflection.privacy",
+            "readers": "practice.reflection.readers",
+            "save": "practice.action.save_reflection",
+            "placeholder": "practice.reflection.placeholder",
+            "storage": "practice.reflection.storage"
+          },
+          "variant_text_ids": {
+            "label": "practice.reflection.variant.label",
+            "help": "practice.reflection.variant.help",
+            "change_title": "practice.reflection.variant.change_title",
+            "change_body": "practice.reflection.variant.change_body",
+            "change_confirm": "practice.reflection.variant.change_confirm",
+            "change_cancel": "practice.reflection.variant.change_cancel"
+          }
+        },
+        "source_documents": [],
+        "variants": [
+          {
+            "variant_id": "scanning",
+            "label": "Övning 1",
+            "fields": [
+              {
+                "field_id": "scanning_preparation",
+                "access": "editable",
+                "policy": "private_reflection",
+                "required": false,
+                "value_type": "string|null",
+                "label": "Scanning preparation",
+                "source_heading": "Scanning preparation",
+                "help": "Använd ett fiktivt exempel.",
+                "origin": "synthetic",
+                "provenance": []
+              },
+              {
+                "field_id": "scanning_limits",
+                "access": "editable",
+                "policy": "private_reflection",
+                "required": false,
+                "value_type": "string|null",
+                "label": "Scanning limits",
+                "source_heading": "Scanning limits",
+                "help": "Använd ett fiktivt exempel.",
+                "origin": "synthetic",
+                "provenance": []
+              },
+              {
+                "field_id": "own_development",
+                "access": "editable",
+                "policy": "private_reflection",
+                "required": false,
+                "value_type": "string|null",
+                "label": "Own development",
+                "source_heading": "Own development",
+                "help": "Använd ett fiktivt exempel.",
+                "origin": "synthetic",
+                "provenance": []
+              }
+            ]
+          },
+          {
+            "variant_id": "helande_samtal",
+            "label": "Övning 2",
+            "fields": [
+              {
+                "field_id": "conversation_listening",
+                "access": "editable",
+                "policy": "private_reflection",
+                "required": false,
+                "value_type": "string|null",
+                "label": "Conversation listening",
+                "source_heading": "Conversation listening",
+                "help": "Använd ett fiktivt exempel.",
+                "origin": "synthetic",
+                "provenance": []
+              },
+              {
+                "field_id": "conversation_autonomy",
+                "access": "editable",
+                "policy": "private_reflection",
+                "required": false,
+                "value_type": "string|null",
+                "label": "Conversation autonomy",
+                "source_heading": "Conversation autonomy",
+                "help": "Använd ett fiktivt exempel.",
+                "origin": "synthetic",
+                "provenance": []
+              },
+              {
+                "field_id": "own_development",
+                "access": "editable",
+                "policy": "private_reflection",
+                "required": false,
+                "value_type": "string|null",
+                "label": "Own development",
+                "source_heading": "Own development",
+                "help": "Använd ett fiktivt exempel.",
+                "origin": "synthetic",
+                "provenance": []
+              }
+            ]
+          },
+          {
+            "variant_id": "aura_chakra",
+            "label": "Övning 3",
+            "fields": [
+              {
+                "field_id": "aura_explanation",
+                "access": "editable",
+                "policy": "private_reflection",
+                "required": false,
+                "value_type": "string|null",
+                "label": "Aura explanation",
+                "source_heading": "Aura explanation",
+                "help": "Använd ett fiktivt exempel.",
+                "origin": "synthetic",
+                "provenance": []
+              },
+              {
+                "field_id": "own_development",
+                "access": "editable",
+                "policy": "private_reflection",
+                "required": false,
+                "value_type": "string|null",
+                "label": "Own development",
+                "source_heading": "Own development",
+                "help": "Använd ett fiktivt exempel.",
+                "origin": "synthetic",
+                "provenance": []
+              }
+            ]
+          },
+          {
+            "variant_id": "intuitiv_healing",
+            "label": "Övning 4",
+            "fields": [
+              {
+                "field_id": "intuitive_steps",
+                "access": "editable",
+                "policy": "private_reflection",
+                "required": false,
+                "value_type": "string|null",
+                "label": "Intuitive steps",
+                "source_heading": "Intuitive steps",
+                "help": "Använd ett fiktivt exempel.",
+                "origin": "synthetic",
+                "provenance": []
+              },
+              {
+                "field_id": "own_development",
+                "access": "editable",
+                "policy": "private_reflection",
+                "required": false,
+                "value_type": "string|null",
+                "label": "Own development",
+                "source_heading": "Own development",
+                "help": "Använd ett fiktivt exempel.",
+                "origin": "synthetic",
+                "provenance": []
+              }
+            ]
+          }
+        ]
+      },
+      "definition_sha256": "0859808be27d5fb497e505f3d8f8d08b4c5dca359a405345b52a6ea00627905d",
+      "template_ref": "c3-reflection:00000000-0000-4000-8000-000000000201:sha256:0859808be27d5fb497e505f3d8f8d08b4c5dca359a405345b52a6ea00627905d"
+    },
+    {
+      "definition": {
+        "schema": "C3_FAMILY_REFLECTION_DEFINITION_V2",
+        "family_id": "00000000-0000-4000-8000-000000000202",
+        "label": "Övningsformulär 2",
+        "source_lesson_id": "fe1c9b07-3a7c-592c-b829-acfe4d3fc3cf",
+        "variant_selection": {
+          "meaning": "private_report_perspective_not_booking_method_evidence",
+          "writer": "booking_provider",
+          "binding": "full_reflection_answer_revision",
+          "required_for_empty_report": false,
+          "default_variant": null,
+          "changes_create_new_full_answer_revision": true,
+          "copy_answers_on_variant_change": false,
+          "qualification_effect": "none"
+        },
+        "presentation_binding": {
+          "bundle_id": "practice.reflection.variants.v2",
+          "locale": "sv-SE",
+          "version": "2026-10-29.2",
+          "hash": "c634da6279b13932ad0de310a076b59c0f6e2ff2647fb34df4bf9279a9d6409f",
+          "text_ids": {
+            "title": "practice.reflection.title",
+            "body": "practice.reflection.body",
+            "optional": "practice.reflection.optional",
+            "privacy": "practice.reflection.privacy",
+            "readers": "practice.reflection.readers",
+            "save": "practice.action.save_reflection",
+            "placeholder": "practice.reflection.placeholder",
+            "storage": "practice.reflection.storage"
+          },
+          "variant_text_ids": {
+            "label": "practice.reflection.variant.label",
+            "help": "practice.reflection.variant.help",
+            "change_title": "practice.reflection.variant.change_title",
+            "change_body": "practice.reflection.variant.change_body",
+            "change_confirm": "practice.reflection.variant.change_confirm",
+            "change_cancel": "practice.reflection.variant.change_cancel"
+          }
+        },
+        "source_documents": [],
+        "variants": [
+          {
+            "variant_id": "spirituell_coaching",
+            "label": "Övning 1",
+            "fields": [
+              {
+                "field_id": "spirituell_coaching_method",
+                "access": "editable",
+                "policy": "private_reflection",
+                "required": false,
+                "value_type": "string|null",
+                "label": "Spirituell coaching method",
+                "source_heading": "Spirituell coaching method",
+                "help": "Använd ett fiktivt exempel.",
+                "origin": "synthetic",
+                "provenance": []
+              },
+              {
+                "field_id": "spirituell_coaching_worked_well",
+                "access": "editable",
+                "policy": "private_reflection",
+                "required": false,
+                "value_type": "string|null",
+                "label": "Spirituell coaching worked well",
+                "source_heading": "Spirituell coaching worked well",
+                "help": "Använd ett fiktivt exempel.",
+                "origin": "synthetic",
+                "provenance": []
+              },
+              {
+                "field_id": "spirituell_coaching_development",
+                "access": "editable",
+                "policy": "private_reflection",
+                "required": false,
+                "value_type": "string|null",
+                "label": "Spirituell coaching development",
+                "source_heading": "Spirituell coaching development",
+                "help": "Använd ett fiktivt exempel.",
+                "origin": "synthetic",
+                "provenance": []
+              },
+              {
+                "field_id": "spirituell_coaching_learning",
+                "access": "editable",
+                "policy": "private_reflection",
+                "required": false,
+                "value_type": "string|null",
+                "label": "Spirituell coaching learning",
+                "source_heading": "Spirituell coaching learning",
+                "help": "Använd ett fiktivt exempel.",
+                "origin": "synthetic",
+                "provenance": []
+              }
+            ]
+          },
+          {
+            "variant_id": "klarvoajant_sittning",
+            "label": "Övning 2",
+            "fields": [
+              {
+                "field_id": "klarvoajant_sittning_method",
+                "access": "editable",
+                "policy": "private_reflection",
+                "required": false,
+                "value_type": "string|null",
+                "label": "Klarvoajant sittning method",
+                "source_heading": "Klarvoajant sittning method",
+                "help": "Använd ett fiktivt exempel.",
+                "origin": "synthetic",
+                "provenance": []
+              },
+              {
+                "field_id": "klarvoajant_sittning_worked_well",
+                "access": "editable",
+                "policy": "private_reflection",
+                "required": false,
+                "value_type": "string|null",
+                "label": "Klarvoajant sittning worked well",
+                "source_heading": "Klarvoajant sittning worked well",
+                "help": "Använd ett fiktivt exempel.",
+                "origin": "synthetic",
+                "provenance": []
+              },
+              {
+                "field_id": "klarvoajant_sittning_development",
+                "access": "editable",
+                "policy": "private_reflection",
+                "required": false,
+                "value_type": "string|null",
+                "label": "Klarvoajant sittning development",
+                "source_heading": "Klarvoajant sittning development",
+                "help": "Använd ett fiktivt exempel.",
+                "origin": "synthetic",
+                "provenance": []
+              },
+              {
+                "field_id": "klarvoajant_sittning_learning",
+                "access": "editable",
+                "policy": "private_reflection",
+                "required": false,
+                "value_type": "string|null",
+                "label": "Klarvoajant sittning learning",
+                "source_heading": "Klarvoajant sittning learning",
+                "help": "Använd ett fiktivt exempel.",
+                "origin": "synthetic",
+                "provenance": []
+              }
+            ]
+          },
+          {
+            "variant_id": "medial_sittning",
+            "label": "Övning 3",
+            "fields": [
+              {
+                "field_id": "medial_sittning_method",
+                "access": "editable",
+                "policy": "private_reflection",
+                "required": false,
+                "value_type": "string|null",
+                "label": "Medial sittning method",
+                "source_heading": "Medial sittning method",
+                "help": "Använd ett fiktivt exempel.",
+                "origin": "synthetic",
+                "provenance": []
+              },
+              {
+                "field_id": "medial_sittning_worked_well",
+                "access": "editable",
+                "policy": "private_reflection",
+                "required": false,
+                "value_type": "string|null",
+                "label": "Medial sittning worked well",
+                "source_heading": "Medial sittning worked well",
+                "help": "Använd ett fiktivt exempel.",
+                "origin": "synthetic",
+                "provenance": []
+              },
+              {
+                "field_id": "medial_sittning_development",
+                "access": "editable",
+                "policy": "private_reflection",
+                "required": false,
+                "value_type": "string|null",
+                "label": "Medial sittning development",
+                "source_heading": "Medial sittning development",
+                "help": "Använd ett fiktivt exempel.",
+                "origin": "synthetic",
+                "provenance": []
+              },
+              {
+                "field_id": "medial_sittning_learning",
+                "access": "editable",
+                "policy": "private_reflection",
+                "required": false,
+                "value_type": "string|null",
+                "label": "Medial sittning learning",
+                "source_heading": "Medial sittning learning",
+                "help": "Använd ett fiktivt exempel.",
+                "origin": "synthetic",
+                "provenance": []
+              }
+            ]
+          }
+        ]
+      },
+      "definition_sha256": "789e80a01e62f94e1d9e9058225004e57abe683357e4c402dcdc986533aeac27",
+      "template_ref": "c3-reflection:00000000-0000-4000-8000-000000000202:sha256:789e80a01e62f94e1d9e9058225004e57abe683357e4c402dcdc986533aeac27"
+    }
+  ],
+  "purpose": "Synthetic local example",
+  "text_bundle": {
+    "bundle_id": "practice.reflection.variants.v2",
+    "locale": "sv-SE",
+    "version": "2026-10-29.2",
+    "texts": {
+      "practice.reflection.title": "Mina anteckningar",
+      "practice.reflection.body": "Sammanfatta övningen i några egna ord.",
+      "practice.reflection.optional": "Du kan lämna fälten tomma.",
+      "practice.reflection.privacy": "Skriv inga personuppgifter i övningen.",
+      "practice.reflection.readers": "Kontrollera läsbehörigheten innan du sparar.",
+      "practice.action.save_reflection": "Spara anteckning",
+      "practice.reflection.placeholder": "Skriv här",
+      "practice.reflection.variant.label": "Välj formulär",
+      "practice.reflection.variant.help": "Välj ett övningsformulär.",
+      "practice.reflection.variant.change_title": "Byta formulär?",
+      "practice.reflection.variant.change_body": "Ett annat formulär har egna svar.",
+      "practice.reflection.variant.change_confirm": "Byt formulär",
+      "practice.reflection.variant.change_cancel": "Behåll formuläret",
+      "practice.reflection.storage": "Använd endast övningsdata."
+    },
+    "hash": "c634da6279b13932ad0de310a076b59c0f6e2ff2647fb34df4bf9279a9d6409f"
+  }
+}

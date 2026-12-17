@@ -1,0 +1,1870 @@
+{
+  "bootstrap": {
+    "catalog_id": "connect",
+    "locale": "sv-SE",
+    "version": "2026-11-02.dpp-p04",
+    "text_bundles": [
+      {
+        "bundle_id": "connect.member.v1",
+        "locale": "sv-SE",
+        "version": "2026-11-02.dpp-p04",
+        "texts": {
+          "connect.bootstrap.member.loading": "Hämtar underlaget…",
+          "connect.bootstrap.member.load_failed": "Uppgifterna om ditt konto hos Stripe kunde inte hämtas just nu. Praktik och diplom påverkas inte.",
+          "connect.bootstrap.member.retry": "Försök igen",
+          "connect.bootstrap.member.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+          "connect.bootstrap.member.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta."
+        },
+        "hash": "sha256:30b4a94a5887ecfb582a039aa5e71aa732f4b19a48f6994fe0bb0b12b07f8079"
+      },
+      {
+        "bundle_id": "connect.operator.v1",
+        "locale": "sv-SE",
+        "version": "2026-11-02.dpp-p04",
+        "texts": {
+          "connect.bootstrap.operator.loading": "Hämtar underlaget…",
+          "connect.bootstrap.operator.load_failed": "Kontounderlaget kunde inte hämtas. Försök igen.",
+          "connect.bootstrap.operator.retry": "Försök igen",
+          "connect.bootstrap.operator.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+          "connect.bootstrap.operator.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta."
+        },
+        "hash": "sha256:4ce991c4fc9588fc47b82def76335e5c5e422d787cec35c968cd773f7745771c"
+      }
+    ],
+    "hash": "sha256:c0cdb5d1dc632044167c871b627ad1254a49df1902c2a15f1d8c5f2b2d865e40"
+  },
+  "cases": {
+    "absent": {
+      "data": null,
+      "text_bundles": [
+        {
+          "bundle_id": "connect.member.v1",
+          "locale": "sv-SE",
+          "version": "2026-11-02.dpp-p04",
+          "texts": {
+            "connect.command.recorded": "Din begäran är registrerad.",
+            "connect.action.read_command": "Hämta registrerat utfall",
+            "connect.error.request_invalid": "Begäran kunde inte behandlas. Hämta det aktuella läget och försök igen.",
+            "connect.error.not_found": "Det du söker kunde inte hittas.",
+            "connect.error.command_conflict": "Begäran har redan använts med ett annat innehåll. Hämta det registrerade utfallet.",
+            "connect.error.command_not_found": "Något registrerat utfall kunde inte hittas nu. Hämta det aktuella läget eller skicka samma begäran igen.",
+            "connect.error.processing_unavailable": "Det går inte att bekräfta om begäran registrerades. Hämta det registrerade utfallet eller skicka samma begäran igen.",
+            "connect.error.provider_unavailable": "Stripe kunde inte nås just nu. Försök igen om en stund.",
+            "connect.error.state_conflict": "Det går inte i det nuvarande läget. Hämta det aktuella läget.",
+            "connect.status.not_started.body": "Förbered ditt säljarkonto för egna sessioner. Betalningar är ännu stängda.",
+            "connect.action.prepare_teacher_account": "Förbered mitt säljarkonto",
+            "connect.confirm.prepare_teacher_account": "Aveli skickar ditt kontos e-postadress till Stripe för att skapa ditt säljarkonto. Stripe kontrollerar din identitet. Aveli använder försäljningsuppgifter för rapporteringen till Skatteverket. Kontot öppnar inte betalningar. Vill du fortsätta?",
+            "connect.step.title": "Ditt konto hos Stripe",
+            "connect.step.observed_label": "Status hämtad",
+            "connect.status.creating.body": "Ditt konto hos Stripe skapas. Praktik och diplom påverkas inte.",
+            "connect.status.creation_escalated.body": "Kontoskapandet behöver hanteras av Aveli. Praktik och diplom påverkas inte.",
+            "connect.status.verification_pending.body": "Stripe kontrollerar dina uppgifter. Du behöver inte göra något just nu.",
+            "connect.status.ready.body": "Stripe har kontrollerat dina uppgifter.",
+            "connect.status.unknown.body": "Kontostegets status kunde inte fastställas just nu. Praktik och diplom påverkas inte.",
+            "connect.status.teacher.body": "Som lärare kan du inte fortsätta till Stripe för Aveli Pro just nu. Dina kurser och diplom påverkas inte.",
+            "connect.status.read_only.body": "Du kan inte fortsätta till Stripe härifrån. Öppna Avelis vanliga webbsida för att fortsätta.",
+            "connect.status.web_only.body": "Fortsätt med ditt konto hos Stripe på Avelis vanliga webbsida.",
+            "connect.link.issued": "Du skickas vidare till Stripe.",
+            "connect.action.open_onboarding": "Fortsätt till Stripe",
+            "connect.action.refresh": "Hämta status",
+            "connect.error.not_offered": "Det här steget är inte öppet för ditt konto just nu. Hämta det aktuella läget.",
+            "connect.error.teacher_excluded": "Som lärare kan du inte ta det här steget just nu.",
+            "connect.error.stopped": "Du kan inte fortsätta till Stripe via Aveli medan Aveli Pro är stoppat.",
+            "connect.error.account_missing": "Det finns ingen bekräftad koppling till ett konto hos Stripe ännu. Hämta status igen om en stund.",
+            "connect.error.link_already_issued": "Länken kan inte visas igen. Välj ”Fortsätt till Stripe” på nytt för att få en ny länk.",
+            "connect.bootstrap.member.loading": "Hämtar underlaget…",
+            "connect.bootstrap.member.load_failed": "Uppgifterna om ditt konto hos Stripe kunde inte hämtas just nu. Praktik och diplom påverkas inte.",
+            "connect.bootstrap.member.retry": "Försök igen",
+            "connect.bootstrap.member.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+            "connect.bootstrap.member.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta."
+          },
+          "hash": "sha256:c915cbb92fe8797ea63f0a84f52ebf51c9753467a4e0e2fee863f51157909657"
+        }
+      ]
+    },
+    "not_started": {
+      "data": {
+        "status": "not_started",
+        "presentation": {
+          "title": "Ditt konto hos Stripe",
+          "body": "Förbered ditt säljarkonto för egna sessioner. Betalningar är ännu stängda."
+        },
+        "observed": null,
+        "notices": [],
+        "actions": [
+          {
+            "kind": "prepare_teacher_account",
+            "target": {
+              "context": "diploma_view",
+              "context_ref": "566b5635-730e-5e43-ad92-6547b761bc05"
+            },
+            "presentation": {
+              "body": null,
+              "label": "Förbered mitt säljarkonto",
+              "confirmation": "Aveli skickar ditt kontos e-postadress till Stripe för att skapa ditt säljarkonto. Stripe kontrollerar din identitet. Aveli använder försäljningsuppgifter för rapporteringen till Skatteverket. Kontot öppnar inte betalningar. Vill du fortsätta?"
+            }
+          }
+        ]
+      },
+      "text_bundles": [
+        {
+          "bundle_id": "connect.member.v1",
+          "locale": "sv-SE",
+          "version": "2026-11-02.dpp-p04",
+          "texts": {
+            "connect.command.recorded": "Din begäran är registrerad.",
+            "connect.action.read_command": "Hämta registrerat utfall",
+            "connect.error.request_invalid": "Begäran kunde inte behandlas. Hämta det aktuella läget och försök igen.",
+            "connect.error.not_found": "Det du söker kunde inte hittas.",
+            "connect.error.command_conflict": "Begäran har redan använts med ett annat innehåll. Hämta det registrerade utfallet.",
+            "connect.error.command_not_found": "Något registrerat utfall kunde inte hittas nu. Hämta det aktuella läget eller skicka samma begäran igen.",
+            "connect.error.processing_unavailable": "Det går inte att bekräfta om begäran registrerades. Hämta det registrerade utfallet eller skicka samma begäran igen.",
+            "connect.error.provider_unavailable": "Stripe kunde inte nås just nu. Försök igen om en stund.",
+            "connect.error.state_conflict": "Det går inte i det nuvarande läget. Hämta det aktuella läget.",
+            "connect.status.not_started.body": "Förbered ditt säljarkonto för egna sessioner. Betalningar är ännu stängda.",
+            "connect.action.prepare_teacher_account": "Förbered mitt säljarkonto",
+            "connect.confirm.prepare_teacher_account": "Aveli skickar ditt kontos e-postadress till Stripe för att skapa ditt säljarkonto. Stripe kontrollerar din identitet. Aveli använder försäljningsuppgifter för rapporteringen till Skatteverket. Kontot öppnar inte betalningar. Vill du fortsätta?",
+            "connect.step.title": "Ditt konto hos Stripe",
+            "connect.step.observed_label": "Status hämtad",
+            "connect.status.creating.body": "Ditt konto hos Stripe skapas. Praktik och diplom påverkas inte.",
+            "connect.status.creation_escalated.body": "Kontoskapandet behöver hanteras av Aveli. Praktik och diplom påverkas inte.",
+            "connect.status.verification_pending.body": "Stripe kontrollerar dina uppgifter. Du behöver inte göra något just nu.",
+            "connect.status.ready.body": "Stripe har kontrollerat dina uppgifter.",
+            "connect.status.unknown.body": "Kontostegets status kunde inte fastställas just nu. Praktik och diplom påverkas inte.",
+            "connect.status.teacher.body": "Som lärare kan du inte fortsätta till Stripe för Aveli Pro just nu. Dina kurser och diplom påverkas inte.",
+            "connect.status.read_only.body": "Du kan inte fortsätta till Stripe härifrån. Öppna Avelis vanliga webbsida för att fortsätta.",
+            "connect.status.web_only.body": "Fortsätt med ditt konto hos Stripe på Avelis vanliga webbsida.",
+            "connect.link.issued": "Du skickas vidare till Stripe.",
+            "connect.action.open_onboarding": "Fortsätt till Stripe",
+            "connect.action.refresh": "Hämta status",
+            "connect.error.not_offered": "Det här steget är inte öppet för ditt konto just nu. Hämta det aktuella läget.",
+            "connect.error.teacher_excluded": "Som lärare kan du inte ta det här steget just nu.",
+            "connect.error.stopped": "Du kan inte fortsätta till Stripe via Aveli medan Aveli Pro är stoppat.",
+            "connect.error.account_missing": "Det finns ingen bekräftad koppling till ett konto hos Stripe ännu. Hämta status igen om en stund.",
+            "connect.error.link_already_issued": "Länken kan inte visas igen. Välj ”Fortsätt till Stripe” på nytt för att få en ny länk.",
+            "connect.bootstrap.member.loading": "Hämtar underlaget…",
+            "connect.bootstrap.member.load_failed": "Uppgifterna om ditt konto hos Stripe kunde inte hämtas just nu. Praktik och diplom påverkas inte.",
+            "connect.bootstrap.member.retry": "Försök igen",
+            "connect.bootstrap.member.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+            "connect.bootstrap.member.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta."
+          },
+          "hash": "sha256:c915cbb92fe8797ea63f0a84f52ebf51c9753467a4e0e2fee863f51157909657"
+        }
+      ]
+    },
+    "creating": {
+      "data": {
+        "status": "creating",
+        "presentation": {
+          "title": "Ditt konto hos Stripe",
+          "body": "Ditt konto hos Stripe skapas. Praktik och diplom påverkas inte."
+        },
+        "observed": null,
+        "notices": [],
+        "actions": [
+          {
+            "kind": "refresh_status",
+            "target": {},
+            "presentation": {
+              "body": null,
+              "label": "Hämta status"
+            }
+          }
+        ]
+      },
+      "text_bundles": [
+        {
+          "bundle_id": "connect.member.v1",
+          "locale": "sv-SE",
+          "version": "2026-11-02.dpp-p04",
+          "texts": {
+            "connect.command.recorded": "Din begäran är registrerad.",
+            "connect.action.read_command": "Hämta registrerat utfall",
+            "connect.error.request_invalid": "Begäran kunde inte behandlas. Hämta det aktuella läget och försök igen.",
+            "connect.error.not_found": "Det du söker kunde inte hittas.",
+            "connect.error.command_conflict": "Begäran har redan använts med ett annat innehåll. Hämta det registrerade utfallet.",
+            "connect.error.command_not_found": "Något registrerat utfall kunde inte hittas nu. Hämta det aktuella läget eller skicka samma begäran igen.",
+            "connect.error.processing_unavailable": "Det går inte att bekräfta om begäran registrerades. Hämta det registrerade utfallet eller skicka samma begäran igen.",
+            "connect.error.provider_unavailable": "Stripe kunde inte nås just nu. Försök igen om en stund.",
+            "connect.error.state_conflict": "Det går inte i det nuvarande läget. Hämta det aktuella läget.",
+            "connect.status.not_started.body": "Förbered ditt säljarkonto för egna sessioner. Betalningar är ännu stängda.",
+            "connect.action.prepare_teacher_account": "Förbered mitt säljarkonto",
+            "connect.confirm.prepare_teacher_account": "Aveli skickar ditt kontos e-postadress till Stripe för att skapa ditt säljarkonto. Stripe kontrollerar din identitet. Aveli använder försäljningsuppgifter för rapporteringen till Skatteverket. Kontot öppnar inte betalningar. Vill du fortsätta?",
+            "connect.step.title": "Ditt konto hos Stripe",
+            "connect.step.observed_label": "Status hämtad",
+            "connect.status.creating.body": "Ditt konto hos Stripe skapas. Praktik och diplom påverkas inte.",
+            "connect.status.creation_escalated.body": "Kontoskapandet behöver hanteras av Aveli. Praktik och diplom påverkas inte.",
+            "connect.status.verification_pending.body": "Stripe kontrollerar dina uppgifter. Du behöver inte göra något just nu.",
+            "connect.status.ready.body": "Stripe har kontrollerat dina uppgifter.",
+            "connect.status.unknown.body": "Kontostegets status kunde inte fastställas just nu. Praktik och diplom påverkas inte.",
+            "connect.status.teacher.body": "Som lärare kan du inte fortsätta till Stripe för Aveli Pro just nu. Dina kurser och diplom påverkas inte.",
+            "connect.status.read_only.body": "Du kan inte fortsätta till Stripe härifrån. Öppna Avelis vanliga webbsida för att fortsätta.",
+            "connect.status.web_only.body": "Fortsätt med ditt konto hos Stripe på Avelis vanliga webbsida.",
+            "connect.link.issued": "Du skickas vidare till Stripe.",
+            "connect.action.open_onboarding": "Fortsätt till Stripe",
+            "connect.action.refresh": "Hämta status",
+            "connect.error.not_offered": "Det här steget är inte öppet för ditt konto just nu. Hämta det aktuella läget.",
+            "connect.error.teacher_excluded": "Som lärare kan du inte ta det här steget just nu.",
+            "connect.error.stopped": "Du kan inte fortsätta till Stripe via Aveli medan Aveli Pro är stoppat.",
+            "connect.error.account_missing": "Det finns ingen bekräftad koppling till ett konto hos Stripe ännu. Hämta status igen om en stund.",
+            "connect.error.link_already_issued": "Länken kan inte visas igen. Välj ”Fortsätt till Stripe” på nytt för att få en ny länk.",
+            "connect.bootstrap.member.loading": "Hämtar underlaget…",
+            "connect.bootstrap.member.load_failed": "Uppgifterna om ditt konto hos Stripe kunde inte hämtas just nu. Praktik och diplom påverkas inte.",
+            "connect.bootstrap.member.retry": "Försök igen",
+            "connect.bootstrap.member.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+            "connect.bootstrap.member.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta."
+          },
+          "hash": "sha256:c915cbb92fe8797ea63f0a84f52ebf51c9753467a4e0e2fee863f51157909657"
+        }
+      ]
+    },
+    "create_command": {
+      "data": {
+        "command_id": "22a468aa-6673-5503-8fc7-2b9c03713dec",
+        "state": "recorded",
+        "presentation": {
+          "body": "Din begäran är registrerad."
+        },
+        "result": {
+          "kind": "account_step",
+          "step": {
+            "status": "creating",
+            "presentation": {
+              "title": "Ditt konto hos Stripe",
+              "body": "Ditt konto hos Stripe skapas. Praktik och diplom påverkas inte."
+            },
+            "observed": null,
+            "notices": [],
+            "actions": [
+              {
+                "kind": "refresh_status",
+                "target": {},
+                "presentation": {
+                  "body": null,
+                  "label": "Hämta status"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "text_bundles": [
+        {
+          "bundle_id": "connect.member.v1",
+          "locale": "sv-SE",
+          "version": "2026-11-02.dpp-p04",
+          "texts": {
+            "connect.command.recorded": "Din begäran är registrerad.",
+            "connect.action.read_command": "Hämta registrerat utfall",
+            "connect.error.request_invalid": "Begäran kunde inte behandlas. Hämta det aktuella läget och försök igen.",
+            "connect.error.not_found": "Det du söker kunde inte hittas.",
+            "connect.error.command_conflict": "Begäran har redan använts med ett annat innehåll. Hämta det registrerade utfallet.",
+            "connect.error.command_not_found": "Något registrerat utfall kunde inte hittas nu. Hämta det aktuella läget eller skicka samma begäran igen.",
+            "connect.error.processing_unavailable": "Det går inte att bekräfta om begäran registrerades. Hämta det registrerade utfallet eller skicka samma begäran igen.",
+            "connect.error.provider_unavailable": "Stripe kunde inte nås just nu. Försök igen om en stund.",
+            "connect.error.state_conflict": "Det går inte i det nuvarande läget. Hämta det aktuella läget.",
+            "connect.status.not_started.body": "Förbered ditt säljarkonto för egna sessioner. Betalningar är ännu stängda.",
+            "connect.action.prepare_teacher_account": "Förbered mitt säljarkonto",
+            "connect.confirm.prepare_teacher_account": "Aveli skickar ditt kontos e-postadress till Stripe för att skapa ditt säljarkonto. Stripe kontrollerar din identitet. Aveli använder försäljningsuppgifter för rapporteringen till Skatteverket. Kontot öppnar inte betalningar. Vill du fortsätta?",
+            "connect.step.title": "Ditt konto hos Stripe",
+            "connect.step.observed_label": "Status hämtad",
+            "connect.status.creating.body": "Ditt konto hos Stripe skapas. Praktik och diplom påverkas inte.",
+            "connect.status.creation_escalated.body": "Kontoskapandet behöver hanteras av Aveli. Praktik och diplom påverkas inte.",
+            "connect.status.verification_pending.body": "Stripe kontrollerar dina uppgifter. Du behöver inte göra något just nu.",
+            "connect.status.ready.body": "Stripe har kontrollerat dina uppgifter.",
+            "connect.status.unknown.body": "Kontostegets status kunde inte fastställas just nu. Praktik och diplom påverkas inte.",
+            "connect.status.teacher.body": "Som lärare kan du inte fortsätta till Stripe för Aveli Pro just nu. Dina kurser och diplom påverkas inte.",
+            "connect.status.read_only.body": "Du kan inte fortsätta till Stripe härifrån. Öppna Avelis vanliga webbsida för att fortsätta.",
+            "connect.status.web_only.body": "Fortsätt med ditt konto hos Stripe på Avelis vanliga webbsida.",
+            "connect.link.issued": "Du skickas vidare till Stripe.",
+            "connect.action.open_onboarding": "Fortsätt till Stripe",
+            "connect.action.refresh": "Hämta status",
+            "connect.error.not_offered": "Det här steget är inte öppet för ditt konto just nu. Hämta det aktuella läget.",
+            "connect.error.teacher_excluded": "Som lärare kan du inte ta det här steget just nu.",
+            "connect.error.stopped": "Du kan inte fortsätta till Stripe via Aveli medan Aveli Pro är stoppat.",
+            "connect.error.account_missing": "Det finns ingen bekräftad koppling till ett konto hos Stripe ännu. Hämta status igen om en stund.",
+            "connect.error.link_already_issued": "Länken kan inte visas igen. Välj ”Fortsätt till Stripe” på nytt för att få en ny länk.",
+            "connect.bootstrap.member.loading": "Hämtar underlaget…",
+            "connect.bootstrap.member.load_failed": "Uppgifterna om ditt konto hos Stripe kunde inte hämtas just nu. Praktik och diplom påverkas inte.",
+            "connect.bootstrap.member.retry": "Försök igen",
+            "connect.bootstrap.member.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+            "connect.bootstrap.member.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta."
+          },
+          "hash": "sha256:c915cbb92fe8797ea63f0a84f52ebf51c9753467a4e0e2fee863f51157909657"
+        }
+      ]
+    },
+    "onboarding_required": {
+      "data": {
+        "status": "onboarding_required",
+        "presentation": {
+          "title": "Ditt konto hos Stripe",
+          "body": null,
+          "pending_text_ids": {
+            "body": "connect.status.onboarding_required.body"
+          }
+        },
+        "observed": {
+          "label": "Status hämtad",
+          "value_display": "9 december 2026 21:08"
+        },
+        "notices": [],
+        "actions": [
+          {
+            "kind": "open_onboarding",
+            "target": {
+              "context": "diploma_view",
+              "context_ref": "566b5635-730e-5e43-ad92-6547b761bc05"
+            },
+            "presentation": {
+              "body": null,
+              "label": "Fortsätt till Stripe"
+            }
+          },
+          {
+            "kind": "request_closure",
+            "target": {
+              "context": "diploma_view",
+              "context_ref": "566b5635-730e-5e43-ad92-6547b761bc05"
+            },
+            "presentation": {
+              "body": null,
+              "label": null,
+              "confirmation": null,
+              "pending_text_ids": {
+                "label": "connect.action.request_closure",
+                "confirmation": "connect.confirm.request_closure"
+              }
+            }
+          }
+        ]
+      },
+      "text_bundles": [
+        {
+          "bundle_id": "connect.member.v1",
+          "locale": "sv-SE",
+          "version": "2026-11-02.dpp-p04",
+          "texts": {
+            "connect.command.recorded": "Din begäran är registrerad.",
+            "connect.action.read_command": "Hämta registrerat utfall",
+            "connect.error.request_invalid": "Begäran kunde inte behandlas. Hämta det aktuella läget och försök igen.",
+            "connect.error.not_found": "Det du söker kunde inte hittas.",
+            "connect.error.command_conflict": "Begäran har redan använts med ett annat innehåll. Hämta det registrerade utfallet.",
+            "connect.error.command_not_found": "Något registrerat utfall kunde inte hittas nu. Hämta det aktuella läget eller skicka samma begäran igen.",
+            "connect.error.processing_unavailable": "Det går inte att bekräfta om begäran registrerades. Hämta det registrerade utfallet eller skicka samma begäran igen.",
+            "connect.error.provider_unavailable": "Stripe kunde inte nås just nu. Försök igen om en stund.",
+            "connect.error.state_conflict": "Det går inte i det nuvarande läget. Hämta det aktuella läget.",
+            "connect.status.not_started.body": "Förbered ditt säljarkonto för egna sessioner. Betalningar är ännu stängda.",
+            "connect.action.prepare_teacher_account": "Förbered mitt säljarkonto",
+            "connect.confirm.prepare_teacher_account": "Aveli skickar ditt kontos e-postadress till Stripe för att skapa ditt säljarkonto. Stripe kontrollerar din identitet. Aveli använder försäljningsuppgifter för rapporteringen till Skatteverket. Kontot öppnar inte betalningar. Vill du fortsätta?",
+            "connect.step.title": "Ditt konto hos Stripe",
+            "connect.step.observed_label": "Status hämtad",
+            "connect.status.creating.body": "Ditt konto hos Stripe skapas. Praktik och diplom påverkas inte.",
+            "connect.status.creation_escalated.body": "Kontoskapandet behöver hanteras av Aveli. Praktik och diplom påverkas inte.",
+            "connect.status.verification_pending.body": "Stripe kontrollerar dina uppgifter. Du behöver inte göra något just nu.",
+            "connect.status.ready.body": "Stripe har kontrollerat dina uppgifter.",
+            "connect.status.unknown.body": "Kontostegets status kunde inte fastställas just nu. Praktik och diplom påverkas inte.",
+            "connect.status.teacher.body": "Som lärare kan du inte fortsätta till Stripe för Aveli Pro just nu. Dina kurser och diplom påverkas inte.",
+            "connect.status.read_only.body": "Du kan inte fortsätta till Stripe härifrån. Öppna Avelis vanliga webbsida för att fortsätta.",
+            "connect.status.web_only.body": "Fortsätt med ditt konto hos Stripe på Avelis vanliga webbsida.",
+            "connect.link.issued": "Du skickas vidare till Stripe.",
+            "connect.action.open_onboarding": "Fortsätt till Stripe",
+            "connect.action.refresh": "Hämta status",
+            "connect.error.not_offered": "Det här steget är inte öppet för ditt konto just nu. Hämta det aktuella läget.",
+            "connect.error.teacher_excluded": "Som lärare kan du inte ta det här steget just nu.",
+            "connect.error.stopped": "Du kan inte fortsätta till Stripe via Aveli medan Aveli Pro är stoppat.",
+            "connect.error.account_missing": "Det finns ingen bekräftad koppling till ett konto hos Stripe ännu. Hämta status igen om en stund.",
+            "connect.error.link_already_issued": "Länken kan inte visas igen. Välj ”Fortsätt till Stripe” på nytt för att få en ny länk.",
+            "connect.bootstrap.member.loading": "Hämtar underlaget…",
+            "connect.bootstrap.member.load_failed": "Uppgifterna om ditt konto hos Stripe kunde inte hämtas just nu. Praktik och diplom påverkas inte.",
+            "connect.bootstrap.member.retry": "Försök igen",
+            "connect.bootstrap.member.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+            "connect.bootstrap.member.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta."
+          },
+          "hash": "sha256:c915cbb92fe8797ea63f0a84f52ebf51c9753467a4e0e2fee863f51157909657"
+        }
+      ]
+    },
+    "action_required": {
+      "data": {
+        "status": "action_required",
+        "presentation": {
+          "title": "Ditt konto hos Stripe",
+          "body": null,
+          "pending_text_ids": {
+            "body": "connect.status.action_required.body"
+          }
+        },
+        "observed": {
+          "label": "Status hämtad",
+          "value_display": "9 december 2026 21:08"
+        },
+        "notices": [],
+        "actions": [
+          {
+            "kind": "open_onboarding",
+            "target": {
+              "context": "diploma_view",
+              "context_ref": "566b5635-730e-5e43-ad92-6547b761bc05"
+            },
+            "presentation": {
+              "body": null,
+              "label": "Fortsätt till Stripe"
+            }
+          },
+          {
+            "kind": "request_closure",
+            "target": {
+              "context": "diploma_view",
+              "context_ref": "566b5635-730e-5e43-ad92-6547b761bc05"
+            },
+            "presentation": {
+              "body": null,
+              "label": null,
+              "confirmation": null,
+              "pending_text_ids": {
+                "label": "connect.action.request_closure",
+                "confirmation": "connect.confirm.request_closure"
+              }
+            }
+          }
+        ]
+      },
+      "text_bundles": [
+        {
+          "bundle_id": "connect.member.v1",
+          "locale": "sv-SE",
+          "version": "2026-11-02.dpp-p04",
+          "texts": {
+            "connect.command.recorded": "Din begäran är registrerad.",
+            "connect.action.read_command": "Hämta registrerat utfall",
+            "connect.error.request_invalid": "Begäran kunde inte behandlas. Hämta det aktuella läget och försök igen.",
+            "connect.error.not_found": "Det du söker kunde inte hittas.",
+            "connect.error.command_conflict": "Begäran har redan använts med ett annat innehåll. Hämta det registrerade utfallet.",
+            "connect.error.command_not_found": "Något registrerat utfall kunde inte hittas nu. Hämta det aktuella läget eller skicka samma begäran igen.",
+            "connect.error.processing_unavailable": "Det går inte att bekräfta om begäran registrerades. Hämta det registrerade utfallet eller skicka samma begäran igen.",
+            "connect.error.provider_unavailable": "Stripe kunde inte nås just nu. Försök igen om en stund.",
+            "connect.error.state_conflict": "Det går inte i det nuvarande läget. Hämta det aktuella läget.",
+            "connect.status.not_started.body": "Förbered ditt säljarkonto för egna sessioner. Betalningar är ännu stängda.",
+            "connect.action.prepare_teacher_account": "Förbered mitt säljarkonto",
+            "connect.confirm.prepare_teacher_account": "Aveli skickar ditt kontos e-postadress till Stripe för att skapa ditt säljarkonto. Stripe kontrollerar din identitet. Aveli använder försäljningsuppgifter för rapporteringen till Skatteverket. Kontot öppnar inte betalningar. Vill du fortsätta?",
+            "connect.step.title": "Ditt konto hos Stripe",
+            "connect.step.observed_label": "Status hämtad",
+            "connect.status.creating.body": "Ditt konto hos Stripe skapas. Praktik och diplom påverkas inte.",
+            "connect.status.creation_escalated.body": "Kontoskapandet behöver hanteras av Aveli. Praktik och diplom påverkas inte.",
+            "connect.status.verification_pending.body": "Stripe kontrollerar dina uppgifter. Du behöver inte göra något just nu.",
+            "connect.status.ready.body": "Stripe har kontrollerat dina uppgifter.",
+            "connect.status.unknown.body": "Kontostegets status kunde inte fastställas just nu. Praktik och diplom påverkas inte.",
+            "connect.status.teacher.body": "Som lärare kan du inte fortsätta till Stripe för Aveli Pro just nu. Dina kurser och diplom påverkas inte.",
+            "connect.status.read_only.body": "Du kan inte fortsätta till Stripe härifrån. Öppna Avelis vanliga webbsida för att fortsätta.",
+            "connect.status.web_only.body": "Fortsätt med ditt konto hos Stripe på Avelis vanliga webbsida.",
+            "connect.link.issued": "Du skickas vidare till Stripe.",
+            "connect.action.open_onboarding": "Fortsätt till Stripe",
+            "connect.action.refresh": "Hämta status",
+            "connect.error.not_offered": "Det här steget är inte öppet för ditt konto just nu. Hämta det aktuella läget.",
+            "connect.error.teacher_excluded": "Som lärare kan du inte ta det här steget just nu.",
+            "connect.error.stopped": "Du kan inte fortsätta till Stripe via Aveli medan Aveli Pro är stoppat.",
+            "connect.error.account_missing": "Det finns ingen bekräftad koppling till ett konto hos Stripe ännu. Hämta status igen om en stund.",
+            "connect.error.link_already_issued": "Länken kan inte visas igen. Välj ”Fortsätt till Stripe” på nytt för att få en ny länk.",
+            "connect.bootstrap.member.loading": "Hämtar underlaget…",
+            "connect.bootstrap.member.load_failed": "Uppgifterna om ditt konto hos Stripe kunde inte hämtas just nu. Praktik och diplom påverkas inte.",
+            "connect.bootstrap.member.retry": "Försök igen",
+            "connect.bootstrap.member.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+            "connect.bootstrap.member.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta."
+          },
+          "hash": "sha256:c915cbb92fe8797ea63f0a84f52ebf51c9753467a4e0e2fee863f51157909657"
+        }
+      ]
+    },
+    "verification_pending": {
+      "data": {
+        "status": "verification_pending",
+        "presentation": {
+          "title": "Ditt konto hos Stripe",
+          "body": "Stripe kontrollerar dina uppgifter. Du behöver inte göra något just nu."
+        },
+        "observed": {
+          "label": "Status hämtad",
+          "value_display": "9 december 2026 21:08"
+        },
+        "notices": [],
+        "actions": [
+          {
+            "kind": "refresh_status",
+            "target": {},
+            "presentation": {
+              "body": null,
+              "label": "Hämta status"
+            }
+          },
+          {
+            "kind": "request_closure",
+            "target": {
+              "context": "diploma_view",
+              "context_ref": "566b5635-730e-5e43-ad92-6547b761bc05"
+            },
+            "presentation": {
+              "body": null,
+              "label": null,
+              "confirmation": null,
+              "pending_text_ids": {
+                "label": "connect.action.request_closure",
+                "confirmation": "connect.confirm.request_closure"
+              }
+            }
+          }
+        ]
+      },
+      "text_bundles": [
+        {
+          "bundle_id": "connect.member.v1",
+          "locale": "sv-SE",
+          "version": "2026-11-02.dpp-p04",
+          "texts": {
+            "connect.command.recorded": "Din begäran är registrerad.",
+            "connect.action.read_command": "Hämta registrerat utfall",
+            "connect.error.request_invalid": "Begäran kunde inte behandlas. Hämta det aktuella läget och försök igen.",
+            "connect.error.not_found": "Det du söker kunde inte hittas.",
+            "connect.error.command_conflict": "Begäran har redan använts med ett annat innehåll. Hämta det registrerade utfallet.",
+            "connect.error.command_not_found": "Något registrerat utfall kunde inte hittas nu. Hämta det aktuella läget eller skicka samma begäran igen.",
+            "connect.error.processing_unavailable": "Det går inte att bekräfta om begäran registrerades. Hämta det registrerade utfallet eller skicka samma begäran igen.",
+            "connect.error.provider_unavailable": "Stripe kunde inte nås just nu. Försök igen om en stund.",
+            "connect.error.state_conflict": "Det går inte i det nuvarande läget. Hämta det aktuella läget.",
+            "connect.status.not_started.body": "Förbered ditt säljarkonto för egna sessioner. Betalningar är ännu stängda.",
+            "connect.action.prepare_teacher_account": "Förbered mitt säljarkonto",
+            "connect.confirm.prepare_teacher_account": "Aveli skickar ditt kontos e-postadress till Stripe för att skapa ditt säljarkonto. Stripe kontrollerar din identitet. Aveli använder försäljningsuppgifter för rapporteringen till Skatteverket. Kontot öppnar inte betalningar. Vill du fortsätta?",
+            "connect.step.title": "Ditt konto hos Stripe",
+            "connect.step.observed_label": "Status hämtad",
+            "connect.status.creating.body": "Ditt konto hos Stripe skapas. Praktik och diplom påverkas inte.",
+            "connect.status.creation_escalated.body": "Kontoskapandet behöver hanteras av Aveli. Praktik och diplom påverkas inte.",
+            "connect.status.verification_pending.body": "Stripe kontrollerar dina uppgifter. Du behöver inte göra något just nu.",
+            "connect.status.ready.body": "Stripe har kontrollerat dina uppgifter.",
+            "connect.status.unknown.body": "Kontostegets status kunde inte fastställas just nu. Praktik och diplom påverkas inte.",
+            "connect.status.teacher.body": "Som lärare kan du inte fortsätta till Stripe för Aveli Pro just nu. Dina kurser och diplom påverkas inte.",
+            "connect.status.read_only.body": "Du kan inte fortsätta till Stripe härifrån. Öppna Avelis vanliga webbsida för att fortsätta.",
+            "connect.status.web_only.body": "Fortsätt med ditt konto hos Stripe på Avelis vanliga webbsida.",
+            "connect.link.issued": "Du skickas vidare till Stripe.",
+            "connect.action.open_onboarding": "Fortsätt till Stripe",
+            "connect.action.refresh": "Hämta status",
+            "connect.error.not_offered": "Det här steget är inte öppet för ditt konto just nu. Hämta det aktuella läget.",
+            "connect.error.teacher_excluded": "Som lärare kan du inte ta det här steget just nu.",
+            "connect.error.stopped": "Du kan inte fortsätta till Stripe via Aveli medan Aveli Pro är stoppat.",
+            "connect.error.account_missing": "Det finns ingen bekräftad koppling till ett konto hos Stripe ännu. Hämta status igen om en stund.",
+            "connect.error.link_already_issued": "Länken kan inte visas igen. Välj ”Fortsätt till Stripe” på nytt för att få en ny länk.",
+            "connect.bootstrap.member.loading": "Hämtar underlaget…",
+            "connect.bootstrap.member.load_failed": "Uppgifterna om ditt konto hos Stripe kunde inte hämtas just nu. Praktik och diplom påverkas inte.",
+            "connect.bootstrap.member.retry": "Försök igen",
+            "connect.bootstrap.member.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+            "connect.bootstrap.member.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta."
+          },
+          "hash": "sha256:c915cbb92fe8797ea63f0a84f52ebf51c9753467a4e0e2fee863f51157909657"
+        }
+      ]
+    },
+    "ready": {
+      "data": {
+        "status": "ready",
+        "presentation": {
+          "title": "Ditt konto hos Stripe",
+          "body": "Stripe har kontrollerat dina uppgifter."
+        },
+        "observed": {
+          "label": "Status hämtad",
+          "value_display": "9 december 2026 21:08"
+        },
+        "notices": [],
+        "actions": [
+          {
+            "kind": "request_closure",
+            "target": {
+              "context": "diploma_view",
+              "context_ref": "566b5635-730e-5e43-ad92-6547b761bc05"
+            },
+            "presentation": {
+              "body": null,
+              "label": null,
+              "confirmation": null,
+              "pending_text_ids": {
+                "label": "connect.action.request_closure",
+                "confirmation": "connect.confirm.request_closure"
+              }
+            }
+          }
+        ]
+      },
+      "text_bundles": [
+        {
+          "bundle_id": "connect.member.v1",
+          "locale": "sv-SE",
+          "version": "2026-11-02.dpp-p04",
+          "texts": {
+            "connect.command.recorded": "Din begäran är registrerad.",
+            "connect.action.read_command": "Hämta registrerat utfall",
+            "connect.error.request_invalid": "Begäran kunde inte behandlas. Hämta det aktuella läget och försök igen.",
+            "connect.error.not_found": "Det du söker kunde inte hittas.",
+            "connect.error.command_conflict": "Begäran har redan använts med ett annat innehåll. Hämta det registrerade utfallet.",
+            "connect.error.command_not_found": "Något registrerat utfall kunde inte hittas nu. Hämta det aktuella läget eller skicka samma begäran igen.",
+            "connect.error.processing_unavailable": "Det går inte att bekräfta om begäran registrerades. Hämta det registrerade utfallet eller skicka samma begäran igen.",
+            "connect.error.provider_unavailable": "Stripe kunde inte nås just nu. Försök igen om en stund.",
+            "connect.error.state_conflict": "Det går inte i det nuvarande läget. Hämta det aktuella läget.",
+            "connect.status.not_started.body": "Förbered ditt säljarkonto för egna sessioner. Betalningar är ännu stängda.",
+            "connect.action.prepare_teacher_account": "Förbered mitt säljarkonto",
+            "connect.confirm.prepare_teacher_account": "Aveli skickar ditt kontos e-postadress till Stripe för att skapa ditt säljarkonto. Stripe kontrollerar din identitet. Aveli använder försäljningsuppgifter för rapporteringen till Skatteverket. Kontot öppnar inte betalningar. Vill du fortsätta?",
+            "connect.step.title": "Ditt konto hos Stripe",
+            "connect.step.observed_label": "Status hämtad",
+            "connect.status.creating.body": "Ditt konto hos Stripe skapas. Praktik och diplom påverkas inte.",
+            "connect.status.creation_escalated.body": "Kontoskapandet behöver hanteras av Aveli. Praktik och diplom påverkas inte.",
+            "connect.status.verification_pending.body": "Stripe kontrollerar dina uppgifter. Du behöver inte göra något just nu.",
+            "connect.status.ready.body": "Stripe har kontrollerat dina uppgifter.",
+            "connect.status.unknown.body": "Kontostegets status kunde inte fastställas just nu. Praktik och diplom påverkas inte.",
+            "connect.status.teacher.body": "Som lärare kan du inte fortsätta till Stripe för Aveli Pro just nu. Dina kurser och diplom påverkas inte.",
+            "connect.status.read_only.body": "Du kan inte fortsätta till Stripe härifrån. Öppna Avelis vanliga webbsida för att fortsätta.",
+            "connect.status.web_only.body": "Fortsätt med ditt konto hos Stripe på Avelis vanliga webbsida.",
+            "connect.link.issued": "Du skickas vidare till Stripe.",
+            "connect.action.open_onboarding": "Fortsätt till Stripe",
+            "connect.action.refresh": "Hämta status",
+            "connect.error.not_offered": "Det här steget är inte öppet för ditt konto just nu. Hämta det aktuella läget.",
+            "connect.error.teacher_excluded": "Som lärare kan du inte ta det här steget just nu.",
+            "connect.error.stopped": "Du kan inte fortsätta till Stripe via Aveli medan Aveli Pro är stoppat.",
+            "connect.error.account_missing": "Det finns ingen bekräftad koppling till ett konto hos Stripe ännu. Hämta status igen om en stund.",
+            "connect.error.link_already_issued": "Länken kan inte visas igen. Välj ”Fortsätt till Stripe” på nytt för att få en ny länk.",
+            "connect.bootstrap.member.loading": "Hämtar underlaget…",
+            "connect.bootstrap.member.load_failed": "Uppgifterna om ditt konto hos Stripe kunde inte hämtas just nu. Praktik och diplom påverkas inte.",
+            "connect.bootstrap.member.retry": "Försök igen",
+            "connect.bootstrap.member.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+            "connect.bootstrap.member.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta."
+          },
+          "hash": "sha256:c915cbb92fe8797ea63f0a84f52ebf51c9753467a4e0e2fee863f51157909657"
+        }
+      ]
+    },
+    "restricted": {
+      "data": {
+        "status": "restricted",
+        "presentation": {
+          "title": "Ditt konto hos Stripe",
+          "body": null,
+          "pending_text_ids": {
+            "body": "connect.status.restricted.body"
+          }
+        },
+        "observed": {
+          "label": "Status hämtad",
+          "value_display": "9 december 2026 21:08"
+        },
+        "notices": [],
+        "actions": [
+          {
+            "kind": "request_closure",
+            "target": {
+              "context": "diploma_view",
+              "context_ref": "566b5635-730e-5e43-ad92-6547b761bc05"
+            },
+            "presentation": {
+              "body": null,
+              "label": null,
+              "confirmation": null,
+              "pending_text_ids": {
+                "label": "connect.action.request_closure",
+                "confirmation": "connect.confirm.request_closure"
+              }
+            }
+          }
+        ]
+      },
+      "text_bundles": [
+        {
+          "bundle_id": "connect.member.v1",
+          "locale": "sv-SE",
+          "version": "2026-11-02.dpp-p04",
+          "texts": {
+            "connect.command.recorded": "Din begäran är registrerad.",
+            "connect.action.read_command": "Hämta registrerat utfall",
+            "connect.error.request_invalid": "Begäran kunde inte behandlas. Hämta det aktuella läget och försök igen.",
+            "connect.error.not_found": "Det du söker kunde inte hittas.",
+            "connect.error.command_conflict": "Begäran har redan använts med ett annat innehåll. Hämta det registrerade utfallet.",
+            "connect.error.command_not_found": "Något registrerat utfall kunde inte hittas nu. Hämta det aktuella läget eller skicka samma begäran igen.",
+            "connect.error.processing_unavailable": "Det går inte att bekräfta om begäran registrerades. Hämta det registrerade utfallet eller skicka samma begäran igen.",
+            "connect.error.provider_unavailable": "Stripe kunde inte nås just nu. Försök igen om en stund.",
+            "connect.error.state_conflict": "Det går inte i det nuvarande läget. Hämta det aktuella läget.",
+            "connect.status.not_started.body": "Förbered ditt säljarkonto för egna sessioner. Betalningar är ännu stängda.",
+            "connect.action.prepare_teacher_account": "Förbered mitt säljarkonto",
+            "connect.confirm.prepare_teacher_account": "Aveli skickar ditt kontos e-postadress till Stripe för att skapa ditt säljarkonto. Stripe kontrollerar din identitet. Aveli använder försäljningsuppgifter för rapporteringen till Skatteverket. Kontot öppnar inte betalningar. Vill du fortsätta?",
+            "connect.step.title": "Ditt konto hos Stripe",
+            "connect.step.observed_label": "Status hämtad",
+            "connect.status.creating.body": "Ditt konto hos Stripe skapas. Praktik och diplom påverkas inte.",
+            "connect.status.creation_escalated.body": "Kontoskapandet behöver hanteras av Aveli. Praktik och diplom påverkas inte.",
+            "connect.status.verification_pending.body": "Stripe kontrollerar dina uppgifter. Du behöver inte göra något just nu.",
+            "connect.status.ready.body": "Stripe har kontrollerat dina uppgifter.",
+            "connect.status.unknown.body": "Kontostegets status kunde inte fastställas just nu. Praktik och diplom påverkas inte.",
+            "connect.status.teacher.body": "Som lärare kan du inte fortsätta till Stripe för Aveli Pro just nu. Dina kurser och diplom påverkas inte.",
+            "connect.status.read_only.body": "Du kan inte fortsätta till Stripe härifrån. Öppna Avelis vanliga webbsida för att fortsätta.",
+            "connect.status.web_only.body": "Fortsätt med ditt konto hos Stripe på Avelis vanliga webbsida.",
+            "connect.link.issued": "Du skickas vidare till Stripe.",
+            "connect.action.open_onboarding": "Fortsätt till Stripe",
+            "connect.action.refresh": "Hämta status",
+            "connect.error.not_offered": "Det här steget är inte öppet för ditt konto just nu. Hämta det aktuella läget.",
+            "connect.error.teacher_excluded": "Som lärare kan du inte ta det här steget just nu.",
+            "connect.error.stopped": "Du kan inte fortsätta till Stripe via Aveli medan Aveli Pro är stoppat.",
+            "connect.error.account_missing": "Det finns ingen bekräftad koppling till ett konto hos Stripe ännu. Hämta status igen om en stund.",
+            "connect.error.link_already_issued": "Länken kan inte visas igen. Välj ”Fortsätt till Stripe” på nytt för att få en ny länk.",
+            "connect.bootstrap.member.loading": "Hämtar underlaget…",
+            "connect.bootstrap.member.load_failed": "Uppgifterna om ditt konto hos Stripe kunde inte hämtas just nu. Praktik och diplom påverkas inte.",
+            "connect.bootstrap.member.retry": "Försök igen",
+            "connect.bootstrap.member.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+            "connect.bootstrap.member.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta."
+          },
+          "hash": "sha256:c915cbb92fe8797ea63f0a84f52ebf51c9753467a4e0e2fee863f51157909657"
+        }
+      ]
+    },
+    "unknown": {
+      "data": {
+        "status": "unknown",
+        "presentation": {
+          "title": "Ditt konto hos Stripe",
+          "body": "Kontostegets status kunde inte fastställas just nu. Praktik och diplom påverkas inte."
+        },
+        "observed": {
+          "label": "Status hämtad",
+          "value_display": "9 december 2026 21:08"
+        },
+        "notices": [],
+        "actions": [
+          {
+            "kind": "refresh_status",
+            "target": {},
+            "presentation": {
+              "body": null,
+              "label": "Hämta status"
+            }
+          },
+          {
+            "kind": "request_closure",
+            "target": {
+              "context": "diploma_view",
+              "context_ref": "566b5635-730e-5e43-ad92-6547b761bc05"
+            },
+            "presentation": {
+              "body": null,
+              "label": null,
+              "confirmation": null,
+              "pending_text_ids": {
+                "label": "connect.action.request_closure",
+                "confirmation": "connect.confirm.request_closure"
+              }
+            }
+          }
+        ]
+      },
+      "text_bundles": [
+        {
+          "bundle_id": "connect.member.v1",
+          "locale": "sv-SE",
+          "version": "2026-11-02.dpp-p04",
+          "texts": {
+            "connect.command.recorded": "Din begäran är registrerad.",
+            "connect.action.read_command": "Hämta registrerat utfall",
+            "connect.error.request_invalid": "Begäran kunde inte behandlas. Hämta det aktuella läget och försök igen.",
+            "connect.error.not_found": "Det du söker kunde inte hittas.",
+            "connect.error.command_conflict": "Begäran har redan använts med ett annat innehåll. Hämta det registrerade utfallet.",
+            "connect.error.command_not_found": "Något registrerat utfall kunde inte hittas nu. Hämta det aktuella läget eller skicka samma begäran igen.",
+            "connect.error.processing_unavailable": "Det går inte att bekräfta om begäran registrerades. Hämta det registrerade utfallet eller skicka samma begäran igen.",
+            "connect.error.provider_unavailable": "Stripe kunde inte nås just nu. Försök igen om en stund.",
+            "connect.error.state_conflict": "Det går inte i det nuvarande läget. Hämta det aktuella läget.",
+            "connect.status.not_started.body": "Förbered ditt säljarkonto för egna sessioner. Betalningar är ännu stängda.",
+            "connect.action.prepare_teacher_account": "Förbered mitt säljarkonto",
+            "connect.confirm.prepare_teacher_account": "Aveli skickar ditt kontos e-postadress till Stripe för att skapa ditt säljarkonto. Stripe kontrollerar din identitet. Aveli använder försäljningsuppgifter för rapporteringen till Skatteverket. Kontot öppnar inte betalningar. Vill du fortsätta?",
+            "connect.step.title": "Ditt konto hos Stripe",
+            "connect.step.observed_label": "Status hämtad",
+            "connect.status.creating.body": "Ditt konto hos Stripe skapas. Praktik och diplom påverkas inte.",
+            "connect.status.creation_escalated.body": "Kontoskapandet behöver hanteras av Aveli. Praktik och diplom påverkas inte.",
+            "connect.status.verification_pending.body": "Stripe kontrollerar dina uppgifter. Du behöver inte göra något just nu.",
+            "connect.status.ready.body": "Stripe har kontrollerat dina uppgifter.",
+            "connect.status.unknown.body": "Kontostegets status kunde inte fastställas just nu. Praktik och diplom påverkas inte.",
+            "connect.status.teacher.body": "Som lärare kan du inte fortsätta till Stripe för Aveli Pro just nu. Dina kurser och diplom påverkas inte.",
+            "connect.status.read_only.body": "Du kan inte fortsätta till Stripe härifrån. Öppna Avelis vanliga webbsida för att fortsätta.",
+            "connect.status.web_only.body": "Fortsätt med ditt konto hos Stripe på Avelis vanliga webbsida.",
+            "connect.link.issued": "Du skickas vidare till Stripe.",
+            "connect.action.open_onboarding": "Fortsätt till Stripe",
+            "connect.action.refresh": "Hämta status",
+            "connect.error.not_offered": "Det här steget är inte öppet för ditt konto just nu. Hämta det aktuella läget.",
+            "connect.error.teacher_excluded": "Som lärare kan du inte ta det här steget just nu.",
+            "connect.error.stopped": "Du kan inte fortsätta till Stripe via Aveli medan Aveli Pro är stoppat.",
+            "connect.error.account_missing": "Det finns ingen bekräftad koppling till ett konto hos Stripe ännu. Hämta status igen om en stund.",
+            "connect.error.link_already_issued": "Länken kan inte visas igen. Välj ”Fortsätt till Stripe” på nytt för att få en ny länk.",
+            "connect.bootstrap.member.loading": "Hämtar underlaget…",
+            "connect.bootstrap.member.load_failed": "Uppgifterna om ditt konto hos Stripe kunde inte hämtas just nu. Praktik och diplom påverkas inte.",
+            "connect.bootstrap.member.retry": "Försök igen",
+            "connect.bootstrap.member.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+            "connect.bootstrap.member.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta."
+          },
+          "hash": "sha256:c915cbb92fe8797ea63f0a84f52ebf51c9753467a4e0e2fee863f51157909657"
+        }
+      ]
+    },
+    "read_only": {
+      "data": {
+        "status": "onboarding_required",
+        "presentation": {
+          "title": "Ditt konto hos Stripe",
+          "body": "Du kan inte fortsätta till Stripe härifrån. Öppna Avelis vanliga webbsida för att fortsätta."
+        },
+        "observed": {
+          "label": "Status hämtad",
+          "value_display": "9 december 2026 21:08"
+        },
+        "notices": [],
+        "actions": []
+      },
+      "text_bundles": [
+        {
+          "bundle_id": "connect.member.v1",
+          "locale": "sv-SE",
+          "version": "2026-11-02.dpp-p04",
+          "texts": {
+            "connect.command.recorded": "Din begäran är registrerad.",
+            "connect.action.read_command": "Hämta registrerat utfall",
+            "connect.error.request_invalid": "Begäran kunde inte behandlas. Hämta det aktuella läget och försök igen.",
+            "connect.error.not_found": "Det du söker kunde inte hittas.",
+            "connect.error.command_conflict": "Begäran har redan använts med ett annat innehåll. Hämta det registrerade utfallet.",
+            "connect.error.command_not_found": "Något registrerat utfall kunde inte hittas nu. Hämta det aktuella läget eller skicka samma begäran igen.",
+            "connect.error.processing_unavailable": "Det går inte att bekräfta om begäran registrerades. Hämta det registrerade utfallet eller skicka samma begäran igen.",
+            "connect.error.provider_unavailable": "Stripe kunde inte nås just nu. Försök igen om en stund.",
+            "connect.error.state_conflict": "Det går inte i det nuvarande läget. Hämta det aktuella läget.",
+            "connect.status.not_started.body": "Förbered ditt säljarkonto för egna sessioner. Betalningar är ännu stängda.",
+            "connect.action.prepare_teacher_account": "Förbered mitt säljarkonto",
+            "connect.confirm.prepare_teacher_account": "Aveli skickar ditt kontos e-postadress till Stripe för att skapa ditt säljarkonto. Stripe kontrollerar din identitet. Aveli använder försäljningsuppgifter för rapporteringen till Skatteverket. Kontot öppnar inte betalningar. Vill du fortsätta?",
+            "connect.step.title": "Ditt konto hos Stripe",
+            "connect.step.observed_label": "Status hämtad",
+            "connect.status.creating.body": "Ditt konto hos Stripe skapas. Praktik och diplom påverkas inte.",
+            "connect.status.creation_escalated.body": "Kontoskapandet behöver hanteras av Aveli. Praktik och diplom påverkas inte.",
+            "connect.status.verification_pending.body": "Stripe kontrollerar dina uppgifter. Du behöver inte göra något just nu.",
+            "connect.status.ready.body": "Stripe har kontrollerat dina uppgifter.",
+            "connect.status.unknown.body": "Kontostegets status kunde inte fastställas just nu. Praktik och diplom påverkas inte.",
+            "connect.status.teacher.body": "Som lärare kan du inte fortsätta till Stripe för Aveli Pro just nu. Dina kurser och diplom påverkas inte.",
+            "connect.status.read_only.body": "Du kan inte fortsätta till Stripe härifrån. Öppna Avelis vanliga webbsida för att fortsätta.",
+            "connect.status.web_only.body": "Fortsätt med ditt konto hos Stripe på Avelis vanliga webbsida.",
+            "connect.link.issued": "Du skickas vidare till Stripe.",
+            "connect.action.open_onboarding": "Fortsätt till Stripe",
+            "connect.action.refresh": "Hämta status",
+            "connect.error.not_offered": "Det här steget är inte öppet för ditt konto just nu. Hämta det aktuella läget.",
+            "connect.error.teacher_excluded": "Som lärare kan du inte ta det här steget just nu.",
+            "connect.error.stopped": "Du kan inte fortsätta till Stripe via Aveli medan Aveli Pro är stoppat.",
+            "connect.error.account_missing": "Det finns ingen bekräftad koppling till ett konto hos Stripe ännu. Hämta status igen om en stund.",
+            "connect.error.link_already_issued": "Länken kan inte visas igen. Välj ”Fortsätt till Stripe” på nytt för att få en ny länk.",
+            "connect.bootstrap.member.loading": "Hämtar underlaget…",
+            "connect.bootstrap.member.load_failed": "Uppgifterna om ditt konto hos Stripe kunde inte hämtas just nu. Praktik och diplom påverkas inte.",
+            "connect.bootstrap.member.retry": "Försök igen",
+            "connect.bootstrap.member.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+            "connect.bootstrap.member.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta."
+          },
+          "hash": "sha256:c915cbb92fe8797ea63f0a84f52ebf51c9753467a4e0e2fee863f51157909657"
+        }
+      ]
+    },
+    "closure_requested": {
+      "data": {
+        "status": "onboarding_required",
+        "presentation": {
+          "title": "Ditt konto hos Stripe",
+          "body": null,
+          "pending_text_ids": {
+            "body": "connect.status.closure_requested.body"
+          }
+        },
+        "observed": {
+          "label": "Status hämtad",
+          "value_display": "9 december 2026 21:08"
+        },
+        "notices": [
+          {
+            "body": null,
+            "pending_text_ids": {
+              "body": "connect.notice.closure_requested"
+            }
+          }
+        ],
+        "actions": [
+          {
+            "kind": "withdraw_closure_request",
+            "target": {
+              "context": "diploma_view",
+              "context_ref": "566b5635-730e-5e43-ad92-6547b761bc05"
+            },
+            "presentation": {
+              "body": null,
+              "label": null,
+              "pending_text_ids": {
+                "label": "connect.action.withdraw_closure_request"
+              }
+            }
+          }
+        ]
+      },
+      "text_bundles": [
+        {
+          "bundle_id": "connect.member.v1",
+          "locale": "sv-SE",
+          "version": "2026-11-02.dpp-p04",
+          "texts": {
+            "connect.command.recorded": "Din begäran är registrerad.",
+            "connect.action.read_command": "Hämta registrerat utfall",
+            "connect.error.request_invalid": "Begäran kunde inte behandlas. Hämta det aktuella läget och försök igen.",
+            "connect.error.not_found": "Det du söker kunde inte hittas.",
+            "connect.error.command_conflict": "Begäran har redan använts med ett annat innehåll. Hämta det registrerade utfallet.",
+            "connect.error.command_not_found": "Något registrerat utfall kunde inte hittas nu. Hämta det aktuella läget eller skicka samma begäran igen.",
+            "connect.error.processing_unavailable": "Det går inte att bekräfta om begäran registrerades. Hämta det registrerade utfallet eller skicka samma begäran igen.",
+            "connect.error.provider_unavailable": "Stripe kunde inte nås just nu. Försök igen om en stund.",
+            "connect.error.state_conflict": "Det går inte i det nuvarande läget. Hämta det aktuella läget.",
+            "connect.status.not_started.body": "Förbered ditt säljarkonto för egna sessioner. Betalningar är ännu stängda.",
+            "connect.action.prepare_teacher_account": "Förbered mitt säljarkonto",
+            "connect.confirm.prepare_teacher_account": "Aveli skickar ditt kontos e-postadress till Stripe för att skapa ditt säljarkonto. Stripe kontrollerar din identitet. Aveli använder försäljningsuppgifter för rapporteringen till Skatteverket. Kontot öppnar inte betalningar. Vill du fortsätta?",
+            "connect.step.title": "Ditt konto hos Stripe",
+            "connect.step.observed_label": "Status hämtad",
+            "connect.status.creating.body": "Ditt konto hos Stripe skapas. Praktik och diplom påverkas inte.",
+            "connect.status.creation_escalated.body": "Kontoskapandet behöver hanteras av Aveli. Praktik och diplom påverkas inte.",
+            "connect.status.verification_pending.body": "Stripe kontrollerar dina uppgifter. Du behöver inte göra något just nu.",
+            "connect.status.ready.body": "Stripe har kontrollerat dina uppgifter.",
+            "connect.status.unknown.body": "Kontostegets status kunde inte fastställas just nu. Praktik och diplom påverkas inte.",
+            "connect.status.teacher.body": "Som lärare kan du inte fortsätta till Stripe för Aveli Pro just nu. Dina kurser och diplom påverkas inte.",
+            "connect.status.read_only.body": "Du kan inte fortsätta till Stripe härifrån. Öppna Avelis vanliga webbsida för att fortsätta.",
+            "connect.status.web_only.body": "Fortsätt med ditt konto hos Stripe på Avelis vanliga webbsida.",
+            "connect.link.issued": "Du skickas vidare till Stripe.",
+            "connect.action.open_onboarding": "Fortsätt till Stripe",
+            "connect.action.refresh": "Hämta status",
+            "connect.error.not_offered": "Det här steget är inte öppet för ditt konto just nu. Hämta det aktuella läget.",
+            "connect.error.teacher_excluded": "Som lärare kan du inte ta det här steget just nu.",
+            "connect.error.stopped": "Du kan inte fortsätta till Stripe via Aveli medan Aveli Pro är stoppat.",
+            "connect.error.account_missing": "Det finns ingen bekräftad koppling till ett konto hos Stripe ännu. Hämta status igen om en stund.",
+            "connect.error.link_already_issued": "Länken kan inte visas igen. Välj ”Fortsätt till Stripe” på nytt för att få en ny länk.",
+            "connect.bootstrap.member.loading": "Hämtar underlaget…",
+            "connect.bootstrap.member.load_failed": "Uppgifterna om ditt konto hos Stripe kunde inte hämtas just nu. Praktik och diplom påverkas inte.",
+            "connect.bootstrap.member.retry": "Försök igen",
+            "connect.bootstrap.member.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+            "connect.bootstrap.member.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta."
+          },
+          "hash": "sha256:c915cbb92fe8797ea63f0a84f52ebf51c9753467a4e0e2fee863f51157909657"
+        }
+      ]
+    },
+    "closure_command": {
+      "data": {
+        "command_id": "bd1ecc3e-3dce-5ce1-8e5d-46b7389e9cd4",
+        "state": "recorded",
+        "presentation": {
+          "body": "Din begäran är registrerad."
+        },
+        "result": {
+          "kind": "account_step",
+          "step": {
+            "status": "onboarding_required",
+            "presentation": {
+              "title": "Ditt konto hos Stripe",
+              "body": null,
+              "pending_text_ids": {
+                "body": "connect.status.closure_requested.body"
+              }
+            },
+            "observed": {
+              "label": "Status hämtad",
+              "value_display": "9 december 2026 21:08"
+            },
+            "notices": [
+              {
+                "body": null,
+                "pending_text_ids": {
+                  "body": "connect.notice.closure_requested"
+                }
+              }
+            ],
+            "actions": [
+              {
+                "kind": "withdraw_closure_request",
+                "target": {
+                  "context": "diploma_view",
+                  "context_ref": "566b5635-730e-5e43-ad92-6547b761bc05"
+                },
+                "presentation": {
+                  "body": null,
+                  "label": null,
+                  "pending_text_ids": {
+                    "label": "connect.action.withdraw_closure_request"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      "text_bundles": [
+        {
+          "bundle_id": "connect.member.v1",
+          "locale": "sv-SE",
+          "version": "2026-11-02.dpp-p04",
+          "texts": {
+            "connect.command.recorded": "Din begäran är registrerad.",
+            "connect.action.read_command": "Hämta registrerat utfall",
+            "connect.error.request_invalid": "Begäran kunde inte behandlas. Hämta det aktuella läget och försök igen.",
+            "connect.error.not_found": "Det du söker kunde inte hittas.",
+            "connect.error.command_conflict": "Begäran har redan använts med ett annat innehåll. Hämta det registrerade utfallet.",
+            "connect.error.command_not_found": "Något registrerat utfall kunde inte hittas nu. Hämta det aktuella läget eller skicka samma begäran igen.",
+            "connect.error.processing_unavailable": "Det går inte att bekräfta om begäran registrerades. Hämta det registrerade utfallet eller skicka samma begäran igen.",
+            "connect.error.provider_unavailable": "Stripe kunde inte nås just nu. Försök igen om en stund.",
+            "connect.error.state_conflict": "Det går inte i det nuvarande läget. Hämta det aktuella läget.",
+            "connect.status.not_started.body": "Förbered ditt säljarkonto för egna sessioner. Betalningar är ännu stängda.",
+            "connect.action.prepare_teacher_account": "Förbered mitt säljarkonto",
+            "connect.confirm.prepare_teacher_account": "Aveli skickar ditt kontos e-postadress till Stripe för att skapa ditt säljarkonto. Stripe kontrollerar din identitet. Aveli använder försäljningsuppgifter för rapporteringen till Skatteverket. Kontot öppnar inte betalningar. Vill du fortsätta?",
+            "connect.step.title": "Ditt konto hos Stripe",
+            "connect.step.observed_label": "Status hämtad",
+            "connect.status.creating.body": "Ditt konto hos Stripe skapas. Praktik och diplom påverkas inte.",
+            "connect.status.creation_escalated.body": "Kontoskapandet behöver hanteras av Aveli. Praktik och diplom påverkas inte.",
+            "connect.status.verification_pending.body": "Stripe kontrollerar dina uppgifter. Du behöver inte göra något just nu.",
+            "connect.status.ready.body": "Stripe har kontrollerat dina uppgifter.",
+            "connect.status.unknown.body": "Kontostegets status kunde inte fastställas just nu. Praktik och diplom påverkas inte.",
+            "connect.status.teacher.body": "Som lärare kan du inte fortsätta till Stripe för Aveli Pro just nu. Dina kurser och diplom påverkas inte.",
+            "connect.status.read_only.body": "Du kan inte fortsätta till Stripe härifrån. Öppna Avelis vanliga webbsida för att fortsätta.",
+            "connect.status.web_only.body": "Fortsätt med ditt konto hos Stripe på Avelis vanliga webbsida.",
+            "connect.link.issued": "Du skickas vidare till Stripe.",
+            "connect.action.open_onboarding": "Fortsätt till Stripe",
+            "connect.action.refresh": "Hämta status",
+            "connect.error.not_offered": "Det här steget är inte öppet för ditt konto just nu. Hämta det aktuella läget.",
+            "connect.error.teacher_excluded": "Som lärare kan du inte ta det här steget just nu.",
+            "connect.error.stopped": "Du kan inte fortsätta till Stripe via Aveli medan Aveli Pro är stoppat.",
+            "connect.error.account_missing": "Det finns ingen bekräftad koppling till ett konto hos Stripe ännu. Hämta status igen om en stund.",
+            "connect.error.link_already_issued": "Länken kan inte visas igen. Välj ”Fortsätt till Stripe” på nytt för att få en ny länk.",
+            "connect.bootstrap.member.loading": "Hämtar underlaget…",
+            "connect.bootstrap.member.load_failed": "Uppgifterna om ditt konto hos Stripe kunde inte hämtas just nu. Praktik och diplom påverkas inte.",
+            "connect.bootstrap.member.retry": "Försök igen",
+            "connect.bootstrap.member.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+            "connect.bootstrap.member.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta."
+          },
+          "hash": "sha256:c915cbb92fe8797ea63f0a84f52ebf51c9753467a4e0e2fee863f51157909657"
+        }
+      ]
+    },
+    "closure_withdrawn": {
+      "data": {
+        "status": "onboarding_required",
+        "presentation": {
+          "title": "Ditt konto hos Stripe",
+          "body": null,
+          "pending_text_ids": {
+            "body": "connect.status.onboarding_required.body"
+          }
+        },
+        "observed": {
+          "label": "Status hämtad",
+          "value_display": "9 december 2026 21:08"
+        },
+        "notices": [],
+        "actions": [
+          {
+            "kind": "open_onboarding",
+            "target": {
+              "context": "diploma_view",
+              "context_ref": "566b5635-730e-5e43-ad92-6547b761bc05"
+            },
+            "presentation": {
+              "body": null,
+              "label": "Fortsätt till Stripe"
+            }
+          },
+          {
+            "kind": "request_closure",
+            "target": {
+              "context": "diploma_view",
+              "context_ref": "566b5635-730e-5e43-ad92-6547b761bc05"
+            },
+            "presentation": {
+              "body": null,
+              "label": null,
+              "confirmation": null,
+              "pending_text_ids": {
+                "label": "connect.action.request_closure",
+                "confirmation": "connect.confirm.request_closure"
+              }
+            }
+          }
+        ]
+      },
+      "text_bundles": [
+        {
+          "bundle_id": "connect.member.v1",
+          "locale": "sv-SE",
+          "version": "2026-11-02.dpp-p04",
+          "texts": {
+            "connect.command.recorded": "Din begäran är registrerad.",
+            "connect.action.read_command": "Hämta registrerat utfall",
+            "connect.error.request_invalid": "Begäran kunde inte behandlas. Hämta det aktuella läget och försök igen.",
+            "connect.error.not_found": "Det du söker kunde inte hittas.",
+            "connect.error.command_conflict": "Begäran har redan använts med ett annat innehåll. Hämta det registrerade utfallet.",
+            "connect.error.command_not_found": "Något registrerat utfall kunde inte hittas nu. Hämta det aktuella läget eller skicka samma begäran igen.",
+            "connect.error.processing_unavailable": "Det går inte att bekräfta om begäran registrerades. Hämta det registrerade utfallet eller skicka samma begäran igen.",
+            "connect.error.provider_unavailable": "Stripe kunde inte nås just nu. Försök igen om en stund.",
+            "connect.error.state_conflict": "Det går inte i det nuvarande läget. Hämta det aktuella läget.",
+            "connect.status.not_started.body": "Förbered ditt säljarkonto för egna sessioner. Betalningar är ännu stängda.",
+            "connect.action.prepare_teacher_account": "Förbered mitt säljarkonto",
+            "connect.confirm.prepare_teacher_account": "Aveli skickar ditt kontos e-postadress till Stripe för att skapa ditt säljarkonto. Stripe kontrollerar din identitet. Aveli använder försäljningsuppgifter för rapporteringen till Skatteverket. Kontot öppnar inte betalningar. Vill du fortsätta?",
+            "connect.step.title": "Ditt konto hos Stripe",
+            "connect.step.observed_label": "Status hämtad",
+            "connect.status.creating.body": "Ditt konto hos Stripe skapas. Praktik och diplom påverkas inte.",
+            "connect.status.creation_escalated.body": "Kontoskapandet behöver hanteras av Aveli. Praktik och diplom påverkas inte.",
+            "connect.status.verification_pending.body": "Stripe kontrollerar dina uppgifter. Du behöver inte göra något just nu.",
+            "connect.status.ready.body": "Stripe har kontrollerat dina uppgifter.",
+            "connect.status.unknown.body": "Kontostegets status kunde inte fastställas just nu. Praktik och diplom påverkas inte.",
+            "connect.status.teacher.body": "Som lärare kan du inte fortsätta till Stripe för Aveli Pro just nu. Dina kurser och diplom påverkas inte.",
+            "connect.status.read_only.body": "Du kan inte fortsätta till Stripe härifrån. Öppna Avelis vanliga webbsida för att fortsätta.",
+            "connect.status.web_only.body": "Fortsätt med ditt konto hos Stripe på Avelis vanliga webbsida.",
+            "connect.link.issued": "Du skickas vidare till Stripe.",
+            "connect.action.open_onboarding": "Fortsätt till Stripe",
+            "connect.action.refresh": "Hämta status",
+            "connect.error.not_offered": "Det här steget är inte öppet för ditt konto just nu. Hämta det aktuella läget.",
+            "connect.error.teacher_excluded": "Som lärare kan du inte ta det här steget just nu.",
+            "connect.error.stopped": "Du kan inte fortsätta till Stripe via Aveli medan Aveli Pro är stoppat.",
+            "connect.error.account_missing": "Det finns ingen bekräftad koppling till ett konto hos Stripe ännu. Hämta status igen om en stund.",
+            "connect.error.link_already_issued": "Länken kan inte visas igen. Välj ”Fortsätt till Stripe” på nytt för att få en ny länk.",
+            "connect.bootstrap.member.loading": "Hämtar underlaget…",
+            "connect.bootstrap.member.load_failed": "Uppgifterna om ditt konto hos Stripe kunde inte hämtas just nu. Praktik och diplom påverkas inte.",
+            "connect.bootstrap.member.retry": "Försök igen",
+            "connect.bootstrap.member.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+            "connect.bootstrap.member.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta."
+          },
+          "hash": "sha256:c915cbb92fe8797ea63f0a84f52ebf51c9753467a4e0e2fee863f51157909657"
+        }
+      ]
+    },
+    "not_in_use": {
+      "data": {
+        "status": "not_in_use",
+        "presentation": {
+          "title": "Ditt konto hos Stripe",
+          "body": null,
+          "pending_text_ids": {
+            "body": "connect.status.not_in_use.body"
+          }
+        },
+        "observed": {
+          "label": "Status hämtad",
+          "value_display": "9 december 2026 21:08"
+        },
+        "notices": [],
+        "actions": [
+          {
+            "kind": "request_closure",
+            "target": {
+              "context": "diploma_view",
+              "context_ref": "566b5635-730e-5e43-ad92-6547b761bc05"
+            },
+            "presentation": {
+              "body": null,
+              "label": null,
+              "confirmation": null,
+              "pending_text_ids": {
+                "label": "connect.action.request_closure",
+                "confirmation": "connect.confirm.request_closure"
+              }
+            }
+          }
+        ]
+      },
+      "text_bundles": [
+        {
+          "bundle_id": "connect.member.v1",
+          "locale": "sv-SE",
+          "version": "2026-11-02.dpp-p04",
+          "texts": {
+            "connect.command.recorded": "Din begäran är registrerad.",
+            "connect.action.read_command": "Hämta registrerat utfall",
+            "connect.error.request_invalid": "Begäran kunde inte behandlas. Hämta det aktuella läget och försök igen.",
+            "connect.error.not_found": "Det du söker kunde inte hittas.",
+            "connect.error.command_conflict": "Begäran har redan använts med ett annat innehåll. Hämta det registrerade utfallet.",
+            "connect.error.command_not_found": "Något registrerat utfall kunde inte hittas nu. Hämta det aktuella läget eller skicka samma begäran igen.",
+            "connect.error.processing_unavailable": "Det går inte att bekräfta om begäran registrerades. Hämta det registrerade utfallet eller skicka samma begäran igen.",
+            "connect.error.provider_unavailable": "Stripe kunde inte nås just nu. Försök igen om en stund.",
+            "connect.error.state_conflict": "Det går inte i det nuvarande läget. Hämta det aktuella läget.",
+            "connect.status.not_started.body": "Förbered ditt säljarkonto för egna sessioner. Betalningar är ännu stängda.",
+            "connect.action.prepare_teacher_account": "Förbered mitt säljarkonto",
+            "connect.confirm.prepare_teacher_account": "Aveli skickar ditt kontos e-postadress till Stripe för att skapa ditt säljarkonto. Stripe kontrollerar din identitet. Aveli använder försäljningsuppgifter för rapporteringen till Skatteverket. Kontot öppnar inte betalningar. Vill du fortsätta?",
+            "connect.step.title": "Ditt konto hos Stripe",
+            "connect.step.observed_label": "Status hämtad",
+            "connect.status.creating.body": "Ditt konto hos Stripe skapas. Praktik och diplom påverkas inte.",
+            "connect.status.creation_escalated.body": "Kontoskapandet behöver hanteras av Aveli. Praktik och diplom påverkas inte.",
+            "connect.status.verification_pending.body": "Stripe kontrollerar dina uppgifter. Du behöver inte göra något just nu.",
+            "connect.status.ready.body": "Stripe har kontrollerat dina uppgifter.",
+            "connect.status.unknown.body": "Kontostegets status kunde inte fastställas just nu. Praktik och diplom påverkas inte.",
+            "connect.status.teacher.body": "Som lärare kan du inte fortsätta till Stripe för Aveli Pro just nu. Dina kurser och diplom påverkas inte.",
+            "connect.status.read_only.body": "Du kan inte fortsätta till Stripe härifrån. Öppna Avelis vanliga webbsida för att fortsätta.",
+            "connect.status.web_only.body": "Fortsätt med ditt konto hos Stripe på Avelis vanliga webbsida.",
+            "connect.link.issued": "Du skickas vidare till Stripe.",
+            "connect.action.open_onboarding": "Fortsätt till Stripe",
+            "connect.action.refresh": "Hämta status",
+            "connect.error.not_offered": "Det här steget är inte öppet för ditt konto just nu. Hämta det aktuella läget.",
+            "connect.error.teacher_excluded": "Som lärare kan du inte ta det här steget just nu.",
+            "connect.error.stopped": "Du kan inte fortsätta till Stripe via Aveli medan Aveli Pro är stoppat.",
+            "connect.error.account_missing": "Det finns ingen bekräftad koppling till ett konto hos Stripe ännu. Hämta status igen om en stund.",
+            "connect.error.link_already_issued": "Länken kan inte visas igen. Välj ”Fortsätt till Stripe” på nytt för att få en ny länk.",
+            "connect.bootstrap.member.loading": "Hämtar underlaget…",
+            "connect.bootstrap.member.load_failed": "Uppgifterna om ditt konto hos Stripe kunde inte hämtas just nu. Praktik och diplom påverkas inte.",
+            "connect.bootstrap.member.retry": "Försök igen",
+            "connect.bootstrap.member.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+            "connect.bootstrap.member.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta."
+          },
+          "hash": "sha256:c915cbb92fe8797ea63f0a84f52ebf51c9753467a4e0e2fee863f51157909657"
+        }
+      ]
+    },
+    "read_error_not_in_use": {
+      "data": {
+        "status": "not_in_use",
+        "presentation": {
+          "title": "Ditt konto hos Stripe",
+          "body": null,
+          "pending_text_ids": {
+            "body": "connect.status.not_in_use.body"
+          }
+        },
+        "observed": null,
+        "notices": [],
+        "actions": []
+      },
+      "text_bundles": [
+        {
+          "bundle_id": "connect.member.v1",
+          "locale": "sv-SE",
+          "version": "2026-11-02.dpp-p04",
+          "texts": {
+            "connect.command.recorded": "Din begäran är registrerad.",
+            "connect.action.read_command": "Hämta registrerat utfall",
+            "connect.error.request_invalid": "Begäran kunde inte behandlas. Hämta det aktuella läget och försök igen.",
+            "connect.error.not_found": "Det du söker kunde inte hittas.",
+            "connect.error.command_conflict": "Begäran har redan använts med ett annat innehåll. Hämta det registrerade utfallet.",
+            "connect.error.command_not_found": "Något registrerat utfall kunde inte hittas nu. Hämta det aktuella läget eller skicka samma begäran igen.",
+            "connect.error.processing_unavailable": "Det går inte att bekräfta om begäran registrerades. Hämta det registrerade utfallet eller skicka samma begäran igen.",
+            "connect.error.provider_unavailable": "Stripe kunde inte nås just nu. Försök igen om en stund.",
+            "connect.error.state_conflict": "Det går inte i det nuvarande läget. Hämta det aktuella läget.",
+            "connect.status.not_started.body": "Förbered ditt säljarkonto för egna sessioner. Betalningar är ännu stängda.",
+            "connect.action.prepare_teacher_account": "Förbered mitt säljarkonto",
+            "connect.confirm.prepare_teacher_account": "Aveli skickar ditt kontos e-postadress till Stripe för att skapa ditt säljarkonto. Stripe kontrollerar din identitet. Aveli använder försäljningsuppgifter för rapporteringen till Skatteverket. Kontot öppnar inte betalningar. Vill du fortsätta?",
+            "connect.step.title": "Ditt konto hos Stripe",
+            "connect.step.observed_label": "Status hämtad",
+            "connect.status.creating.body": "Ditt konto hos Stripe skapas. Praktik och diplom påverkas inte.",
+            "connect.status.creation_escalated.body": "Kontoskapandet behöver hanteras av Aveli. Praktik och diplom påverkas inte.",
+            "connect.status.verification_pending.body": "Stripe kontrollerar dina uppgifter. Du behöver inte göra något just nu.",
+            "connect.status.ready.body": "Stripe har kontrollerat dina uppgifter.",
+            "connect.status.unknown.body": "Kontostegets status kunde inte fastställas just nu. Praktik och diplom påverkas inte.",
+            "connect.status.teacher.body": "Som lärare kan du inte fortsätta till Stripe för Aveli Pro just nu. Dina kurser och diplom påverkas inte.",
+            "connect.status.read_only.body": "Du kan inte fortsätta till Stripe härifrån. Öppna Avelis vanliga webbsida för att fortsätta.",
+            "connect.status.web_only.body": "Fortsätt med ditt konto hos Stripe på Avelis vanliga webbsida.",
+            "connect.link.issued": "Du skickas vidare till Stripe.",
+            "connect.action.open_onboarding": "Fortsätt till Stripe",
+            "connect.action.refresh": "Hämta status",
+            "connect.error.not_offered": "Det här steget är inte öppet för ditt konto just nu. Hämta det aktuella läget.",
+            "connect.error.teacher_excluded": "Som lärare kan du inte ta det här steget just nu.",
+            "connect.error.stopped": "Du kan inte fortsätta till Stripe via Aveli medan Aveli Pro är stoppat.",
+            "connect.error.account_missing": "Det finns ingen bekräftad koppling till ett konto hos Stripe ännu. Hämta status igen om en stund.",
+            "connect.error.link_already_issued": "Länken kan inte visas igen. Välj ”Fortsätt till Stripe” på nytt för att få en ny länk.",
+            "connect.bootstrap.member.loading": "Hämtar underlaget…",
+            "connect.bootstrap.member.load_failed": "Uppgifterna om ditt konto hos Stripe kunde inte hämtas just nu. Praktik och diplom påverkas inte.",
+            "connect.bootstrap.member.retry": "Försök igen",
+            "connect.bootstrap.member.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+            "connect.bootstrap.member.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta."
+          },
+          "hash": "sha256:c915cbb92fe8797ea63f0a84f52ebf51c9753467a4e0e2fee863f51157909657"
+        }
+      ]
+    },
+    "read_error_unknown": {
+      "data": {
+        "status": "unknown",
+        "presentation": {
+          "title": "Ditt konto hos Stripe",
+          "body": "Kontostegets status kunde inte fastställas just nu. Praktik och diplom påverkas inte."
+        },
+        "observed": null,
+        "notices": [],
+        "actions": []
+      },
+      "text_bundles": [
+        {
+          "bundle_id": "connect.member.v1",
+          "locale": "sv-SE",
+          "version": "2026-11-02.dpp-p04",
+          "texts": {
+            "connect.command.recorded": "Din begäran är registrerad.",
+            "connect.action.read_command": "Hämta registrerat utfall",
+            "connect.error.request_invalid": "Begäran kunde inte behandlas. Hämta det aktuella läget och försök igen.",
+            "connect.error.not_found": "Det du söker kunde inte hittas.",
+            "connect.error.command_conflict": "Begäran har redan använts med ett annat innehåll. Hämta det registrerade utfallet.",
+            "connect.error.command_not_found": "Något registrerat utfall kunde inte hittas nu. Hämta det aktuella läget eller skicka samma begäran igen.",
+            "connect.error.processing_unavailable": "Det går inte att bekräfta om begäran registrerades. Hämta det registrerade utfallet eller skicka samma begäran igen.",
+            "connect.error.provider_unavailable": "Stripe kunde inte nås just nu. Försök igen om en stund.",
+            "connect.error.state_conflict": "Det går inte i det nuvarande läget. Hämta det aktuella läget.",
+            "connect.status.not_started.body": "Förbered ditt säljarkonto för egna sessioner. Betalningar är ännu stängda.",
+            "connect.action.prepare_teacher_account": "Förbered mitt säljarkonto",
+            "connect.confirm.prepare_teacher_account": "Aveli skickar ditt kontos e-postadress till Stripe för att skapa ditt säljarkonto. Stripe kontrollerar din identitet. Aveli använder försäljningsuppgifter för rapporteringen till Skatteverket. Kontot öppnar inte betalningar. Vill du fortsätta?",
+            "connect.step.title": "Ditt konto hos Stripe",
+            "connect.step.observed_label": "Status hämtad",
+            "connect.status.creating.body": "Ditt konto hos Stripe skapas. Praktik och diplom påverkas inte.",
+            "connect.status.creation_escalated.body": "Kontoskapandet behöver hanteras av Aveli. Praktik och diplom påverkas inte.",
+            "connect.status.verification_pending.body": "Stripe kontrollerar dina uppgifter. Du behöver inte göra något just nu.",
+            "connect.status.ready.body": "Stripe har kontrollerat dina uppgifter.",
+            "connect.status.unknown.body": "Kontostegets status kunde inte fastställas just nu. Praktik och diplom påverkas inte.",
+            "connect.status.teacher.body": "Som lärare kan du inte fortsätta till Stripe för Aveli Pro just nu. Dina kurser och diplom påverkas inte.",
+            "connect.status.read_only.body": "Du kan inte fortsätta till Stripe härifrån. Öppna Avelis vanliga webbsida för att fortsätta.",
+            "connect.status.web_only.body": "Fortsätt med ditt konto hos Stripe på Avelis vanliga webbsida.",
+            "connect.link.issued": "Du skickas vidare till Stripe.",
+            "connect.action.open_onboarding": "Fortsätt till Stripe",
+            "connect.action.refresh": "Hämta status",
+            "connect.error.not_offered": "Det här steget är inte öppet för ditt konto just nu. Hämta det aktuella läget.",
+            "connect.error.teacher_excluded": "Som lärare kan du inte ta det här steget just nu.",
+            "connect.error.stopped": "Du kan inte fortsätta till Stripe via Aveli medan Aveli Pro är stoppat.",
+            "connect.error.account_missing": "Det finns ingen bekräftad koppling till ett konto hos Stripe ännu. Hämta status igen om en stund.",
+            "connect.error.link_already_issued": "Länken kan inte visas igen. Välj ”Fortsätt till Stripe” på nytt för att få en ny länk.",
+            "connect.bootstrap.member.loading": "Hämtar underlaget…",
+            "connect.bootstrap.member.load_failed": "Uppgifterna om ditt konto hos Stripe kunde inte hämtas just nu. Praktik och diplom påverkas inte.",
+            "connect.bootstrap.member.retry": "Försök igen",
+            "connect.bootstrap.member.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+            "connect.bootstrap.member.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta."
+          },
+          "hash": "sha256:c915cbb92fe8797ea63f0a84f52ebf51c9753467a4e0e2fee863f51157909657"
+        }
+      ]
+    },
+    "stopped": {
+      "data": {
+        "status": "stopped",
+        "presentation": {
+          "title": "Ditt konto hos Stripe",
+          "body": null,
+          "pending_text_ids": {
+            "body": "connect.status.stopped.body"
+          }
+        },
+        "observed": {
+          "label": "Status hämtad",
+          "value_display": "9 december 2026 21:08"
+        },
+        "notices": [],
+        "actions": [
+          {
+            "kind": "request_closure",
+            "target": {
+              "context": "diploma_view",
+              "context_ref": "566b5635-730e-5e43-ad92-6547b761bc05"
+            },
+            "presentation": {
+              "body": null,
+              "label": null,
+              "confirmation": null,
+              "pending_text_ids": {
+                "label": "connect.action.request_closure",
+                "confirmation": "connect.confirm.request_closure"
+              }
+            }
+          }
+        ]
+      },
+      "text_bundles": [
+        {
+          "bundle_id": "connect.member.v1",
+          "locale": "sv-SE",
+          "version": "2026-11-02.dpp-p04",
+          "texts": {
+            "connect.command.recorded": "Din begäran är registrerad.",
+            "connect.action.read_command": "Hämta registrerat utfall",
+            "connect.error.request_invalid": "Begäran kunde inte behandlas. Hämta det aktuella läget och försök igen.",
+            "connect.error.not_found": "Det du söker kunde inte hittas.",
+            "connect.error.command_conflict": "Begäran har redan använts med ett annat innehåll. Hämta det registrerade utfallet.",
+            "connect.error.command_not_found": "Något registrerat utfall kunde inte hittas nu. Hämta det aktuella läget eller skicka samma begäran igen.",
+            "connect.error.processing_unavailable": "Det går inte att bekräfta om begäran registrerades. Hämta det registrerade utfallet eller skicka samma begäran igen.",
+            "connect.error.provider_unavailable": "Stripe kunde inte nås just nu. Försök igen om en stund.",
+            "connect.error.state_conflict": "Det går inte i det nuvarande läget. Hämta det aktuella läget.",
+            "connect.status.not_started.body": "Förbered ditt säljarkonto för egna sessioner. Betalningar är ännu stängda.",
+            "connect.action.prepare_teacher_account": "Förbered mitt säljarkonto",
+            "connect.confirm.prepare_teacher_account": "Aveli skickar ditt kontos e-postadress till Stripe för att skapa ditt säljarkonto. Stripe kontrollerar din identitet. Aveli använder försäljningsuppgifter för rapporteringen till Skatteverket. Kontot öppnar inte betalningar. Vill du fortsätta?",
+            "connect.step.title": "Ditt konto hos Stripe",
+            "connect.step.observed_label": "Status hämtad",
+            "connect.status.creating.body": "Ditt konto hos Stripe skapas. Praktik och diplom påverkas inte.",
+            "connect.status.creation_escalated.body": "Kontoskapandet behöver hanteras av Aveli. Praktik och diplom påverkas inte.",
+            "connect.status.verification_pending.body": "Stripe kontrollerar dina uppgifter. Du behöver inte göra något just nu.",
+            "connect.status.ready.body": "Stripe har kontrollerat dina uppgifter.",
+            "connect.status.unknown.body": "Kontostegets status kunde inte fastställas just nu. Praktik och diplom påverkas inte.",
+            "connect.status.teacher.body": "Som lärare kan du inte fortsätta till Stripe för Aveli Pro just nu. Dina kurser och diplom påverkas inte.",
+            "connect.status.read_only.body": "Du kan inte fortsätta till Stripe härifrån. Öppna Avelis vanliga webbsida för att fortsätta.",
+            "connect.status.web_only.body": "Fortsätt med ditt konto hos Stripe på Avelis vanliga webbsida.",
+            "connect.link.issued": "Du skickas vidare till Stripe.",
+            "connect.action.open_onboarding": "Fortsätt till Stripe",
+            "connect.action.refresh": "Hämta status",
+            "connect.error.not_offered": "Det här steget är inte öppet för ditt konto just nu. Hämta det aktuella läget.",
+            "connect.error.teacher_excluded": "Som lärare kan du inte ta det här steget just nu.",
+            "connect.error.stopped": "Du kan inte fortsätta till Stripe via Aveli medan Aveli Pro är stoppat.",
+            "connect.error.account_missing": "Det finns ingen bekräftad koppling till ett konto hos Stripe ännu. Hämta status igen om en stund.",
+            "connect.error.link_already_issued": "Länken kan inte visas igen. Välj ”Fortsätt till Stripe” på nytt för att få en ny länk.",
+            "connect.bootstrap.member.loading": "Hämtar underlaget…",
+            "connect.bootstrap.member.load_failed": "Uppgifterna om ditt konto hos Stripe kunde inte hämtas just nu. Praktik och diplom påverkas inte.",
+            "connect.bootstrap.member.retry": "Försök igen",
+            "connect.bootstrap.member.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+            "connect.bootstrap.member.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta."
+          },
+          "hash": "sha256:c915cbb92fe8797ea63f0a84f52ebf51c9753467a4e0e2fee863f51157909657"
+        }
+      ]
+    },
+    "read_error_stopped": {
+      "data": {
+        "status": "stopped",
+        "presentation": {
+          "title": "Ditt konto hos Stripe",
+          "body": null,
+          "pending_text_ids": {
+            "body": "connect.status.stopped.body"
+          }
+        },
+        "observed": null,
+        "notices": [],
+        "actions": []
+      },
+      "text_bundles": [
+        {
+          "bundle_id": "connect.member.v1",
+          "locale": "sv-SE",
+          "version": "2026-11-02.dpp-p04",
+          "texts": {
+            "connect.command.recorded": "Din begäran är registrerad.",
+            "connect.action.read_command": "Hämta registrerat utfall",
+            "connect.error.request_invalid": "Begäran kunde inte behandlas. Hämta det aktuella läget och försök igen.",
+            "connect.error.not_found": "Det du söker kunde inte hittas.",
+            "connect.error.command_conflict": "Begäran har redan använts med ett annat innehåll. Hämta det registrerade utfallet.",
+            "connect.error.command_not_found": "Något registrerat utfall kunde inte hittas nu. Hämta det aktuella läget eller skicka samma begäran igen.",
+            "connect.error.processing_unavailable": "Det går inte att bekräfta om begäran registrerades. Hämta det registrerade utfallet eller skicka samma begäran igen.",
+            "connect.error.provider_unavailable": "Stripe kunde inte nås just nu. Försök igen om en stund.",
+            "connect.error.state_conflict": "Det går inte i det nuvarande läget. Hämta det aktuella läget.",
+            "connect.status.not_started.body": "Förbered ditt säljarkonto för egna sessioner. Betalningar är ännu stängda.",
+            "connect.action.prepare_teacher_account": "Förbered mitt säljarkonto",
+            "connect.confirm.prepare_teacher_account": "Aveli skickar ditt kontos e-postadress till Stripe för att skapa ditt säljarkonto. Stripe kontrollerar din identitet. Aveli använder försäljningsuppgifter för rapporteringen till Skatteverket. Kontot öppnar inte betalningar. Vill du fortsätta?",
+            "connect.step.title": "Ditt konto hos Stripe",
+            "connect.step.observed_label": "Status hämtad",
+            "connect.status.creating.body": "Ditt konto hos Stripe skapas. Praktik och diplom påverkas inte.",
+            "connect.status.creation_escalated.body": "Kontoskapandet behöver hanteras av Aveli. Praktik och diplom påverkas inte.",
+            "connect.status.verification_pending.body": "Stripe kontrollerar dina uppgifter. Du behöver inte göra något just nu.",
+            "connect.status.ready.body": "Stripe har kontrollerat dina uppgifter.",
+            "connect.status.unknown.body": "Kontostegets status kunde inte fastställas just nu. Praktik och diplom påverkas inte.",
+            "connect.status.teacher.body": "Som lärare kan du inte fortsätta till Stripe för Aveli Pro just nu. Dina kurser och diplom påverkas inte.",
+            "connect.status.read_only.body": "Du kan inte fortsätta till Stripe härifrån. Öppna Avelis vanliga webbsida för att fortsätta.",
+            "connect.status.web_only.body": "Fortsätt med ditt konto hos Stripe på Avelis vanliga webbsida.",
+            "connect.link.issued": "Du skickas vidare till Stripe.",
+            "connect.action.open_onboarding": "Fortsätt till Stripe",
+            "connect.action.refresh": "Hämta status",
+            "connect.error.not_offered": "Det här steget är inte öppet för ditt konto just nu. Hämta det aktuella läget.",
+            "connect.error.teacher_excluded": "Som lärare kan du inte ta det här steget just nu.",
+            "connect.error.stopped": "Du kan inte fortsätta till Stripe via Aveli medan Aveli Pro är stoppat.",
+            "connect.error.account_missing": "Det finns ingen bekräftad koppling till ett konto hos Stripe ännu. Hämta status igen om en stund.",
+            "connect.error.link_already_issued": "Länken kan inte visas igen. Välj ”Fortsätt till Stripe” på nytt för att få en ny länk.",
+            "connect.bootstrap.member.loading": "Hämtar underlaget…",
+            "connect.bootstrap.member.load_failed": "Uppgifterna om ditt konto hos Stripe kunde inte hämtas just nu. Praktik och diplom påverkas inte.",
+            "connect.bootstrap.member.retry": "Försök igen",
+            "connect.bootstrap.member.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+            "connect.bootstrap.member.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta."
+          },
+          "hash": "sha256:c915cbb92fe8797ea63f0a84f52ebf51c9753467a4e0e2fee863f51157909657"
+        }
+      ]
+    },
+    "teacher": {
+      "data": {
+        "status": "teacher",
+        "presentation": {
+          "title": "Ditt konto hos Stripe",
+          "body": "Som lärare kan du inte fortsätta till Stripe för Aveli Pro just nu. Dina kurser och diplom påverkas inte."
+        },
+        "observed": {
+          "label": "Status hämtad",
+          "value_display": "9 december 2026 21:08"
+        },
+        "notices": [],
+        "actions": [
+          {
+            "kind": "request_closure",
+            "target": {
+              "context": "diploma_view",
+              "context_ref": "566b5635-730e-5e43-ad92-6547b761bc05"
+            },
+            "presentation": {
+              "body": null,
+              "label": null,
+              "confirmation": null,
+              "pending_text_ids": {
+                "label": "connect.action.request_closure",
+                "confirmation": "connect.confirm.request_closure"
+              }
+            }
+          }
+        ]
+      },
+      "text_bundles": [
+        {
+          "bundle_id": "connect.member.v1",
+          "locale": "sv-SE",
+          "version": "2026-11-02.dpp-p04",
+          "texts": {
+            "connect.command.recorded": "Din begäran är registrerad.",
+            "connect.action.read_command": "Hämta registrerat utfall",
+            "connect.error.request_invalid": "Begäran kunde inte behandlas. Hämta det aktuella läget och försök igen.",
+            "connect.error.not_found": "Det du söker kunde inte hittas.",
+            "connect.error.command_conflict": "Begäran har redan använts med ett annat innehåll. Hämta det registrerade utfallet.",
+            "connect.error.command_not_found": "Något registrerat utfall kunde inte hittas nu. Hämta det aktuella läget eller skicka samma begäran igen.",
+            "connect.error.processing_unavailable": "Det går inte att bekräfta om begäran registrerades. Hämta det registrerade utfallet eller skicka samma begäran igen.",
+            "connect.error.provider_unavailable": "Stripe kunde inte nås just nu. Försök igen om en stund.",
+            "connect.error.state_conflict": "Det går inte i det nuvarande läget. Hämta det aktuella läget.",
+            "connect.status.not_started.body": "Förbered ditt säljarkonto för egna sessioner. Betalningar är ännu stängda.",
+            "connect.action.prepare_teacher_account": "Förbered mitt säljarkonto",
+            "connect.confirm.prepare_teacher_account": "Aveli skickar ditt kontos e-postadress till Stripe för att skapa ditt säljarkonto. Stripe kontrollerar din identitet. Aveli använder försäljningsuppgifter för rapporteringen till Skatteverket. Kontot öppnar inte betalningar. Vill du fortsätta?",
+            "connect.step.title": "Ditt konto hos Stripe",
+            "connect.step.observed_label": "Status hämtad",
+            "connect.status.creating.body": "Ditt konto hos Stripe skapas. Praktik och diplom påverkas inte.",
+            "connect.status.creation_escalated.body": "Kontoskapandet behöver hanteras av Aveli. Praktik och diplom påverkas inte.",
+            "connect.status.verification_pending.body": "Stripe kontrollerar dina uppgifter. Du behöver inte göra något just nu.",
+            "connect.status.ready.body": "Stripe har kontrollerat dina uppgifter.",
+            "connect.status.unknown.body": "Kontostegets status kunde inte fastställas just nu. Praktik och diplom påverkas inte.",
+            "connect.status.teacher.body": "Som lärare kan du inte fortsätta till Stripe för Aveli Pro just nu. Dina kurser och diplom påverkas inte.",
+            "connect.status.read_only.body": "Du kan inte fortsätta till Stripe härifrån. Öppna Avelis vanliga webbsida för att fortsätta.",
+            "connect.status.web_only.body": "Fortsätt med ditt konto hos Stripe på Avelis vanliga webbsida.",
+            "connect.link.issued": "Du skickas vidare till Stripe.",
+            "connect.action.open_onboarding": "Fortsätt till Stripe",
+            "connect.action.refresh": "Hämta status",
+            "connect.error.not_offered": "Det här steget är inte öppet för ditt konto just nu. Hämta det aktuella läget.",
+            "connect.error.teacher_excluded": "Som lärare kan du inte ta det här steget just nu.",
+            "connect.error.stopped": "Du kan inte fortsätta till Stripe via Aveli medan Aveli Pro är stoppat.",
+            "connect.error.account_missing": "Det finns ingen bekräftad koppling till ett konto hos Stripe ännu. Hämta status igen om en stund.",
+            "connect.error.link_already_issued": "Länken kan inte visas igen. Välj ”Fortsätt till Stripe” på nytt för att få en ny länk.",
+            "connect.bootstrap.member.loading": "Hämtar underlaget…",
+            "connect.bootstrap.member.load_failed": "Uppgifterna om ditt konto hos Stripe kunde inte hämtas just nu. Praktik och diplom påverkas inte.",
+            "connect.bootstrap.member.retry": "Försök igen",
+            "connect.bootstrap.member.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+            "connect.bootstrap.member.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta."
+          },
+          "hash": "sha256:c915cbb92fe8797ea63f0a84f52ebf51c9753467a4e0e2fee863f51157909657"
+        }
+      ]
+    },
+    "read_error_teacher": {
+      "data": {
+        "status": "teacher",
+        "presentation": {
+          "title": "Ditt konto hos Stripe",
+          "body": "Som lärare kan du inte fortsätta till Stripe för Aveli Pro just nu. Dina kurser och diplom påverkas inte."
+        },
+        "observed": null,
+        "notices": [],
+        "actions": []
+      },
+      "text_bundles": [
+        {
+          "bundle_id": "connect.member.v1",
+          "locale": "sv-SE",
+          "version": "2026-11-02.dpp-p04",
+          "texts": {
+            "connect.command.recorded": "Din begäran är registrerad.",
+            "connect.action.read_command": "Hämta registrerat utfall",
+            "connect.error.request_invalid": "Begäran kunde inte behandlas. Hämta det aktuella läget och försök igen.",
+            "connect.error.not_found": "Det du söker kunde inte hittas.",
+            "connect.error.command_conflict": "Begäran har redan använts med ett annat innehåll. Hämta det registrerade utfallet.",
+            "connect.error.command_not_found": "Något registrerat utfall kunde inte hittas nu. Hämta det aktuella läget eller skicka samma begäran igen.",
+            "connect.error.processing_unavailable": "Det går inte att bekräfta om begäran registrerades. Hämta det registrerade utfallet eller skicka samma begäran igen.",
+            "connect.error.provider_unavailable": "Stripe kunde inte nås just nu. Försök igen om en stund.",
+            "connect.error.state_conflict": "Det går inte i det nuvarande läget. Hämta det aktuella läget.",
+            "connect.status.not_started.body": "Förbered ditt säljarkonto för egna sessioner. Betalningar är ännu stängda.",
+            "connect.action.prepare_teacher_account": "Förbered mitt säljarkonto",
+            "connect.confirm.prepare_teacher_account": "Aveli skickar ditt kontos e-postadress till Stripe för att skapa ditt säljarkonto. Stripe kontrollerar din identitet. Aveli använder försäljningsuppgifter för rapporteringen till Skatteverket. Kontot öppnar inte betalningar. Vill du fortsätta?",
+            "connect.step.title": "Ditt konto hos Stripe",
+            "connect.step.observed_label": "Status hämtad",
+            "connect.status.creating.body": "Ditt konto hos Stripe skapas. Praktik och diplom påverkas inte.",
+            "connect.status.creation_escalated.body": "Kontoskapandet behöver hanteras av Aveli. Praktik och diplom påverkas inte.",
+            "connect.status.verification_pending.body": "Stripe kontrollerar dina uppgifter. Du behöver inte göra något just nu.",
+            "connect.status.ready.body": "Stripe har kontrollerat dina uppgifter.",
+            "connect.status.unknown.body": "Kontostegets status kunde inte fastställas just nu. Praktik och diplom påverkas inte.",
+            "connect.status.teacher.body": "Som lärare kan du inte fortsätta till Stripe för Aveli Pro just nu. Dina kurser och diplom påverkas inte.",
+            "connect.status.read_only.body": "Du kan inte fortsätta till Stripe härifrån. Öppna Avelis vanliga webbsida för att fortsätta.",
+            "connect.status.web_only.body": "Fortsätt med ditt konto hos Stripe på Avelis vanliga webbsida.",
+            "connect.link.issued": "Du skickas vidare till Stripe.",
+            "connect.action.open_onboarding": "Fortsätt till Stripe",
+            "connect.action.refresh": "Hämta status",
+            "connect.error.not_offered": "Det här steget är inte öppet för ditt konto just nu. Hämta det aktuella läget.",
+            "connect.error.teacher_excluded": "Som lärare kan du inte ta det här steget just nu.",
+            "connect.error.stopped": "Du kan inte fortsätta till Stripe via Aveli medan Aveli Pro är stoppat.",
+            "connect.error.account_missing": "Det finns ingen bekräftad koppling till ett konto hos Stripe ännu. Hämta status igen om en stund.",
+            "connect.error.link_already_issued": "Länken kan inte visas igen. Välj ”Fortsätt till Stripe” på nytt för att få en ny länk.",
+            "connect.bootstrap.member.loading": "Hämtar underlaget…",
+            "connect.bootstrap.member.load_failed": "Uppgifterna om ditt konto hos Stripe kunde inte hämtas just nu. Praktik och diplom påverkas inte.",
+            "connect.bootstrap.member.retry": "Försök igen",
+            "connect.bootstrap.member.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+            "connect.bootstrap.member.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta."
+          },
+          "hash": "sha256:c915cbb92fe8797ea63f0a84f52ebf51c9753467a4e0e2fee863f51157909657"
+        }
+      ]
+    },
+    "closed": {
+      "data": {
+        "status": "closed",
+        "presentation": {
+          "title": "Ditt konto hos Stripe",
+          "body": null,
+          "pending_text_ids": {
+            "body": "connect.status.closed.body"
+          }
+        },
+        "observed": null,
+        "notices": [],
+        "actions": []
+      },
+      "text_bundles": [
+        {
+          "bundle_id": "connect.member.v1",
+          "locale": "sv-SE",
+          "version": "2026-11-02.dpp-p04",
+          "texts": {
+            "connect.command.recorded": "Din begäran är registrerad.",
+            "connect.action.read_command": "Hämta registrerat utfall",
+            "connect.error.request_invalid": "Begäran kunde inte behandlas. Hämta det aktuella läget och försök igen.",
+            "connect.error.not_found": "Det du söker kunde inte hittas.",
+            "connect.error.command_conflict": "Begäran har redan använts med ett annat innehåll. Hämta det registrerade utfallet.",
+            "connect.error.command_not_found": "Något registrerat utfall kunde inte hittas nu. Hämta det aktuella läget eller skicka samma begäran igen.",
+            "connect.error.processing_unavailable": "Det går inte att bekräfta om begäran registrerades. Hämta det registrerade utfallet eller skicka samma begäran igen.",
+            "connect.error.provider_unavailable": "Stripe kunde inte nås just nu. Försök igen om en stund.",
+            "connect.error.state_conflict": "Det går inte i det nuvarande läget. Hämta det aktuella läget.",
+            "connect.status.not_started.body": "Förbered ditt säljarkonto för egna sessioner. Betalningar är ännu stängda.",
+            "connect.action.prepare_teacher_account": "Förbered mitt säljarkonto",
+            "connect.confirm.prepare_teacher_account": "Aveli skickar ditt kontos e-postadress till Stripe för att skapa ditt säljarkonto. Stripe kontrollerar din identitet. Aveli använder försäljningsuppgifter för rapporteringen till Skatteverket. Kontot öppnar inte betalningar. Vill du fortsätta?",
+            "connect.step.title": "Ditt konto hos Stripe",
+            "connect.step.observed_label": "Status hämtad",
+            "connect.status.creating.body": "Ditt konto hos Stripe skapas. Praktik och diplom påverkas inte.",
+            "connect.status.creation_escalated.body": "Kontoskapandet behöver hanteras av Aveli. Praktik och diplom påverkas inte.",
+            "connect.status.verification_pending.body": "Stripe kontrollerar dina uppgifter. Du behöver inte göra något just nu.",
+            "connect.status.ready.body": "Stripe har kontrollerat dina uppgifter.",
+            "connect.status.unknown.body": "Kontostegets status kunde inte fastställas just nu. Praktik och diplom påverkas inte.",
+            "connect.status.teacher.body": "Som lärare kan du inte fortsätta till Stripe för Aveli Pro just nu. Dina kurser och diplom påverkas inte.",
+            "connect.status.read_only.body": "Du kan inte fortsätta till Stripe härifrån. Öppna Avelis vanliga webbsida för att fortsätta.",
+            "connect.status.web_only.body": "Fortsätt med ditt konto hos Stripe på Avelis vanliga webbsida.",
+            "connect.link.issued": "Du skickas vidare till Stripe.",
+            "connect.action.open_onboarding": "Fortsätt till Stripe",
+            "connect.action.refresh": "Hämta status",
+            "connect.error.not_offered": "Det här steget är inte öppet för ditt konto just nu. Hämta det aktuella läget.",
+            "connect.error.teacher_excluded": "Som lärare kan du inte ta det här steget just nu.",
+            "connect.error.stopped": "Du kan inte fortsätta till Stripe via Aveli medan Aveli Pro är stoppat.",
+            "connect.error.account_missing": "Det finns ingen bekräftad koppling till ett konto hos Stripe ännu. Hämta status igen om en stund.",
+            "connect.error.link_already_issued": "Länken kan inte visas igen. Välj ”Fortsätt till Stripe” på nytt för att få en ny länk.",
+            "connect.bootstrap.member.loading": "Hämtar underlaget…",
+            "connect.bootstrap.member.load_failed": "Uppgifterna om ditt konto hos Stripe kunde inte hämtas just nu. Praktik och diplom påverkas inte.",
+            "connect.bootstrap.member.retry": "Försök igen",
+            "connect.bootstrap.member.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+            "connect.bootstrap.member.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta."
+          },
+          "hash": "sha256:c915cbb92fe8797ea63f0a84f52ebf51c9753467a4e0e2fee863f51157909657"
+        }
+      ]
+    },
+    "read_error_closed": {
+      "data": {
+        "status": "closed",
+        "presentation": {
+          "title": "Ditt konto hos Stripe",
+          "body": null,
+          "pending_text_ids": {
+            "body": "connect.status.closed.body"
+          }
+        },
+        "observed": null,
+        "notices": [],
+        "actions": []
+      },
+      "text_bundles": [
+        {
+          "bundle_id": "connect.member.v1",
+          "locale": "sv-SE",
+          "version": "2026-11-02.dpp-p04",
+          "texts": {
+            "connect.command.recorded": "Din begäran är registrerad.",
+            "connect.action.read_command": "Hämta registrerat utfall",
+            "connect.error.request_invalid": "Begäran kunde inte behandlas. Hämta det aktuella läget och försök igen.",
+            "connect.error.not_found": "Det du söker kunde inte hittas.",
+            "connect.error.command_conflict": "Begäran har redan använts med ett annat innehåll. Hämta det registrerade utfallet.",
+            "connect.error.command_not_found": "Något registrerat utfall kunde inte hittas nu. Hämta det aktuella läget eller skicka samma begäran igen.",
+            "connect.error.processing_unavailable": "Det går inte att bekräfta om begäran registrerades. Hämta det registrerade utfallet eller skicka samma begäran igen.",
+            "connect.error.provider_unavailable": "Stripe kunde inte nås just nu. Försök igen om en stund.",
+            "connect.error.state_conflict": "Det går inte i det nuvarande läget. Hämta det aktuella läget.",
+            "connect.status.not_started.body": "Förbered ditt säljarkonto för egna sessioner. Betalningar är ännu stängda.",
+            "connect.action.prepare_teacher_account": "Förbered mitt säljarkonto",
+            "connect.confirm.prepare_teacher_account": "Aveli skickar ditt kontos e-postadress till Stripe för att skapa ditt säljarkonto. Stripe kontrollerar din identitet. Aveli använder försäljningsuppgifter för rapporteringen till Skatteverket. Kontot öppnar inte betalningar. Vill du fortsätta?",
+            "connect.step.title": "Ditt konto hos Stripe",
+            "connect.step.observed_label": "Status hämtad",
+            "connect.status.creating.body": "Ditt konto hos Stripe skapas. Praktik och diplom påverkas inte.",
+            "connect.status.creation_escalated.body": "Kontoskapandet behöver hanteras av Aveli. Praktik och diplom påverkas inte.",
+            "connect.status.verification_pending.body": "Stripe kontrollerar dina uppgifter. Du behöver inte göra något just nu.",
+            "connect.status.ready.body": "Stripe har kontrollerat dina uppgifter.",
+            "connect.status.unknown.body": "Kontostegets status kunde inte fastställas just nu. Praktik och diplom påverkas inte.",
+            "connect.status.teacher.body": "Som lärare kan du inte fortsätta till Stripe för Aveli Pro just nu. Dina kurser och diplom påverkas inte.",
+            "connect.status.read_only.body": "Du kan inte fortsätta till Stripe härifrån. Öppna Avelis vanliga webbsida för att fortsätta.",
+            "connect.status.web_only.body": "Fortsätt med ditt konto hos Stripe på Avelis vanliga webbsida.",
+            "connect.link.issued": "Du skickas vidare till Stripe.",
+            "connect.action.open_onboarding": "Fortsätt till Stripe",
+            "connect.action.refresh": "Hämta status",
+            "connect.error.not_offered": "Det här steget är inte öppet för ditt konto just nu. Hämta det aktuella läget.",
+            "connect.error.teacher_excluded": "Som lärare kan du inte ta det här steget just nu.",
+            "connect.error.stopped": "Du kan inte fortsätta till Stripe via Aveli medan Aveli Pro är stoppat.",
+            "connect.error.account_missing": "Det finns ingen bekräftad koppling till ett konto hos Stripe ännu. Hämta status igen om en stund.",
+            "connect.error.link_already_issued": "Länken kan inte visas igen. Välj ”Fortsätt till Stripe” på nytt för att få en ny länk.",
+            "connect.bootstrap.member.loading": "Hämtar underlaget…",
+            "connect.bootstrap.member.load_failed": "Uppgifterna om ditt konto hos Stripe kunde inte hämtas just nu. Praktik och diplom påverkas inte.",
+            "connect.bootstrap.member.retry": "Försök igen",
+            "connect.bootstrap.member.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+            "connect.bootstrap.member.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta."
+          },
+          "hash": "sha256:c915cbb92fe8797ea63f0a84f52ebf51c9753467a4e0e2fee863f51157909657"
+        }
+      ]
+    },
+    "application_rejected": {
+      "data": {
+        "status": "application_rejected",
+        "presentation": {
+          "title": "Ditt konto hos Stripe",
+          "body": null,
+          "pending_text_ids": {
+            "body": "connect.status.application_rejected.body"
+          }
+        },
+        "observed": {
+          "label": "Status hämtad",
+          "value_display": "9 december 2026 21:08"
+        },
+        "notices": [],
+        "actions": [
+          {
+            "kind": "request_closure",
+            "target": {
+              "context": "diploma_view",
+              "context_ref": "b2d393bc-223e-594b-8789-5133cc16008a"
+            },
+            "presentation": {
+              "body": null,
+              "label": null,
+              "confirmation": null,
+              "pending_text_ids": {
+                "label": "connect.action.request_closure",
+                "confirmation": "connect.confirm.request_closure"
+              }
+            }
+          }
+        ]
+      },
+      "text_bundles": [
+        {
+          "bundle_id": "connect.member.v1",
+          "locale": "sv-SE",
+          "version": "2026-11-02.dpp-p04",
+          "texts": {
+            "connect.command.recorded": "Din begäran är registrerad.",
+            "connect.action.read_command": "Hämta registrerat utfall",
+            "connect.error.request_invalid": "Begäran kunde inte behandlas. Hämta det aktuella läget och försök igen.",
+            "connect.error.not_found": "Det du söker kunde inte hittas.",
+            "connect.error.command_conflict": "Begäran har redan använts med ett annat innehåll. Hämta det registrerade utfallet.",
+            "connect.error.command_not_found": "Något registrerat utfall kunde inte hittas nu. Hämta det aktuella läget eller skicka samma begäran igen.",
+            "connect.error.processing_unavailable": "Det går inte att bekräfta om begäran registrerades. Hämta det registrerade utfallet eller skicka samma begäran igen.",
+            "connect.error.provider_unavailable": "Stripe kunde inte nås just nu. Försök igen om en stund.",
+            "connect.error.state_conflict": "Det går inte i det nuvarande läget. Hämta det aktuella läget.",
+            "connect.status.not_started.body": "Förbered ditt säljarkonto för egna sessioner. Betalningar är ännu stängda.",
+            "connect.action.prepare_teacher_account": "Förbered mitt säljarkonto",
+            "connect.confirm.prepare_teacher_account": "Aveli skickar ditt kontos e-postadress till Stripe för att skapa ditt säljarkonto. Stripe kontrollerar din identitet. Aveli använder försäljningsuppgifter för rapporteringen till Skatteverket. Kontot öppnar inte betalningar. Vill du fortsätta?",
+            "connect.step.title": "Ditt konto hos Stripe",
+            "connect.step.observed_label": "Status hämtad",
+            "connect.status.creating.body": "Ditt konto hos Stripe skapas. Praktik och diplom påverkas inte.",
+            "connect.status.creation_escalated.body": "Kontoskapandet behöver hanteras av Aveli. Praktik och diplom påverkas inte.",
+            "connect.status.verification_pending.body": "Stripe kontrollerar dina uppgifter. Du behöver inte göra något just nu.",
+            "connect.status.ready.body": "Stripe har kontrollerat dina uppgifter.",
+            "connect.status.unknown.body": "Kontostegets status kunde inte fastställas just nu. Praktik och diplom påverkas inte.",
+            "connect.status.teacher.body": "Som lärare kan du inte fortsätta till Stripe för Aveli Pro just nu. Dina kurser och diplom påverkas inte.",
+            "connect.status.read_only.body": "Du kan inte fortsätta till Stripe härifrån. Öppna Avelis vanliga webbsida för att fortsätta.",
+            "connect.status.web_only.body": "Fortsätt med ditt konto hos Stripe på Avelis vanliga webbsida.",
+            "connect.link.issued": "Du skickas vidare till Stripe.",
+            "connect.action.open_onboarding": "Fortsätt till Stripe",
+            "connect.action.refresh": "Hämta status",
+            "connect.error.not_offered": "Det här steget är inte öppet för ditt konto just nu. Hämta det aktuella läget.",
+            "connect.error.teacher_excluded": "Som lärare kan du inte ta det här steget just nu.",
+            "connect.error.stopped": "Du kan inte fortsätta till Stripe via Aveli medan Aveli Pro är stoppat.",
+            "connect.error.account_missing": "Det finns ingen bekräftad koppling till ett konto hos Stripe ännu. Hämta status igen om en stund.",
+            "connect.error.link_already_issued": "Länken kan inte visas igen. Välj ”Fortsätt till Stripe” på nytt för att få en ny länk.",
+            "connect.bootstrap.member.loading": "Hämtar underlaget…",
+            "connect.bootstrap.member.load_failed": "Uppgifterna om ditt konto hos Stripe kunde inte hämtas just nu. Praktik och diplom påverkas inte.",
+            "connect.bootstrap.member.retry": "Försök igen",
+            "connect.bootstrap.member.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+            "connect.bootstrap.member.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta."
+          },
+          "hash": "sha256:c915cbb92fe8797ea63f0a84f52ebf51c9753467a4e0e2fee863f51157909657"
+        }
+      ]
+    },
+    "creation_escalated": {
+      "data": {
+        "status": "creation_escalated",
+        "presentation": {
+          "title": "Ditt konto hos Stripe",
+          "body": "Kontoskapandet behöver hanteras av Aveli. Praktik och diplom påverkas inte."
+        },
+        "observed": null,
+        "notices": [],
+        "actions": []
+      },
+      "text_bundles": [
+        {
+          "bundle_id": "connect.member.v1",
+          "locale": "sv-SE",
+          "version": "2026-11-02.dpp-p04",
+          "texts": {
+            "connect.command.recorded": "Din begäran är registrerad.",
+            "connect.action.read_command": "Hämta registrerat utfall",
+            "connect.error.request_invalid": "Begäran kunde inte behandlas. Hämta det aktuella läget och försök igen.",
+            "connect.error.not_found": "Det du söker kunde inte hittas.",
+            "connect.error.command_conflict": "Begäran har redan använts med ett annat innehåll. Hämta det registrerade utfallet.",
+            "connect.error.command_not_found": "Något registrerat utfall kunde inte hittas nu. Hämta det aktuella läget eller skicka samma begäran igen.",
+            "connect.error.processing_unavailable": "Det går inte att bekräfta om begäran registrerades. Hämta det registrerade utfallet eller skicka samma begäran igen.",
+            "connect.error.provider_unavailable": "Stripe kunde inte nås just nu. Försök igen om en stund.",
+            "connect.error.state_conflict": "Det går inte i det nuvarande läget. Hämta det aktuella läget.",
+            "connect.status.not_started.body": "Förbered ditt säljarkonto för egna sessioner. Betalningar är ännu stängda.",
+            "connect.action.prepare_teacher_account": "Förbered mitt säljarkonto",
+            "connect.confirm.prepare_teacher_account": "Aveli skickar ditt kontos e-postadress till Stripe för att skapa ditt säljarkonto. Stripe kontrollerar din identitet. Aveli använder försäljningsuppgifter för rapporteringen till Skatteverket. Kontot öppnar inte betalningar. Vill du fortsätta?",
+            "connect.step.title": "Ditt konto hos Stripe",
+            "connect.step.observed_label": "Status hämtad",
+            "connect.status.creating.body": "Ditt konto hos Stripe skapas. Praktik och diplom påverkas inte.",
+            "connect.status.creation_escalated.body": "Kontoskapandet behöver hanteras av Aveli. Praktik och diplom påverkas inte.",
+            "connect.status.verification_pending.body": "Stripe kontrollerar dina uppgifter. Du behöver inte göra något just nu.",
+            "connect.status.ready.body": "Stripe har kontrollerat dina uppgifter.",
+            "connect.status.unknown.body": "Kontostegets status kunde inte fastställas just nu. Praktik och diplom påverkas inte.",
+            "connect.status.teacher.body": "Som lärare kan du inte fortsätta till Stripe för Aveli Pro just nu. Dina kurser och diplom påverkas inte.",
+            "connect.status.read_only.body": "Du kan inte fortsätta till Stripe härifrån. Öppna Avelis vanliga webbsida för att fortsätta.",
+            "connect.status.web_only.body": "Fortsätt med ditt konto hos Stripe på Avelis vanliga webbsida.",
+            "connect.link.issued": "Du skickas vidare till Stripe.",
+            "connect.action.open_onboarding": "Fortsätt till Stripe",
+            "connect.action.refresh": "Hämta status",
+            "connect.error.not_offered": "Det här steget är inte öppet för ditt konto just nu. Hämta det aktuella läget.",
+            "connect.error.teacher_excluded": "Som lärare kan du inte ta det här steget just nu.",
+            "connect.error.stopped": "Du kan inte fortsätta till Stripe via Aveli medan Aveli Pro är stoppat.",
+            "connect.error.account_missing": "Det finns ingen bekräftad koppling till ett konto hos Stripe ännu. Hämta status igen om en stund.",
+            "connect.error.link_already_issued": "Länken kan inte visas igen. Välj ”Fortsätt till Stripe” på nytt för att få en ny länk.",
+            "connect.bootstrap.member.loading": "Hämtar underlaget…",
+            "connect.bootstrap.member.load_failed": "Uppgifterna om ditt konto hos Stripe kunde inte hämtas just nu. Praktik och diplom påverkas inte.",
+            "connect.bootstrap.member.retry": "Försök igen",
+            "connect.bootstrap.member.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+            "connect.bootstrap.member.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta."
+          },
+          "hash": "sha256:c915cbb92fe8797ea63f0a84f52ebf51c9753467a4e0e2fee863f51157909657"
+        }
+      ]
+    }
+  },
+  "context": {
+    "attempt_id": "b5755064-d152-52af-aad6-e480d1e58658",
+    "course_family_id": "566b5635-730e-5e43-ad92-6547b761bc05"
+  }
+}

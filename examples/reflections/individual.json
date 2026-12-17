@@ -1,0 +1,164 @@
+{
+  "families": [
+    {
+      "definition": {
+        "schema": "C3_FAMILY_REFLECTION_DEFINITION_V1",
+        "family_id": "00000000-0000-4000-8000-000000000301",
+        "label": "Övningsformulär 1",
+        "source_lesson_id": "252f39da-ba29-59ab-a32a-b47f300366c2",
+        "fields": [
+          {
+            "field_id": "provider_name",
+            "access": "read_only",
+            "policy": "booking_provider_given_name",
+            "label": "Provider name",
+            "source_heading": "Provider name"
+          },
+          {
+            "field_id": "session_date",
+            "access": "read_only",
+            "policy": "booking_swedish_date",
+            "label": "Session date",
+            "source_heading": "Session date"
+          },
+          {
+            "field_id": "location",
+            "access": "read_only",
+            "policy": "practice_phone_context",
+            "label": "Location",
+            "source_heading": "Location"
+          },
+          {
+            "field_id": "participant_count",
+            "access": "read_only",
+            "policy": "one_to_one_context",
+            "label": "Participant count",
+            "source_heading": "Participant count"
+          },
+          {
+            "field_id": "meditation_type",
+            "access": "editable",
+            "policy": "private_reflection",
+            "label": "Meditation type",
+            "source_heading": "Meditation type"
+          },
+          {
+            "field_id": "meditation_choice",
+            "access": "editable",
+            "policy": "P10A_REQUIRED",
+            "label": "Meditation choice",
+            "source_heading": "Meditation choice"
+          },
+          {
+            "field_id": "preparation",
+            "access": "editable",
+            "policy": "private_reflection",
+            "label": "Preparation",
+            "source_heading": "Preparation"
+          },
+          {
+            "field_id": "own_experience",
+            "access": "editable",
+            "policy": "private_reflection",
+            "label": "Own experience",
+            "source_heading": "Own experience"
+          },
+          {
+            "field_id": "worked_well",
+            "access": "editable",
+            "policy": "private_reflection",
+            "label": "Worked well",
+            "source_heading": "Worked well"
+          },
+          {
+            "field_id": "development",
+            "access": "editable",
+            "policy": "private_reflection",
+            "label": "Development",
+            "source_heading": "Development"
+          }
+        ],
+        "field_policy_binding": "Synthetic booking exercise"
+      },
+      "definition_sha256": "762ee47c820d07c27381067a308e5926f761133753f59c02bfb4950b70b38574",
+      "template_ref": "c3-reflection:00000000-0000-4000-8000-000000000301:sha256:762ee47c820d07c27381067a308e5926f761133753f59c02bfb4950b70b38574"
+    },
+    {
+      "definition": {
+        "schema": "C3_FAMILY_REFLECTION_DEFINITION_V1",
+        "family_id": "00000000-0000-4000-8000-000000000302",
+        "label": "Övningsformulär 2",
+        "source_lesson_id": "31a1a4f1-65d0-588f-8fba-aab2bab3b353",
+        "fields": [
+          {
+            "field_id": "recipient",
+            "access": "read_only",
+            "policy": "profile_projection",
+            "label": "Recipient",
+            "source_heading": "Recipient"
+          },
+          {
+            "field_id": "session_date",
+            "access": "read_only",
+            "policy": "booking_swedish_date",
+            "label": "Session date",
+            "source_heading": "Session date"
+          },
+          {
+            "field_id": "intention",
+            "access": "editable",
+            "policy": "P10A_REQUIRED",
+            "label": "Intention",
+            "source_heading": "Intention"
+          },
+          {
+            "field_id": "help_needed",
+            "access": "editable",
+            "policy": "P10A_REQUIRED",
+            "label": "Help needed",
+            "source_heading": "Help needed"
+          },
+          {
+            "field_id": "perceived",
+            "access": "editable",
+            "policy": "P10A_REQUIRED",
+            "label": "Perceived",
+            "source_heading": "Perceived"
+          },
+          {
+            "field_id": "work_performed",
+            "access": "editable",
+            "policy": "private_reflection",
+            "label": "Work performed",
+            "source_heading": "Work performed"
+          },
+          {
+            "field_id": "symbols_colours_messages",
+            "access": "editable",
+            "policy": "P10A_REQUIRED",
+            "label": "Symbols colours messages",
+            "source_heading": "Symbols colours messages"
+          },
+          {
+            "field_id": "feedback_given",
+            "access": "editable",
+            "policy": "private_reflection",
+            "label": "Feedback given",
+            "source_heading": "Feedback given"
+          },
+          {
+            "field_id": "learning",
+            "access": "editable",
+            "policy": "private_reflection",
+            "label": "Learning",
+            "source_heading": "Learning"
+          }
+        ],
+        "field_policy_binding": "Synthetic booking exercise"
+      },
+      "definition_sha256": "6e33de4f0e6562c15328ba241fe8c207317f5b012269db6f39211f2d9e98ccc9",
+      "template_ref": "c3-reflection:00000000-0000-4000-8000-000000000302:sha256:6e33de4f0e6562c15328ba241fe8c207317f5b012269db6f39211f2d9e98ccc9"
+    }
+  ],
+  "purpose": "Synthetic local example"
+}

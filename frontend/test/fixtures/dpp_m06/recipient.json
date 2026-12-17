@@ -1,0 +1,2534 @@
+{
+  "bootstrap": {
+    "bundle_id": "practice.presentation.v1",
+    "locale": "sv-SE",
+    "version": "2026-10-30.dpp-m01-m03",
+    "texts": {
+      "practice.bootstrap.material.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+      "practice.bootstrap.material.loading": "Hämtar underlaget…",
+      "practice.bootstrap.material.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+      "practice.bootstrap.material.retry": "Försök igen",
+      "practice.bootstrap.material.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+      "practice.bootstrap.member.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+      "practice.bootstrap.member.loading": "Hämtar underlaget…",
+      "practice.bootstrap.member.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+      "practice.bootstrap.member.retry": "Försök igen",
+      "practice.bootstrap.member.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+      "practice.bootstrap.operator.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+      "practice.bootstrap.operator.loading": "Hämtar underlaget…",
+      "practice.bootstrap.operator.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+      "practice.bootstrap.operator.retry": "Försök igen",
+      "practice.bootstrap.operator.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+      "practice.bootstrap.recipient.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+      "practice.bootstrap.recipient.loading": "Hämtar underlaget…",
+      "practice.bootstrap.recipient.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+      "practice.bootstrap.recipient.retry": "Försök igen",
+      "practice.bootstrap.recipient.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+      "practice.bootstrap.studio.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+      "practice.bootstrap.studio.loading": "Hämtar underlaget…",
+      "practice.bootstrap.studio.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+      "practice.bootstrap.studio.retry": "Försök igen",
+      "practice.bootstrap.studio.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen."
+    },
+    "hash": "sha256:90ac13d982c43428ea213b52515fdc7e1c0539fe7ad755d15275cdb9faa9e27a"
+  },
+  "invitation": {
+    "data": {
+      "link_ref": "a1705360-6043-5de3-81e5-d9daae339158",
+      "provider_display_name": "Testnamn",
+      "provider_name_presentation": null,
+      "course_family_label": "Synthetic M03 Family",
+      "slots": [
+        {
+          "slot_ref": "571ab24c-0246-50ee-bf50-77c69c5a468b",
+          "starts_at": "2026-11-06T04:06:00+01:00",
+          "ends_at": "2026-11-06T04:36:00+01:00",
+          "duration_minutes": 30,
+          "schedule_display": "6 november 2026 kl. 04:06 (UTC+01:00) – 04:36 (UTC+01:00)",
+          "presentation": {
+            "body": "Tiden är ledig."
+          },
+          "actions": [
+            {
+              "kind": "book",
+              "target": {
+                "invitation_token": "fixture-only",
+                "slot_ref": "571ab24c-0246-50ee-bf50-77c69c5a468b"
+              },
+              "presentation": {
+                "label": "Boka praktiktiden"
+              }
+            }
+          ]
+        }
+      ],
+      "next_cursor": null,
+      "list_presentation": null,
+      "presentation": {
+        "body": "Praktiken är kostnadsfri. Välj en ledig tid som passar dig.",
+        "title": "Boka en praktiktid"
+      },
+      "actions": []
+    },
+    "text_bundles": [
+      {
+        "bundle_id": "practice.member.v1",
+        "locale": "sv-SE",
+        "version": "2026-10-30.dpp-m01-m03",
+        "texts": {
+          "practice.account.deletion_blocked": "Du har en praktikbokning som inte har nått sin sluttid. Avboka före sessionens start eller vänta tills sluttiden har passerat innan du avslutar kontot.",
+          "practice.action.book": "Boka praktiktiden",
+          "practice.action.cancel_booking": "Avboka",
+          "practice.action.copy_link": "Kopiera praktiklänk",
+          "practice.action.create_link": "Skapa praktiklänk med 90 dagars giltighet",
+          "practice.action.create_slot": "Lägg ut tid",
+          "practice.action.edit_contact": "Ändra kontaktuppgifter",
+          "practice.action.edit_reflection": "Skriv praktikrapport",
+          "practice.action.more": "Visa fler",
+          "practice.action.read_command": "Hämta registrerat utfall",
+          "practice.action.revoke_link": "Stäng praktiklänken",
+          "practice.action.rotate_link": "Byt länkadress med samma giltighetstid",
+          "practice.action.save_contact": "Spara kontaktuppgifter",
+          "practice.action.save_reflection": "Spara praktikrapporten",
+          "practice.action.view_booking": "Visa bokningen",
+          "practice.action.view_slots": "Visa mina tider",
+          "practice.action.view_workspace": "Visa min praktik",
+          "practice.action.withdraw_slot": "Ta bort tid",
+          "practice.booking.awaiting_response": "Sessionens sluttid är nådd. Mottagaren kan lämna sitt svar inom sju dagar från sluttiden.",
+          "practice.booking.booked": "Praktiktiden är bokad.",
+          "practice.booking.cancelled": "Bokningen är avbokad. En ny tid behöver bokas separat.",
+          "practice.booking.response_closed": "Tiden för ett nytt svar har gått ut.",
+          "practice.booking.response_received": "Mottagarens svar har registrerats.",
+          "practice.bookings.body": "Här finns dina praktikbokningar.",
+          "practice.bootstrap.member.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+          "practice.bootstrap.member.loading": "Hämtar underlaget…",
+          "practice.bootstrap.member.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+          "practice.bootstrap.member.retry": "Försök igen",
+          "practice.bootstrap.member.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+          "practice.command.recorded": "Din begäran är registrerad.",
+          "practice.contact.body": "Mottagaren ringer dig utanför Aveli. Ditt telefonnummer visas bara för mottagaren efter accepterad bokning.",
+          "practice.contact.given_name": "Ditt förnamn",
+          "practice.contact.phone": "Telefonnummer",
+          "practice.contact.saved": "Kontaktuppgifterna är sparade.",
+          "practice.contact.title": "Kontakt för praktik",
+          "practice.error.access_denied": "Du har inte behörighet till detta.",
+          "practice.error.cancellation_closed": "Bokningen kan inte avbokas efter att sessionen har börjat.",
+          "practice.error.command_conflict": "Begäran har redan använts med ett annat innehåll. Hämta det registrerade utfallet.",
+          "practice.error.command_not_found": "Något registrerat utfall kunde inte hittas nu. Hämta igen eller återförsök samma begäran.",
+          "practice.error.contact_required": "Spara ditt förnamn och telefonnummer innan du lägger ut praktik.",
+          "practice.error.field_closed": "Begäran innehåller reflektionsfält som inte är öppna för insamling. Inget av innehållet har sparats.",
+          "practice.error.link_unavailable": "Den här praktiklänken kan inte användas. Kontakta den som delade länken om du fortfarande vill boka en praktiktid.",
+          "practice.error.not_found": "Det du söker kunde inte hittas.",
+          "practice.error.overlap": "Tiden överlappar en annan bokning eller reservation.",
+          "practice.error.processing_unavailable": "Det går inte att bekräfta mottagningen nu. Hämta utfallet eller återförsök samma begäran.",
+          "practice.error.rebooking_target_invalid": "Den tidigare bokningen kan inte användas för den här ombokningen.",
+          "practice.error.recipient_ineligible": "Du behöver ett aktivt konto och medlemskap för detta. Gratis medlemskap räcker.",
+          "practice.error.request_invalid": "Uppgifterna kunde inte läsas. Kontrollera de tillåtna fälten och försök igen.",
+          "practice.error.revision_conflict": "Underlaget har ändrats. Hämta den senaste versionen innan du sparar igen.",
+          "practice.error.round_unavailable": "Praktik kan inte påbörjas i den här omgången. Hämta det aktuella läget.",
+          "practice.error.self_confirmation": "Du kan inte boka eller bekräfta din egen praktiksession.",
+          "practice.error.slot_unavailable": "Tiden är inte tillgänglig. Hämta de lediga tiderna igen.",
+          "practice.error.time_invalid": "Ange en entydig tid och längden som din kravversion anger, högst 90 dagar framåt.",
+          "practice.identity.unavailable": "Namnet är inte tillgängligt.",
+          "practice.invitation.body": "Praktiken är kostnadsfri. Välj en ledig tid som passar dig.",
+          "practice.invitation.title": "Boka en praktiktid",
+          "practice.link.active": "Dela länken med en medlem som vill boka en praktiktid.",
+          "practice.link.closed": "Den här praktiklänken är stängd.",
+          "practice.link.created": "Den nya praktiklänken är skapad med 90 dagars giltighet.",
+          "practice.link.empty": "Du har ingen aktiv praktiklänk för den här omgången.",
+          "practice.link.rotated": "Länkadressen är bytt. Giltighetstiden är oförändrad.",
+          "practice.link.title": "Din praktiklänk",
+          "practice.reflection.body": "Beskriv en egen lärdom från övningen.",
+          "practice.reflection.feedback_given": "Hur jag återkopplade",
+          "practice.reflection.fields_restricted": "Vissa reflektionsfält är inte tillgängliga innan Avelis granskning är klar.",
+          "practice.reflection.learning": "Vad jag lärde mig",
+          "practice.reflection.recipient": "Mottagare",
+          "practice.reflection.saved": "Praktikrapporten är sparad.",
+          "practice.reflection.session_date": "Datum",
+          "practice.reflection.title": "Praktikrapport",
+          "practice.reflection.work_performed": "Vilket energiarbete jag utförde",
+          "practice.slot.available": "Tiden är ledig.",
+          "practice.slot.booked": "Tiden är bokad.",
+          "practice.slot.duration": "Längd i minuter",
+          "practice.slot.expired": "Tidens start har passerat och den kan inte bokas.",
+          "practice.slot.round_closed": "Tiden kan inte längre bokas för praktik i den här omgången.",
+          "practice.slot.starts_at": "Datum och starttid",
+          "practice.slot.withdrawn": "Tiden är borttagen och kan inte bokas.",
+          "practice.slots.body": "Lägg ut en praktiktid i taget enligt din låsta kravversion.",
+          "practice.workspace.issued": "Diplomet är utfärdat. Praktiken och utfärdandet finns kvar i historiken.",
+          "practice.workspace.pending": "Slutprovet är godkänt. Praktiken följer den låsta kravversionen.",
+          "practice.workspace.progress": "{counted_recipient_count} av {required_count} mottagares bekräftelser har räknats.",
+          "practice.workspace.progress.diploma_peers": "Bekräftelser från olika diplomerade elever i utbildningen: {qualified_count} av 3.",
+          "practice.workspace.progress.qualified_rule": "Praktikkravet uppfylls av bekräftelser från tre olika diplomerade elever i samma utbildning eller från en lärare.",
+          "practice.workspace.progress.teacher": "Lärarbekräftelser: {qualified_count} av 1.",
+          "practice.workspace.revoked": "Diplomet är återkallat. Den här omgångens praktik finns kvar i historiken.",
+          "practice.workspace.title": "Min praktik"
+        },
+        "hash": "sha256:db51df89ef0464f63c4cd18156455ea9e109795798473dad8f2e13e5c24676e8"
+      }
+    ]
+  },
+  "booking": {
+    "data": {
+      "booking_ref": "1282f11e-b6a5-5080-ba7e-ef4d84670437",
+      "qualification_round_ref": "a6a112c1-b3ff-5cf7-89cb-28b2a26da942",
+      "starts_at": "2026-11-06T04:06:00+01:00",
+      "ends_at": "2026-11-06T04:36:00+01:00",
+      "schedule_display": "6 november 2026 kl. 04:06 (UTC+01:00) – 04:36 (UTC+01:00)",
+      "state": "booked",
+      "rebooks_booking_ref": null,
+      "presentation": {
+        "body": "Praktiktiden är bokad."
+      },
+      "actions": [
+        {
+          "kind": "view_booking",
+          "target": {
+            "booking_ref": "1282f11e-b6a5-5080-ba7e-ef4d84670437"
+          },
+          "presentation": {
+            "label": "Visa bokningen"
+          }
+        },
+        {
+          "kind": "cancel_booking",
+          "target": {
+            "booking_ref": "1282f11e-b6a5-5080-ba7e-ef4d84670437"
+          },
+          "presentation": {
+            "label": "Avboka"
+          }
+        }
+      ],
+      "viewer": "recipient",
+      "provider_display_name": "Testnamn",
+      "provider_name_presentation": null,
+      "phone": {
+        "number": "+46701740605",
+        "visible_until": "2026-11-07T04:36:00+01:00",
+        "label": "Telefonnummer"
+      },
+      "phone_presentation": {
+        "body": "Ring sessionshållaren på numret som visas här."
+      },
+      "response_receipt": null
+    },
+    "text_bundles": [
+      {
+        "bundle_id": "practice.recipient.v1",
+        "locale": "sv-SE",
+        "version": "2026-10-30.dpp-m01-m03",
+        "texts": {
+          "practice.action.cancel_booking": "Avboka",
+          "practice.action.correct_response": "Rätta mitt svar",
+          "practice.action.edit_note": "Ändra min privata anteckning",
+          "practice.action.more": "Visa fler",
+          "practice.action.open_rebooking": "Boka en ny tid",
+          "practice.action.read_command": "Hämta registrerat utfall",
+          "practice.action.respond": "Skicka svar",
+          "practice.action.view_booking": "Visa bokningen",
+          "practice.action.view_receipt": "Visa kvittot",
+          "practice.action.view_response": "Visa mitt svar",
+          "practice.action.withdraw_response": "Ta tillbaka mitt svar",
+          "practice.answer.no": "Nej",
+          "practice.answer.yes": "Ja",
+          "practice.booking.awaiting_response": "Sessionens sluttid är nådd. Mottagaren kan lämna sitt svar inom sju dagar från sluttiden.",
+          "practice.booking.booked": "Praktiktiden är bokad.",
+          "practice.booking.cancelled": "Bokningen är avbokad. En ny tid behöver bokas separat.",
+          "practice.booking.response_closed": "Tiden för ett nytt svar har gått ut.",
+          "practice.booking.response_received": "Mottagarens svar har registrerats.",
+          "practice.bookings.body": "Här finns dina praktikbokningar.",
+          "practice.bootstrap.recipient.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+          "practice.bootstrap.recipient.loading": "Hämtar underlaget…",
+          "practice.bootstrap.recipient.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+          "practice.bootstrap.recipient.retry": "Försök igen",
+          "practice.bootstrap.recipient.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+          "practice.command.recorded": "Din begäran är registrerad.",
+          "practice.confirmation.correction_recorded": "Din rättelse är registrerad.",
+          "practice.confirmation.counted": "Ditt svar är registrerat och har räknats som praktikbevis.",
+          "practice.confirmation.not_counted": "Ditt svar är sparat och räknas inte som praktikbekräftelse.",
+          "practice.confirmation.received_not_counted": "Ditt svar är mottaget men har ännu inte räknats. Du behöver inte svara igen.",
+          "practice.confirmation.recovery.recorded": "Aveli har tagit emot ärendet om underlaget.",
+          "practice.confirmation.recovery.required": "Underlaget behöver återställas av Aveli.",
+          "practice.confirmation.retry_pending": "Behandlingen återupptas automatiskt.",
+          "practice.confirmation.training_recorded": "Ditt svar är sparat som träning och räknas inte mot diplomkravet.",
+          "practice.contact.phone": "Telefonnummer",
+          "practice.error.access_denied": "Du har inte behörighet till detta.",
+          "practice.error.cancellation_closed": "Bokningen kan inte avbokas efter att sessionen har börjat.",
+          "practice.error.command_conflict": "Begäran har redan använts med ett annat innehåll. Hämta det registrerade utfallet.",
+          "practice.error.command_not_found": "Något registrerat utfall kunde inte hittas nu. Hämta igen eller återförsök samma begäran.",
+          "practice.error.late_positive_correction": "Svarstiden har gått ut. Du kan fortfarande ta tillbaka eller rätta ett tidigare svar utan att lägga till ett nytt praktikbevis.",
+          "practice.error.not_found": "Det du söker kunde inte hittas.",
+          "practice.error.note_too_long": "Anteckningen får innehålla högst 500 tecken.",
+          "practice.error.processing_unavailable": "Det går inte att bekräfta mottagningen nu. Hämta utfallet eller återförsök samma begäran.",
+          "practice.error.recipient_ineligible": "Du behöver ett aktivt konto och medlemskap för detta. Gratis medlemskap räcker.",
+          "practice.error.request_invalid": "Uppgifterna kunde inte läsas. Kontrollera de tillåtna fälten och försök igen.",
+          "practice.error.response_closed": "Det går inte längre att lämna ett nytt svar för den här sessionen.",
+          "practice.error.response_not_open": "Du kan svara från sessionens sluttid.",
+          "practice.error.revision_conflict": "Underlaget har ändrats. Hämta den senaste versionen innan du sparar igen.",
+          "practice.error.round_unavailable": "Praktik kan inte påbörjas i den här omgången. Hämta det aktuella läget.",
+          "practice.error.self_confirmation": "Du kan inte boka eller bekräfta din egen praktiksession.",
+          "practice.identity.unavailable": "Namnet är inte tillgängligt.",
+          "practice.note.help": "Högst 500 tecken. Anteckningen ingår inte i praktikbeviset och visas inte för eleven eller läraren.",
+          "practice.note.label": "Privat anteckning, frivillig",
+          "practice.note.saved": "Din privata anteckning är sparad.",
+          "practice.phone.hidden": "Telefonnummer visas inte för den här bokningen nu.",
+          "practice.phone.visible": "Ring sessionshållaren på numret som visas här.",
+          "practice.question.family_help": "Välj den grupp som passar övningen.",
+          "practice.question.family_limitation": "Intyget är din självdeklaration, inte verifierad släktskap. Praktikbeviset styrker inte att du saknar släktskap med sessionshållaren.",
+          "practice.question.held": "Hölls sessionen som bokat?",
+          "practice.question.not_family": "Jag intygar att jag inte är familjemedlem till sessionshållaren.",
+          "practice.question.recommend": "Skulle du rekommendera {provider_given_name} till en annan medlem?",
+          "practice.response.body": "Svara på de två frågorna och fyll i intyget. Du kan också lämna en privat anteckning.",
+          "practice.response.qualification_rule.legacy": "Ditt svar bedöms enligt den kravversion som gäller för bokningen.",
+          "practice.response.qualification_rule.qualified": "Du får delta för träning. För diplomkravet krävs bekräftelser från tre olika elever med giltigt diplom i samma utbildning eller från en lärare. Läraren kan tillhöra vilken utbildning som helst. Samma behörighetsgrund ska vara styrkt både när bokningen accepteras och när svaret lämnas.",
+          "practice.response.title": "Bekräfta din praktiksession"
+        },
+        "hash": "sha256:43d07af090c58416f46c76aa002099a0c0a0a25a35b68d95e12b16d6b27666d2"
+      }
+    ]
+  },
+  "booking_list": {
+    "data": {
+      "items": [
+        {
+          "booking_ref": "1282f11e-b6a5-5080-ba7e-ef4d84670437",
+          "qualification_round_ref": "a6a112c1-b3ff-5cf7-89cb-28b2a26da942",
+          "starts_at": "2026-11-06T04:06:00+01:00",
+          "ends_at": "2026-11-06T04:36:00+01:00",
+          "schedule_display": "6 november 2026 kl. 04:06 (UTC+01:00) – 04:36 (UTC+01:00)",
+          "state": "booked",
+          "rebooks_booking_ref": null,
+          "presentation": {
+            "body": "Praktiktiden är bokad."
+          },
+          "actions": [
+            {
+              "kind": "view_booking",
+              "target": {
+                "booking_ref": "1282f11e-b6a5-5080-ba7e-ef4d84670437"
+              },
+              "presentation": {
+                "label": "Visa bokningen"
+              }
+            },
+            {
+              "kind": "cancel_booking",
+              "target": {
+                "booking_ref": "1282f11e-b6a5-5080-ba7e-ef4d84670437"
+              },
+              "presentation": {
+                "label": "Avboka"
+              }
+            }
+          ],
+          "viewer": "recipient",
+          "provider_display_name": "Testnamn",
+          "provider_name_presentation": null,
+          "phone": {
+            "number": "+46701740605",
+            "visible_until": "2026-11-07T04:36:00+01:00",
+            "label": "Telefonnummer"
+          },
+          "phone_presentation": {
+            "body": "Ring sessionshållaren på numret som visas här."
+          },
+          "response_receipt": null
+        }
+      ],
+      "next_cursor": null,
+      "list_presentation": null,
+      "presentation": {
+        "body": "Här finns dina praktikbokningar."
+      }
+    },
+    "text_bundles": [
+      {
+        "bundle_id": "practice.recipient.v1",
+        "locale": "sv-SE",
+        "version": "2026-10-30.dpp-m01-m03",
+        "texts": {
+          "practice.action.cancel_booking": "Avboka",
+          "practice.action.correct_response": "Rätta mitt svar",
+          "practice.action.edit_note": "Ändra min privata anteckning",
+          "practice.action.more": "Visa fler",
+          "practice.action.open_rebooking": "Boka en ny tid",
+          "practice.action.read_command": "Hämta registrerat utfall",
+          "practice.action.respond": "Skicka svar",
+          "practice.action.view_booking": "Visa bokningen",
+          "practice.action.view_receipt": "Visa kvittot",
+          "practice.action.view_response": "Visa mitt svar",
+          "practice.action.withdraw_response": "Ta tillbaka mitt svar",
+          "practice.answer.no": "Nej",
+          "practice.answer.yes": "Ja",
+          "practice.booking.awaiting_response": "Sessionens sluttid är nådd. Mottagaren kan lämna sitt svar inom sju dagar från sluttiden.",
+          "practice.booking.booked": "Praktiktiden är bokad.",
+          "practice.booking.cancelled": "Bokningen är avbokad. En ny tid behöver bokas separat.",
+          "practice.booking.response_closed": "Tiden för ett nytt svar har gått ut.",
+          "practice.booking.response_received": "Mottagarens svar har registrerats.",
+          "practice.bookings.body": "Här finns dina praktikbokningar.",
+          "practice.bootstrap.recipient.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+          "practice.bootstrap.recipient.loading": "Hämtar underlaget…",
+          "practice.bootstrap.recipient.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+          "practice.bootstrap.recipient.retry": "Försök igen",
+          "practice.bootstrap.recipient.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+          "practice.command.recorded": "Din begäran är registrerad.",
+          "practice.confirmation.correction_recorded": "Din rättelse är registrerad.",
+          "practice.confirmation.counted": "Ditt svar är registrerat och har räknats som praktikbevis.",
+          "practice.confirmation.not_counted": "Ditt svar är sparat och räknas inte som praktikbekräftelse.",
+          "practice.confirmation.received_not_counted": "Ditt svar är mottaget men har ännu inte räknats. Du behöver inte svara igen.",
+          "practice.confirmation.recovery.recorded": "Aveli har tagit emot ärendet om underlaget.",
+          "practice.confirmation.recovery.required": "Underlaget behöver återställas av Aveli.",
+          "practice.confirmation.retry_pending": "Behandlingen återupptas automatiskt.",
+          "practice.confirmation.training_recorded": "Ditt svar är sparat som träning och räknas inte mot diplomkravet.",
+          "practice.contact.phone": "Telefonnummer",
+          "practice.error.access_denied": "Du har inte behörighet till detta.",
+          "practice.error.cancellation_closed": "Bokningen kan inte avbokas efter att sessionen har börjat.",
+          "practice.error.command_conflict": "Begäran har redan använts med ett annat innehåll. Hämta det registrerade utfallet.",
+          "practice.error.command_not_found": "Något registrerat utfall kunde inte hittas nu. Hämta igen eller återförsök samma begäran.",
+          "practice.error.late_positive_correction": "Svarstiden har gått ut. Du kan fortfarande ta tillbaka eller rätta ett tidigare svar utan att lägga till ett nytt praktikbevis.",
+          "practice.error.not_found": "Det du söker kunde inte hittas.",
+          "practice.error.note_too_long": "Anteckningen får innehålla högst 500 tecken.",
+          "practice.error.processing_unavailable": "Det går inte att bekräfta mottagningen nu. Hämta utfallet eller återförsök samma begäran.",
+          "practice.error.recipient_ineligible": "Du behöver ett aktivt konto och medlemskap för detta. Gratis medlemskap räcker.",
+          "practice.error.request_invalid": "Uppgifterna kunde inte läsas. Kontrollera de tillåtna fälten och försök igen.",
+          "practice.error.response_closed": "Det går inte längre att lämna ett nytt svar för den här sessionen.",
+          "practice.error.response_not_open": "Du kan svara från sessionens sluttid.",
+          "practice.error.revision_conflict": "Underlaget har ändrats. Hämta den senaste versionen innan du sparar igen.",
+          "practice.error.round_unavailable": "Praktik kan inte påbörjas i den här omgången. Hämta det aktuella läget.",
+          "practice.error.self_confirmation": "Du kan inte boka eller bekräfta din egen praktiksession.",
+          "practice.identity.unavailable": "Namnet är inte tillgängligt.",
+          "practice.note.help": "Högst 500 tecken. Anteckningen ingår inte i praktikbeviset och visas inte för eleven eller läraren.",
+          "practice.note.label": "Privat anteckning, frivillig",
+          "practice.note.saved": "Din privata anteckning är sparad.",
+          "practice.phone.hidden": "Telefonnummer visas inte för den här bokningen nu.",
+          "practice.phone.visible": "Ring sessionshållaren på numret som visas här.",
+          "practice.question.family_help": "Välj den grupp som passar övningen.",
+          "practice.question.family_limitation": "Intyget är din självdeklaration, inte verifierad släktskap. Praktikbeviset styrker inte att du saknar släktskap med sessionshållaren.",
+          "practice.question.held": "Hölls sessionen som bokat?",
+          "practice.question.not_family": "Jag intygar att jag inte är familjemedlem till sessionshållaren.",
+          "practice.question.recommend": "Skulle du rekommendera {provider_given_name} till en annan medlem?",
+          "practice.response.body": "Svara på de två frågorna och fyll i intyget. Du kan också lämna en privat anteckning.",
+          "practice.response.qualification_rule.legacy": "Ditt svar bedöms enligt den kravversion som gäller för bokningen.",
+          "practice.response.qualification_rule.qualified": "Du får delta för träning. För diplomkravet krävs bekräftelser från tre olika elever med giltigt diplom i samma utbildning eller från en lärare. Läraren kan tillhöra vilken utbildning som helst. Samma behörighetsgrund ska vara styrkt både när bokningen accepteras och när svaret lämnas.",
+          "practice.response.title": "Bekräfta din praktiksession"
+        },
+        "hash": "sha256:43d07af090c58416f46c76aa002099a0c0a0a25a35b68d95e12b16d6b27666d2"
+      }
+    ]
+  },
+  "accept_command": {
+    "data": {
+      "command_id": "f31091e5-1921-5063-b5f5-309475d8d70c",
+      "state": "recorded",
+      "result": {
+        "kind": "resource",
+        "resource_kind": "booking",
+        "resource_ref": "1282f11e-b6a5-5080-ba7e-ef4d84670437"
+      },
+      "presentation": {
+        "body": "Din begäran är registrerad."
+      },
+      "actions": [
+        {
+          "kind": "read_command",
+          "target": {
+            "command_id": "f31091e5-1921-5063-b5f5-309475d8d70c"
+          },
+          "presentation": {
+            "label": "Hämta registrerat utfall"
+          }
+        }
+      ]
+    },
+    "text_bundles": [
+      {
+        "bundle_id": "practice.recipient.v1",
+        "locale": "sv-SE",
+        "version": "2026-10-30.dpp-m01-m03",
+        "texts": {
+          "practice.action.cancel_booking": "Avboka",
+          "practice.action.correct_response": "Rätta mitt svar",
+          "practice.action.edit_note": "Ändra min privata anteckning",
+          "practice.action.more": "Visa fler",
+          "practice.action.open_rebooking": "Boka en ny tid",
+          "practice.action.read_command": "Hämta registrerat utfall",
+          "practice.action.respond": "Skicka svar",
+          "practice.action.view_booking": "Visa bokningen",
+          "practice.action.view_receipt": "Visa kvittot",
+          "practice.action.view_response": "Visa mitt svar",
+          "practice.action.withdraw_response": "Ta tillbaka mitt svar",
+          "practice.answer.no": "Nej",
+          "practice.answer.yes": "Ja",
+          "practice.booking.awaiting_response": "Sessionens sluttid är nådd. Mottagaren kan lämna sitt svar inom sju dagar från sluttiden.",
+          "practice.booking.booked": "Praktiktiden är bokad.",
+          "practice.booking.cancelled": "Bokningen är avbokad. En ny tid behöver bokas separat.",
+          "practice.booking.response_closed": "Tiden för ett nytt svar har gått ut.",
+          "practice.booking.response_received": "Mottagarens svar har registrerats.",
+          "practice.bookings.body": "Här finns dina praktikbokningar.",
+          "practice.bootstrap.recipient.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+          "practice.bootstrap.recipient.loading": "Hämtar underlaget…",
+          "practice.bootstrap.recipient.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+          "practice.bootstrap.recipient.retry": "Försök igen",
+          "practice.bootstrap.recipient.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+          "practice.command.recorded": "Din begäran är registrerad.",
+          "practice.confirmation.correction_recorded": "Din rättelse är registrerad.",
+          "practice.confirmation.counted": "Ditt svar är registrerat och har räknats som praktikbevis.",
+          "practice.confirmation.not_counted": "Ditt svar är sparat och räknas inte som praktikbekräftelse.",
+          "practice.confirmation.received_not_counted": "Ditt svar är mottaget men har ännu inte räknats. Du behöver inte svara igen.",
+          "practice.confirmation.recovery.recorded": "Aveli har tagit emot ärendet om underlaget.",
+          "practice.confirmation.recovery.required": "Underlaget behöver återställas av Aveli.",
+          "practice.confirmation.retry_pending": "Behandlingen återupptas automatiskt.",
+          "practice.confirmation.training_recorded": "Ditt svar är sparat som träning och räknas inte mot diplomkravet.",
+          "practice.contact.phone": "Telefonnummer",
+          "practice.error.access_denied": "Du har inte behörighet till detta.",
+          "practice.error.cancellation_closed": "Bokningen kan inte avbokas efter att sessionen har börjat.",
+          "practice.error.command_conflict": "Begäran har redan använts med ett annat innehåll. Hämta det registrerade utfallet.",
+          "practice.error.command_not_found": "Något registrerat utfall kunde inte hittas nu. Hämta igen eller återförsök samma begäran.",
+          "practice.error.late_positive_correction": "Svarstiden har gått ut. Du kan fortfarande ta tillbaka eller rätta ett tidigare svar utan att lägga till ett nytt praktikbevis.",
+          "practice.error.not_found": "Det du söker kunde inte hittas.",
+          "practice.error.note_too_long": "Anteckningen får innehålla högst 500 tecken.",
+          "practice.error.processing_unavailable": "Det går inte att bekräfta mottagningen nu. Hämta utfallet eller återförsök samma begäran.",
+          "practice.error.recipient_ineligible": "Du behöver ett aktivt konto och medlemskap för detta. Gratis medlemskap räcker.",
+          "practice.error.request_invalid": "Uppgifterna kunde inte läsas. Kontrollera de tillåtna fälten och försök igen.",
+          "practice.error.response_closed": "Det går inte längre att lämna ett nytt svar för den här sessionen.",
+          "practice.error.response_not_open": "Du kan svara från sessionens sluttid.",
+          "practice.error.revision_conflict": "Underlaget har ändrats. Hämta den senaste versionen innan du sparar igen.",
+          "practice.error.round_unavailable": "Praktik kan inte påbörjas i den här omgången. Hämta det aktuella läget.",
+          "practice.error.self_confirmation": "Du kan inte boka eller bekräfta din egen praktiksession.",
+          "practice.identity.unavailable": "Namnet är inte tillgängligt.",
+          "practice.note.help": "Högst 500 tecken. Anteckningen ingår inte i praktikbeviset och visas inte för eleven eller läraren.",
+          "practice.note.label": "Privat anteckning, frivillig",
+          "practice.note.saved": "Din privata anteckning är sparad.",
+          "practice.phone.hidden": "Telefonnummer visas inte för den här bokningen nu.",
+          "practice.phone.visible": "Ring sessionshållaren på numret som visas här.",
+          "practice.question.family_help": "Välj den grupp som passar övningen.",
+          "practice.question.family_limitation": "Intyget är din självdeklaration, inte verifierad släktskap. Praktikbeviset styrker inte att du saknar släktskap med sessionshållaren.",
+          "practice.question.held": "Hölls sessionen som bokat?",
+          "practice.question.not_family": "Jag intygar att jag inte är familjemedlem till sessionshållaren.",
+          "practice.question.recommend": "Skulle du rekommendera {provider_given_name} till en annan medlem?",
+          "practice.response.body": "Svara på de två frågorna och fyll i intyget. Du kan också lämna en privat anteckning.",
+          "practice.response.qualification_rule.legacy": "Ditt svar bedöms enligt den kravversion som gäller för bokningen.",
+          "practice.response.qualification_rule.qualified": "Du får delta för träning. För diplomkravet krävs bekräftelser från tre olika elever med giltigt diplom i samma utbildning eller från en lärare. Läraren kan tillhöra vilken utbildning som helst. Samma behörighetsgrund ska vara styrkt både när bokningen accepteras och när svaret lämnas.",
+          "practice.response.title": "Bekräfta din praktiksession"
+        },
+        "hash": "sha256:43d07af090c58416f46c76aa002099a0c0a0a25a35b68d95e12b16d6b27666d2"
+      }
+    ]
+  },
+  "cancelled_booking": {
+    "data": {
+      "booking_ref": "1282f11e-b6a5-5080-ba7e-ef4d84670437",
+      "qualification_round_ref": "a6a112c1-b3ff-5cf7-89cb-28b2a26da942",
+      "starts_at": "2026-11-06T04:06:00+01:00",
+      "ends_at": "2026-11-06T04:36:00+01:00",
+      "schedule_display": "6 november 2026 kl. 04:06 (UTC+01:00) – 04:36 (UTC+01:00)",
+      "state": "cancelled",
+      "rebooks_booking_ref": null,
+      "presentation": {
+        "body": "Bokningen är avbokad. En ny tid behöver bokas separat."
+      },
+      "actions": [
+        {
+          "kind": "view_booking",
+          "target": {
+            "booking_ref": "1282f11e-b6a5-5080-ba7e-ef4d84670437"
+          },
+          "presentation": {
+            "label": "Visa bokningen"
+          }
+        },
+        {
+          "kind": "open_rebooking",
+          "target": {
+            "invitation_url": "https://synthetic.example.test/practice/invite/01ffe0bd649e470983ba06e5e0e3724e.yAqMp0cmudJfWp3k4CTN0cFB2UsFttrzzLBV79ynU1Q",
+            "rebooks_booking_ref": "1282f11e-b6a5-5080-ba7e-ef4d84670437"
+          },
+          "presentation": {
+            "label": "Boka en ny tid"
+          }
+        }
+      ],
+      "viewer": "recipient",
+      "provider_display_name": "Testnamn",
+      "provider_name_presentation": null,
+      "phone": null,
+      "phone_presentation": {
+        "body": "Telefonnummer visas inte för den här bokningen nu."
+      },
+      "response_receipt": null
+    },
+    "text_bundles": [
+      {
+        "bundle_id": "practice.recipient.v1",
+        "locale": "sv-SE",
+        "version": "2026-10-30.dpp-m01-m03",
+        "texts": {
+          "practice.action.cancel_booking": "Avboka",
+          "practice.action.correct_response": "Rätta mitt svar",
+          "practice.action.edit_note": "Ändra min privata anteckning",
+          "practice.action.more": "Visa fler",
+          "practice.action.open_rebooking": "Boka en ny tid",
+          "practice.action.read_command": "Hämta registrerat utfall",
+          "practice.action.respond": "Skicka svar",
+          "practice.action.view_booking": "Visa bokningen",
+          "practice.action.view_receipt": "Visa kvittot",
+          "practice.action.view_response": "Visa mitt svar",
+          "practice.action.withdraw_response": "Ta tillbaka mitt svar",
+          "practice.answer.no": "Nej",
+          "practice.answer.yes": "Ja",
+          "practice.booking.awaiting_response": "Sessionens sluttid är nådd. Mottagaren kan lämna sitt svar inom sju dagar från sluttiden.",
+          "practice.booking.booked": "Praktiktiden är bokad.",
+          "practice.booking.cancelled": "Bokningen är avbokad. En ny tid behöver bokas separat.",
+          "practice.booking.response_closed": "Tiden för ett nytt svar har gått ut.",
+          "practice.booking.response_received": "Mottagarens svar har registrerats.",
+          "practice.bookings.body": "Här finns dina praktikbokningar.",
+          "practice.bootstrap.recipient.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+          "practice.bootstrap.recipient.loading": "Hämtar underlaget…",
+          "practice.bootstrap.recipient.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+          "practice.bootstrap.recipient.retry": "Försök igen",
+          "practice.bootstrap.recipient.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+          "practice.command.recorded": "Din begäran är registrerad.",
+          "practice.confirmation.correction_recorded": "Din rättelse är registrerad.",
+          "practice.confirmation.counted": "Ditt svar är registrerat och har räknats som praktikbevis.",
+          "practice.confirmation.not_counted": "Ditt svar är sparat och räknas inte som praktikbekräftelse.",
+          "practice.confirmation.received_not_counted": "Ditt svar är mottaget men har ännu inte räknats. Du behöver inte svara igen.",
+          "practice.confirmation.recovery.recorded": "Aveli har tagit emot ärendet om underlaget.",
+          "practice.confirmation.recovery.required": "Underlaget behöver återställas av Aveli.",
+          "practice.confirmation.retry_pending": "Behandlingen återupptas automatiskt.",
+          "practice.confirmation.training_recorded": "Ditt svar är sparat som träning och räknas inte mot diplomkravet.",
+          "practice.contact.phone": "Telefonnummer",
+          "practice.error.access_denied": "Du har inte behörighet till detta.",
+          "practice.error.cancellation_closed": "Bokningen kan inte avbokas efter att sessionen har börjat.",
+          "practice.error.command_conflict": "Begäran har redan använts med ett annat innehåll. Hämta det registrerade utfallet.",
+          "practice.error.command_not_found": "Något registrerat utfall kunde inte hittas nu. Hämta igen eller återförsök samma begäran.",
+          "practice.error.late_positive_correction": "Svarstiden har gått ut. Du kan fortfarande ta tillbaka eller rätta ett tidigare svar utan att lägga till ett nytt praktikbevis.",
+          "practice.error.not_found": "Det du söker kunde inte hittas.",
+          "practice.error.note_too_long": "Anteckningen får innehålla högst 500 tecken.",
+          "practice.error.processing_unavailable": "Det går inte att bekräfta mottagningen nu. Hämta utfallet eller återförsök samma begäran.",
+          "practice.error.recipient_ineligible": "Du behöver ett aktivt konto och medlemskap för detta. Gratis medlemskap räcker.",
+          "practice.error.request_invalid": "Uppgifterna kunde inte läsas. Kontrollera de tillåtna fälten och försök igen.",
+          "practice.error.response_closed": "Det går inte längre att lämna ett nytt svar för den här sessionen.",
+          "practice.error.response_not_open": "Du kan svara från sessionens sluttid.",
+          "practice.error.revision_conflict": "Underlaget har ändrats. Hämta den senaste versionen innan du sparar igen.",
+          "practice.error.round_unavailable": "Praktik kan inte påbörjas i den här omgången. Hämta det aktuella läget.",
+          "practice.error.self_confirmation": "Du kan inte boka eller bekräfta din egen praktiksession.",
+          "practice.identity.unavailable": "Namnet är inte tillgängligt.",
+          "practice.note.help": "Högst 500 tecken. Anteckningen ingår inte i praktikbeviset och visas inte för eleven eller läraren.",
+          "practice.note.label": "Privat anteckning, frivillig",
+          "practice.note.saved": "Din privata anteckning är sparad.",
+          "practice.phone.hidden": "Telefonnummer visas inte för den här bokningen nu.",
+          "practice.phone.visible": "Ring sessionshållaren på numret som visas här.",
+          "practice.question.family_help": "Välj den grupp som passar övningen.",
+          "practice.question.family_limitation": "Intyget är din självdeklaration, inte verifierad släktskap. Praktikbeviset styrker inte att du saknar släktskap med sessionshållaren.",
+          "practice.question.held": "Hölls sessionen som bokat?",
+          "practice.question.not_family": "Jag intygar att jag inte är familjemedlem till sessionshållaren.",
+          "practice.question.recommend": "Skulle du rekommendera {provider_given_name} till en annan medlem?",
+          "practice.response.body": "Svara på de två frågorna och fyll i intyget. Du kan också lämna en privat anteckning.",
+          "practice.response.qualification_rule.legacy": "Ditt svar bedöms enligt den kravversion som gäller för bokningen.",
+          "practice.response.qualification_rule.qualified": "Du får delta för träning. För diplomkravet krävs bekräftelser från tre olika elever med giltigt diplom i samma utbildning eller från en lärare. Läraren kan tillhöra vilken utbildning som helst. Samma behörighetsgrund ska vara styrkt både när bokningen accepteras och när svaret lämnas.",
+          "practice.response.title": "Bekräfta din praktiksession"
+        },
+        "hash": "sha256:43d07af090c58416f46c76aa002099a0c0a0a25a35b68d95e12b16d6b27666d2"
+      }
+    ]
+  },
+  "cancel_command": {
+    "data": {
+      "command_id": "7bac5718-faae-562b-8f48-547675502dd4",
+      "state": "recorded",
+      "result": {
+        "kind": "resource",
+        "resource_kind": "booking",
+        "resource_ref": "1282f11e-b6a5-5080-ba7e-ef4d84670437"
+      },
+      "presentation": {
+        "body": "Din begäran är registrerad."
+      },
+      "actions": [
+        {
+          "kind": "read_command",
+          "target": {
+            "command_id": "7bac5718-faae-562b-8f48-547675502dd4"
+          },
+          "presentation": {
+            "label": "Hämta registrerat utfall"
+          }
+        }
+      ]
+    },
+    "text_bundles": [
+      {
+        "bundle_id": "practice.recipient.v1",
+        "locale": "sv-SE",
+        "version": "2026-10-30.dpp-m01-m03",
+        "texts": {
+          "practice.action.cancel_booking": "Avboka",
+          "practice.action.correct_response": "Rätta mitt svar",
+          "practice.action.edit_note": "Ändra min privata anteckning",
+          "practice.action.more": "Visa fler",
+          "practice.action.open_rebooking": "Boka en ny tid",
+          "practice.action.read_command": "Hämta registrerat utfall",
+          "practice.action.respond": "Skicka svar",
+          "practice.action.view_booking": "Visa bokningen",
+          "practice.action.view_receipt": "Visa kvittot",
+          "practice.action.view_response": "Visa mitt svar",
+          "practice.action.withdraw_response": "Ta tillbaka mitt svar",
+          "practice.answer.no": "Nej",
+          "practice.answer.yes": "Ja",
+          "practice.booking.awaiting_response": "Sessionens sluttid är nådd. Mottagaren kan lämna sitt svar inom sju dagar från sluttiden.",
+          "practice.booking.booked": "Praktiktiden är bokad.",
+          "practice.booking.cancelled": "Bokningen är avbokad. En ny tid behöver bokas separat.",
+          "practice.booking.response_closed": "Tiden för ett nytt svar har gått ut.",
+          "practice.booking.response_received": "Mottagarens svar har registrerats.",
+          "practice.bookings.body": "Här finns dina praktikbokningar.",
+          "practice.bootstrap.recipient.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+          "practice.bootstrap.recipient.loading": "Hämtar underlaget…",
+          "practice.bootstrap.recipient.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+          "practice.bootstrap.recipient.retry": "Försök igen",
+          "practice.bootstrap.recipient.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+          "practice.command.recorded": "Din begäran är registrerad.",
+          "practice.confirmation.correction_recorded": "Din rättelse är registrerad.",
+          "practice.confirmation.counted": "Ditt svar är registrerat och har räknats som praktikbevis.",
+          "practice.confirmation.not_counted": "Ditt svar är sparat och räknas inte som praktikbekräftelse.",
+          "practice.confirmation.received_not_counted": "Ditt svar är mottaget men har ännu inte räknats. Du behöver inte svara igen.",
+          "practice.confirmation.recovery.recorded": "Aveli har tagit emot ärendet om underlaget.",
+          "practice.confirmation.recovery.required": "Underlaget behöver återställas av Aveli.",
+          "practice.confirmation.retry_pending": "Behandlingen återupptas automatiskt.",
+          "practice.confirmation.training_recorded": "Ditt svar är sparat som träning och räknas inte mot diplomkravet.",
+          "practice.contact.phone": "Telefonnummer",
+          "practice.error.access_denied": "Du har inte behörighet till detta.",
+          "practice.error.cancellation_closed": "Bokningen kan inte avbokas efter att sessionen har börjat.",
+          "practice.error.command_conflict": "Begäran har redan använts med ett annat innehåll. Hämta det registrerade utfallet.",
+          "practice.error.command_not_found": "Något registrerat utfall kunde inte hittas nu. Hämta igen eller återförsök samma begäran.",
+          "practice.error.late_positive_correction": "Svarstiden har gått ut. Du kan fortfarande ta tillbaka eller rätta ett tidigare svar utan att lägga till ett nytt praktikbevis.",
+          "practice.error.not_found": "Det du söker kunde inte hittas.",
+          "practice.error.note_too_long": "Anteckningen får innehålla högst 500 tecken.",
+          "practice.error.processing_unavailable": "Det går inte att bekräfta mottagningen nu. Hämta utfallet eller återförsök samma begäran.",
+          "practice.error.recipient_ineligible": "Du behöver ett aktivt konto och medlemskap för detta. Gratis medlemskap räcker.",
+          "practice.error.request_invalid": "Uppgifterna kunde inte läsas. Kontrollera de tillåtna fälten och försök igen.",
+          "practice.error.response_closed": "Det går inte längre att lämna ett nytt svar för den här sessionen.",
+          "practice.error.response_not_open": "Du kan svara från sessionens sluttid.",
+          "practice.error.revision_conflict": "Underlaget har ändrats. Hämta den senaste versionen innan du sparar igen.",
+          "practice.error.round_unavailable": "Praktik kan inte påbörjas i den här omgången. Hämta det aktuella läget.",
+          "practice.error.self_confirmation": "Du kan inte boka eller bekräfta din egen praktiksession.",
+          "practice.identity.unavailable": "Namnet är inte tillgängligt.",
+          "practice.note.help": "Högst 500 tecken. Anteckningen ingår inte i praktikbeviset och visas inte för eleven eller läraren.",
+          "practice.note.label": "Privat anteckning, frivillig",
+          "practice.note.saved": "Din privata anteckning är sparad.",
+          "practice.phone.hidden": "Telefonnummer visas inte för den här bokningen nu.",
+          "practice.phone.visible": "Ring sessionshållaren på numret som visas här.",
+          "practice.question.family_help": "Välj den grupp som passar övningen.",
+          "practice.question.family_limitation": "Intyget är din självdeklaration, inte verifierad släktskap. Praktikbeviset styrker inte att du saknar släktskap med sessionshållaren.",
+          "practice.question.held": "Hölls sessionen som bokat?",
+          "practice.question.not_family": "Jag intygar att jag inte är familjemedlem till sessionshållaren.",
+          "practice.question.recommend": "Skulle du rekommendera {provider_given_name} till en annan medlem?",
+          "practice.response.body": "Svara på de två frågorna och fyll i intyget. Du kan också lämna en privat anteckning.",
+          "practice.response.qualification_rule.legacy": "Ditt svar bedöms enligt den kravversion som gäller för bokningen.",
+          "practice.response.qualification_rule.qualified": "Du får delta för träning. För diplomkravet krävs bekräftelser från tre olika elever med giltigt diplom i samma utbildning eller från en lärare. Läraren kan tillhöra vilken utbildning som helst. Samma behörighetsgrund ska vara styrkt både när bokningen accepteras och när svaret lämnas.",
+          "practice.response.title": "Bekräfta din praktiksession"
+        },
+        "hash": "sha256:43d07af090c58416f46c76aa002099a0c0a0a25a35b68d95e12b16d6b27666d2"
+      }
+    ]
+  },
+  "invitation_token": "fixture-only",
+  "booking_actor": "ae00c88e-a4bf-54fa-95e9-47735905f8d0",
+  "accept_command_id": "f31091e5-1921-5063-b5f5-309475d8d70c",
+  "cancel_command_id": "7bac5718-faae-562b-8f48-547675502dd4",
+  "response_empty": {
+    "data": {
+      "booking_ref": "26886d2a-2348-5a99-851f-45e666215d94",
+      "qualification_round_ref": "471c1d05-31af-5dd8-8ee0-096ab6ff499c",
+      "qualification_rule_presentation": {
+        "body": "Du får delta för träning. För diplomkravet krävs bekräftelser från tre olika elever med giltigt diplom i samma utbildning eller från en lärare. Läraren kan tillhöra vilken utbildning som helst. Samma behörighetsgrund ska vara styrkt både när bokningen accepteras och när svaret lämnas."
+      },
+      "questions": {
+        "held_as_booked": "Hölls sessionen som bokat?",
+        "recommends_provider": "Skulle du rekommendera Testnamn till en annan medlem?",
+        "note_label": "Privat anteckning, frivillig",
+        "note_help": "Högst 500 tecken. Anteckningen ingår inte i praktikbeviset och visas inte för eleven eller läraren.",
+        "answer_options": {
+          "yes": "Ja",
+          "no": "Nej"
+        }
+      },
+      "family_attestation": {
+        "control": "checkbox",
+        "default_checked": false,
+        "label": "Jag intygar att jag inte är familjemedlem till sessionshållaren.",
+        "help": "Välj den grupp som passar övningen.",
+        "limitation": "Intyget är din självdeklaration, inte verifierad släktskap. Praktikbeviset styrker inte att du saknar släktskap med sessionshållaren."
+      },
+      "latest_response": null,
+      "latest_receipt": null,
+      "presentation": {
+        "body": "Svara på de två frågorna och fyll i intyget. Du kan också lämna en privat anteckning.",
+        "title": "Bekräfta din praktiksession"
+      },
+      "actions": [
+        {
+          "kind": "respond",
+          "target": {
+            "booking_ref": "26886d2a-2348-5a99-851f-45e666215d94"
+          },
+          "presentation": {
+            "label": "Skicka svar"
+          }
+        }
+      ]
+    },
+    "text_bundles": [
+      {
+        "bundle_id": "practice.recipient.v1",
+        "locale": "sv-SE",
+        "version": "2026-10-30.dpp-m01-m03",
+        "texts": {
+          "practice.action.cancel_booking": "Avboka",
+          "practice.action.correct_response": "Rätta mitt svar",
+          "practice.action.edit_note": "Ändra min privata anteckning",
+          "practice.action.more": "Visa fler",
+          "practice.action.open_rebooking": "Boka en ny tid",
+          "practice.action.read_command": "Hämta registrerat utfall",
+          "practice.action.respond": "Skicka svar",
+          "practice.action.view_booking": "Visa bokningen",
+          "practice.action.view_receipt": "Visa kvittot",
+          "practice.action.view_response": "Visa mitt svar",
+          "practice.action.withdraw_response": "Ta tillbaka mitt svar",
+          "practice.answer.no": "Nej",
+          "practice.answer.yes": "Ja",
+          "practice.booking.awaiting_response": "Sessionens sluttid är nådd. Mottagaren kan lämna sitt svar inom sju dagar från sluttiden.",
+          "practice.booking.booked": "Praktiktiden är bokad.",
+          "practice.booking.cancelled": "Bokningen är avbokad. En ny tid behöver bokas separat.",
+          "practice.booking.response_closed": "Tiden för ett nytt svar har gått ut.",
+          "practice.booking.response_received": "Mottagarens svar har registrerats.",
+          "practice.bookings.body": "Här finns dina praktikbokningar.",
+          "practice.bootstrap.recipient.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+          "practice.bootstrap.recipient.loading": "Hämtar underlaget…",
+          "practice.bootstrap.recipient.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+          "practice.bootstrap.recipient.retry": "Försök igen",
+          "practice.bootstrap.recipient.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+          "practice.command.recorded": "Din begäran är registrerad.",
+          "practice.confirmation.correction_recorded": "Din rättelse är registrerad.",
+          "practice.confirmation.counted": "Ditt svar är registrerat och har räknats som praktikbevis.",
+          "practice.confirmation.not_counted": "Ditt svar är sparat och räknas inte som praktikbekräftelse.",
+          "practice.confirmation.received_not_counted": "Ditt svar är mottaget men har ännu inte räknats. Du behöver inte svara igen.",
+          "practice.confirmation.recovery.recorded": "Aveli har tagit emot ärendet om underlaget.",
+          "practice.confirmation.recovery.required": "Underlaget behöver återställas av Aveli.",
+          "practice.confirmation.retry_pending": "Behandlingen återupptas automatiskt.",
+          "practice.confirmation.training_recorded": "Ditt svar är sparat som träning och räknas inte mot diplomkravet.",
+          "practice.contact.phone": "Telefonnummer",
+          "practice.error.access_denied": "Du har inte behörighet till detta.",
+          "practice.error.cancellation_closed": "Bokningen kan inte avbokas efter att sessionen har börjat.",
+          "practice.error.command_conflict": "Begäran har redan använts med ett annat innehåll. Hämta det registrerade utfallet.",
+          "practice.error.command_not_found": "Något registrerat utfall kunde inte hittas nu. Hämta igen eller återförsök samma begäran.",
+          "practice.error.late_positive_correction": "Svarstiden har gått ut. Du kan fortfarande ta tillbaka eller rätta ett tidigare svar utan att lägga till ett nytt praktikbevis.",
+          "practice.error.not_found": "Det du söker kunde inte hittas.",
+          "practice.error.note_too_long": "Anteckningen får innehålla högst 500 tecken.",
+          "practice.error.processing_unavailable": "Det går inte att bekräfta mottagningen nu. Hämta utfallet eller återförsök samma begäran.",
+          "practice.error.recipient_ineligible": "Du behöver ett aktivt konto och medlemskap för detta. Gratis medlemskap räcker.",
+          "practice.error.request_invalid": "Uppgifterna kunde inte läsas. Kontrollera de tillåtna fälten och försök igen.",
+          "practice.error.response_closed": "Det går inte längre att lämna ett nytt svar för den här sessionen.",
+          "practice.error.response_not_open": "Du kan svara från sessionens sluttid.",
+          "practice.error.revision_conflict": "Underlaget har ändrats. Hämta den senaste versionen innan du sparar igen.",
+          "practice.error.round_unavailable": "Praktik kan inte påbörjas i den här omgången. Hämta det aktuella läget.",
+          "practice.error.self_confirmation": "Du kan inte boka eller bekräfta din egen praktiksession.",
+          "practice.identity.unavailable": "Namnet är inte tillgängligt.",
+          "practice.note.help": "Högst 500 tecken. Anteckningen ingår inte i praktikbeviset och visas inte för eleven eller läraren.",
+          "practice.note.label": "Privat anteckning, frivillig",
+          "practice.note.saved": "Din privata anteckning är sparad.",
+          "practice.phone.hidden": "Telefonnummer visas inte för den här bokningen nu.",
+          "practice.phone.visible": "Ring sessionshållaren på numret som visas här.",
+          "practice.question.family_help": "Välj den grupp som passar övningen.",
+          "practice.question.family_limitation": "Intyget är din självdeklaration, inte verifierad släktskap. Praktikbeviset styrker inte att du saknar släktskap med sessionshållaren.",
+          "practice.question.held": "Hölls sessionen som bokat?",
+          "practice.question.not_family": "Jag intygar att jag inte är familjemedlem till sessionshållaren.",
+          "practice.question.recommend": "Skulle du rekommendera {provider_given_name} till en annan medlem?",
+          "practice.response.body": "Svara på de två frågorna och fyll i intyget. Du kan också lämna en privat anteckning.",
+          "practice.response.qualification_rule.legacy": "Ditt svar bedöms enligt den kravversion som gäller för bokningen.",
+          "practice.response.qualification_rule.qualified": "Du får delta för träning. För diplomkravet krävs bekräftelser från tre olika elever med giltigt diplom i samma utbildning eller från en lärare. Läraren kan tillhöra vilken utbildning som helst. Samma behörighetsgrund ska vara styrkt både när bokningen accepteras och när svaret lämnas.",
+          "practice.response.title": "Bekräfta din praktiksession"
+        },
+        "hash": "sha256:43d07af090c58416f46c76aa002099a0c0a0a25a35b68d95e12b16d6b27666d2"
+      }
+    ]
+  },
+  "response_booking": {
+    "data": {
+      "booking_ref": "26886d2a-2348-5a99-851f-45e666215d94",
+      "qualification_round_ref": "471c1d05-31af-5dd8-8ee0-096ab6ff499c",
+      "starts_at": "2026-11-05T22:36:23.257763+01:00",
+      "ends_at": "2026-11-05T23:06:23.257763+01:00",
+      "schedule_display": "5 november 2026 kl. 22:36 (UTC+01:00) – 23:06 (UTC+01:00)",
+      "state": "awaiting_response",
+      "rebooks_booking_ref": null,
+      "presentation": {
+        "body": "Sessionens sluttid är nådd. Mottagaren kan lämna sitt svar inom sju dagar från sluttiden."
+      },
+      "actions": [
+        {
+          "kind": "view_booking",
+          "target": {
+            "booking_ref": "26886d2a-2348-5a99-851f-45e666215d94"
+          },
+          "presentation": {
+            "label": "Visa bokningen"
+          }
+        }
+      ],
+      "viewer": "recipient",
+      "provider_display_name": "Testnamn",
+      "provider_name_presentation": null,
+      "phone": {
+        "number": "+46701740605",
+        "visible_until": "2026-11-06T23:06:23.257763+01:00",
+        "label": "Telefonnummer"
+      },
+      "phone_presentation": {
+        "body": "Ring sessionshållaren på numret som visas här."
+      },
+      "response_receipt": null
+    },
+    "text_bundles": [
+      {
+        "bundle_id": "practice.recipient.v1",
+        "locale": "sv-SE",
+        "version": "2026-10-30.dpp-m01-m03",
+        "texts": {
+          "practice.action.cancel_booking": "Avboka",
+          "practice.action.correct_response": "Rätta mitt svar",
+          "practice.action.edit_note": "Ändra min privata anteckning",
+          "practice.action.more": "Visa fler",
+          "practice.action.open_rebooking": "Boka en ny tid",
+          "practice.action.read_command": "Hämta registrerat utfall",
+          "practice.action.respond": "Skicka svar",
+          "practice.action.view_booking": "Visa bokningen",
+          "practice.action.view_receipt": "Visa kvittot",
+          "practice.action.view_response": "Visa mitt svar",
+          "practice.action.withdraw_response": "Ta tillbaka mitt svar",
+          "practice.answer.no": "Nej",
+          "practice.answer.yes": "Ja",
+          "practice.booking.awaiting_response": "Sessionens sluttid är nådd. Mottagaren kan lämna sitt svar inom sju dagar från sluttiden.",
+          "practice.booking.booked": "Praktiktiden är bokad.",
+          "practice.booking.cancelled": "Bokningen är avbokad. En ny tid behöver bokas separat.",
+          "practice.booking.response_closed": "Tiden för ett nytt svar har gått ut.",
+          "practice.booking.response_received": "Mottagarens svar har registrerats.",
+          "practice.bookings.body": "Här finns dina praktikbokningar.",
+          "practice.bootstrap.recipient.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+          "practice.bootstrap.recipient.loading": "Hämtar underlaget…",
+          "practice.bootstrap.recipient.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+          "practice.bootstrap.recipient.retry": "Försök igen",
+          "practice.bootstrap.recipient.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+          "practice.command.recorded": "Din begäran är registrerad.",
+          "practice.confirmation.correction_recorded": "Din rättelse är registrerad.",
+          "practice.confirmation.counted": "Ditt svar är registrerat och har räknats som praktikbevis.",
+          "practice.confirmation.not_counted": "Ditt svar är sparat och räknas inte som praktikbekräftelse.",
+          "practice.confirmation.received_not_counted": "Ditt svar är mottaget men har ännu inte räknats. Du behöver inte svara igen.",
+          "practice.confirmation.recovery.recorded": "Aveli har tagit emot ärendet om underlaget.",
+          "practice.confirmation.recovery.required": "Underlaget behöver återställas av Aveli.",
+          "practice.confirmation.retry_pending": "Behandlingen återupptas automatiskt.",
+          "practice.confirmation.training_recorded": "Ditt svar är sparat som träning och räknas inte mot diplomkravet.",
+          "practice.contact.phone": "Telefonnummer",
+          "practice.error.access_denied": "Du har inte behörighet till detta.",
+          "practice.error.cancellation_closed": "Bokningen kan inte avbokas efter att sessionen har börjat.",
+          "practice.error.command_conflict": "Begäran har redan använts med ett annat innehåll. Hämta det registrerade utfallet.",
+          "practice.error.command_not_found": "Något registrerat utfall kunde inte hittas nu. Hämta igen eller återförsök samma begäran.",
+          "practice.error.late_positive_correction": "Svarstiden har gått ut. Du kan fortfarande ta tillbaka eller rätta ett tidigare svar utan att lägga till ett nytt praktikbevis.",
+          "practice.error.not_found": "Det du söker kunde inte hittas.",
+          "practice.error.note_too_long": "Anteckningen får innehålla högst 500 tecken.",
+          "practice.error.processing_unavailable": "Det går inte att bekräfta mottagningen nu. Hämta utfallet eller återförsök samma begäran.",
+          "practice.error.recipient_ineligible": "Du behöver ett aktivt konto och medlemskap för detta. Gratis medlemskap räcker.",
+          "practice.error.request_invalid": "Uppgifterna kunde inte läsas. Kontrollera de tillåtna fälten och försök igen.",
+          "practice.error.response_closed": "Det går inte längre att lämna ett nytt svar för den här sessionen.",
+          "practice.error.response_not_open": "Du kan svara från sessionens sluttid.",
+          "practice.error.revision_conflict": "Underlaget har ändrats. Hämta den senaste versionen innan du sparar igen.",
+          "practice.error.round_unavailable": "Praktik kan inte påbörjas i den här omgången. Hämta det aktuella läget.",
+          "practice.error.self_confirmation": "Du kan inte boka eller bekräfta din egen praktiksession.",
+          "practice.identity.unavailable": "Namnet är inte tillgängligt.",
+          "practice.note.help": "Högst 500 tecken. Anteckningen ingår inte i praktikbeviset och visas inte för eleven eller läraren.",
+          "practice.note.label": "Privat anteckning, frivillig",
+          "practice.note.saved": "Din privata anteckning är sparad.",
+          "practice.phone.hidden": "Telefonnummer visas inte för den här bokningen nu.",
+          "practice.phone.visible": "Ring sessionshållaren på numret som visas här.",
+          "practice.question.family_help": "Välj den grupp som passar övningen.",
+          "practice.question.family_limitation": "Intyget är din självdeklaration, inte verifierad släktskap. Praktikbeviset styrker inte att du saknar släktskap med sessionshållaren.",
+          "practice.question.held": "Hölls sessionen som bokat?",
+          "practice.question.not_family": "Jag intygar att jag inte är familjemedlem till sessionshållaren.",
+          "practice.question.recommend": "Skulle du rekommendera {provider_given_name} till en annan medlem?",
+          "practice.response.body": "Svara på de två frågorna och fyll i intyget. Du kan också lämna en privat anteckning.",
+          "practice.response.qualification_rule.legacy": "Ditt svar bedöms enligt den kravversion som gäller för bokningen.",
+          "practice.response.qualification_rule.qualified": "Du får delta för träning. För diplomkravet krävs bekräftelser från tre olika elever med giltigt diplom i samma utbildning eller från en lärare. Läraren kan tillhöra vilken utbildning som helst. Samma behörighetsgrund ska vara styrkt både när bokningen accepteras och när svaret lämnas.",
+          "practice.response.title": "Bekräfta din praktiksession"
+        },
+        "hash": "sha256:43d07af090c58416f46c76aa002099a0c0a0a25a35b68d95e12b16d6b27666d2"
+      }
+    ]
+  },
+  "training_receipt": {
+    "data": {
+      "receipt_ref": "0e81e155-2de0-50d7-9f42-4f5271626445",
+      "received_at": "2026-11-06T00:06:23.312495+01:00",
+      "qualification_round_ref": "471c1d05-31af-5dd8-8ee0-096ab6ff499c",
+      "state": "not_counted",
+      "presentation": {
+        "body": "Ditt svar är sparat som träning och räknas inte mot diplomkravet."
+      }
+    },
+    "text_bundles": [
+      {
+        "bundle_id": "practice.recipient.v1",
+        "locale": "sv-SE",
+        "version": "2026-10-30.dpp-m01-m03",
+        "texts": {
+          "practice.action.cancel_booking": "Avboka",
+          "practice.action.correct_response": "Rätta mitt svar",
+          "practice.action.edit_note": "Ändra min privata anteckning",
+          "practice.action.more": "Visa fler",
+          "practice.action.open_rebooking": "Boka en ny tid",
+          "practice.action.read_command": "Hämta registrerat utfall",
+          "practice.action.respond": "Skicka svar",
+          "practice.action.view_booking": "Visa bokningen",
+          "practice.action.view_receipt": "Visa kvittot",
+          "practice.action.view_response": "Visa mitt svar",
+          "practice.action.withdraw_response": "Ta tillbaka mitt svar",
+          "practice.answer.no": "Nej",
+          "practice.answer.yes": "Ja",
+          "practice.booking.awaiting_response": "Sessionens sluttid är nådd. Mottagaren kan lämna sitt svar inom sju dagar från sluttiden.",
+          "practice.booking.booked": "Praktiktiden är bokad.",
+          "practice.booking.cancelled": "Bokningen är avbokad. En ny tid behöver bokas separat.",
+          "practice.booking.response_closed": "Tiden för ett nytt svar har gått ut.",
+          "practice.booking.response_received": "Mottagarens svar har registrerats.",
+          "practice.bookings.body": "Här finns dina praktikbokningar.",
+          "practice.bootstrap.recipient.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+          "practice.bootstrap.recipient.loading": "Hämtar underlaget…",
+          "practice.bootstrap.recipient.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+          "practice.bootstrap.recipient.retry": "Försök igen",
+          "practice.bootstrap.recipient.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+          "practice.command.recorded": "Din begäran är registrerad.",
+          "practice.confirmation.correction_recorded": "Din rättelse är registrerad.",
+          "practice.confirmation.counted": "Ditt svar är registrerat och har räknats som praktikbevis.",
+          "practice.confirmation.not_counted": "Ditt svar är sparat och räknas inte som praktikbekräftelse.",
+          "practice.confirmation.received_not_counted": "Ditt svar är mottaget men har ännu inte räknats. Du behöver inte svara igen.",
+          "practice.confirmation.recovery.recorded": "Aveli har tagit emot ärendet om underlaget.",
+          "practice.confirmation.recovery.required": "Underlaget behöver återställas av Aveli.",
+          "practice.confirmation.retry_pending": "Behandlingen återupptas automatiskt.",
+          "practice.confirmation.training_recorded": "Ditt svar är sparat som träning och räknas inte mot diplomkravet.",
+          "practice.contact.phone": "Telefonnummer",
+          "practice.error.access_denied": "Du har inte behörighet till detta.",
+          "practice.error.cancellation_closed": "Bokningen kan inte avbokas efter att sessionen har börjat.",
+          "practice.error.command_conflict": "Begäran har redan använts med ett annat innehåll. Hämta det registrerade utfallet.",
+          "practice.error.command_not_found": "Något registrerat utfall kunde inte hittas nu. Hämta igen eller återförsök samma begäran.",
+          "practice.error.late_positive_correction": "Svarstiden har gått ut. Du kan fortfarande ta tillbaka eller rätta ett tidigare svar utan att lägga till ett nytt praktikbevis.",
+          "practice.error.not_found": "Det du söker kunde inte hittas.",
+          "practice.error.note_too_long": "Anteckningen får innehålla högst 500 tecken.",
+          "practice.error.processing_unavailable": "Det går inte att bekräfta mottagningen nu. Hämta utfallet eller återförsök samma begäran.",
+          "practice.error.recipient_ineligible": "Du behöver ett aktivt konto och medlemskap för detta. Gratis medlemskap räcker.",
+          "practice.error.request_invalid": "Uppgifterna kunde inte läsas. Kontrollera de tillåtna fälten och försök igen.",
+          "practice.error.response_closed": "Det går inte längre att lämna ett nytt svar för den här sessionen.",
+          "practice.error.response_not_open": "Du kan svara från sessionens sluttid.",
+          "practice.error.revision_conflict": "Underlaget har ändrats. Hämta den senaste versionen innan du sparar igen.",
+          "practice.error.round_unavailable": "Praktik kan inte påbörjas i den här omgången. Hämta det aktuella läget.",
+          "practice.error.self_confirmation": "Du kan inte boka eller bekräfta din egen praktiksession.",
+          "practice.identity.unavailable": "Namnet är inte tillgängligt.",
+          "practice.note.help": "Högst 500 tecken. Anteckningen ingår inte i praktikbeviset och visas inte för eleven eller läraren.",
+          "practice.note.label": "Privat anteckning, frivillig",
+          "practice.note.saved": "Din privata anteckning är sparad.",
+          "practice.phone.hidden": "Telefonnummer visas inte för den här bokningen nu.",
+          "practice.phone.visible": "Ring sessionshållaren på numret som visas här.",
+          "practice.question.family_help": "Välj den grupp som passar övningen.",
+          "practice.question.family_limitation": "Intyget är din självdeklaration, inte verifierad släktskap. Praktikbeviset styrker inte att du saknar släktskap med sessionshållaren.",
+          "practice.question.held": "Hölls sessionen som bokat?",
+          "practice.question.not_family": "Jag intygar att jag inte är familjemedlem till sessionshållaren.",
+          "practice.question.recommend": "Skulle du rekommendera {provider_given_name} till en annan medlem?",
+          "practice.response.body": "Svara på de två frågorna och fyll i intyget. Du kan också lämna en privat anteckning.",
+          "practice.response.qualification_rule.legacy": "Ditt svar bedöms enligt den kravversion som gäller för bokningen.",
+          "practice.response.qualification_rule.qualified": "Du får delta för träning. För diplomkravet krävs bekräftelser från tre olika elever med giltigt diplom i samma utbildning eller från en lärare. Läraren kan tillhöra vilken utbildning som helst. Samma behörighetsgrund ska vara styrkt både när bokningen accepteras och när svaret lämnas.",
+          "practice.response.title": "Bekräfta din praktiksession"
+        },
+        "hash": "sha256:43d07af090c58416f46c76aa002099a0c0a0a25a35b68d95e12b16d6b27666d2"
+      }
+    ]
+  },
+  "response_command": {
+    "data": {
+      "command_id": "d07f7233-d9c0-5ca7-b0f1-763f5bfe639d",
+      "state": "recorded",
+      "result": {
+        "kind": "response_receipt",
+        "receipt": {
+          "receipt_ref": "0e81e155-2de0-50d7-9f42-4f5271626445",
+          "received_at": "2026-11-06T00:06:23.312495+01:00",
+          "qualification_round_ref": "471c1d05-31af-5dd8-8ee0-096ab6ff499c",
+          "state": "not_counted",
+          "presentation": {
+            "body": "Ditt svar är sparat som träning och räknas inte mot diplomkravet."
+          }
+        }
+      },
+      "presentation": {
+        "body": "Din begäran är registrerad."
+      },
+      "actions": [
+        {
+          "kind": "read_command",
+          "target": {
+            "command_id": "d07f7233-d9c0-5ca7-b0f1-763f5bfe639d"
+          },
+          "presentation": {
+            "label": "Hämta registrerat utfall"
+          }
+        }
+      ]
+    },
+    "text_bundles": [
+      {
+        "bundle_id": "practice.recipient.v1",
+        "locale": "sv-SE",
+        "version": "2026-10-30.dpp-m01-m03",
+        "texts": {
+          "practice.action.cancel_booking": "Avboka",
+          "practice.action.correct_response": "Rätta mitt svar",
+          "practice.action.edit_note": "Ändra min privata anteckning",
+          "practice.action.more": "Visa fler",
+          "practice.action.open_rebooking": "Boka en ny tid",
+          "practice.action.read_command": "Hämta registrerat utfall",
+          "practice.action.respond": "Skicka svar",
+          "practice.action.view_booking": "Visa bokningen",
+          "practice.action.view_receipt": "Visa kvittot",
+          "practice.action.view_response": "Visa mitt svar",
+          "practice.action.withdraw_response": "Ta tillbaka mitt svar",
+          "practice.answer.no": "Nej",
+          "practice.answer.yes": "Ja",
+          "practice.booking.awaiting_response": "Sessionens sluttid är nådd. Mottagaren kan lämna sitt svar inom sju dagar från sluttiden.",
+          "practice.booking.booked": "Praktiktiden är bokad.",
+          "practice.booking.cancelled": "Bokningen är avbokad. En ny tid behöver bokas separat.",
+          "practice.booking.response_closed": "Tiden för ett nytt svar har gått ut.",
+          "practice.booking.response_received": "Mottagarens svar har registrerats.",
+          "practice.bookings.body": "Här finns dina praktikbokningar.",
+          "practice.bootstrap.recipient.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+          "practice.bootstrap.recipient.loading": "Hämtar underlaget…",
+          "practice.bootstrap.recipient.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+          "practice.bootstrap.recipient.retry": "Försök igen",
+          "practice.bootstrap.recipient.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+          "practice.command.recorded": "Din begäran är registrerad.",
+          "practice.confirmation.correction_recorded": "Din rättelse är registrerad.",
+          "practice.confirmation.counted": "Ditt svar är registrerat och har räknats som praktikbevis.",
+          "practice.confirmation.not_counted": "Ditt svar är sparat och räknas inte som praktikbekräftelse.",
+          "practice.confirmation.received_not_counted": "Ditt svar är mottaget men har ännu inte räknats. Du behöver inte svara igen.",
+          "practice.confirmation.recovery.recorded": "Aveli har tagit emot ärendet om underlaget.",
+          "practice.confirmation.recovery.required": "Underlaget behöver återställas av Aveli.",
+          "practice.confirmation.retry_pending": "Behandlingen återupptas automatiskt.",
+          "practice.confirmation.training_recorded": "Ditt svar är sparat som träning och räknas inte mot diplomkravet.",
+          "practice.contact.phone": "Telefonnummer",
+          "practice.error.access_denied": "Du har inte behörighet till detta.",
+          "practice.error.cancellation_closed": "Bokningen kan inte avbokas efter att sessionen har börjat.",
+          "practice.error.command_conflict": "Begäran har redan använts med ett annat innehåll. Hämta det registrerade utfallet.",
+          "practice.error.command_not_found": "Något registrerat utfall kunde inte hittas nu. Hämta igen eller återförsök samma begäran.",
+          "practice.error.late_positive_correction": "Svarstiden har gått ut. Du kan fortfarande ta tillbaka eller rätta ett tidigare svar utan att lägga till ett nytt praktikbevis.",
+          "practice.error.not_found": "Det du söker kunde inte hittas.",
+          "practice.error.note_too_long": "Anteckningen får innehålla högst 500 tecken.",
+          "practice.error.processing_unavailable": "Det går inte att bekräfta mottagningen nu. Hämta utfallet eller återförsök samma begäran.",
+          "practice.error.recipient_ineligible": "Du behöver ett aktivt konto och medlemskap för detta. Gratis medlemskap räcker.",
+          "practice.error.request_invalid": "Uppgifterna kunde inte läsas. Kontrollera de tillåtna fälten och försök igen.",
+          "practice.error.response_closed": "Det går inte längre att lämna ett nytt svar för den här sessionen.",
+          "practice.error.response_not_open": "Du kan svara från sessionens sluttid.",
+          "practice.error.revision_conflict": "Underlaget har ändrats. Hämta den senaste versionen innan du sparar igen.",
+          "practice.error.round_unavailable": "Praktik kan inte påbörjas i den här omgången. Hämta det aktuella läget.",
+          "practice.error.self_confirmation": "Du kan inte boka eller bekräfta din egen praktiksession.",
+          "practice.identity.unavailable": "Namnet är inte tillgängligt.",
+          "practice.note.help": "Högst 500 tecken. Anteckningen ingår inte i praktikbeviset och visas inte för eleven eller läraren.",
+          "practice.note.label": "Privat anteckning, frivillig",
+          "practice.note.saved": "Din privata anteckning är sparad.",
+          "practice.phone.hidden": "Telefonnummer visas inte för den här bokningen nu.",
+          "practice.phone.visible": "Ring sessionshållaren på numret som visas här.",
+          "practice.question.family_help": "Välj den grupp som passar övningen.",
+          "practice.question.family_limitation": "Intyget är din självdeklaration, inte verifierad släktskap. Praktikbeviset styrker inte att du saknar släktskap med sessionshållaren.",
+          "practice.question.held": "Hölls sessionen som bokat?",
+          "practice.question.not_family": "Jag intygar att jag inte är familjemedlem till sessionshållaren.",
+          "practice.question.recommend": "Skulle du rekommendera {provider_given_name} till en annan medlem?",
+          "practice.response.body": "Svara på de två frågorna och fyll i intyget. Du kan också lämna en privat anteckning.",
+          "practice.response.qualification_rule.legacy": "Ditt svar bedöms enligt den kravversion som gäller för bokningen.",
+          "practice.response.qualification_rule.qualified": "Du får delta för träning. För diplomkravet krävs bekräftelser från tre olika elever med giltigt diplom i samma utbildning eller från en lärare. Läraren kan tillhöra vilken utbildning som helst. Samma behörighetsgrund ska vara styrkt både när bokningen accepteras och när svaret lämnas.",
+          "practice.response.title": "Bekräfta din praktiksession"
+        },
+        "hash": "sha256:43d07af090c58416f46c76aa002099a0c0a0a25a35b68d95e12b16d6b27666d2"
+      }
+    ]
+  },
+  "response_submitted": {
+    "data": {
+      "booking_ref": "26886d2a-2348-5a99-851f-45e666215d94",
+      "qualification_round_ref": "471c1d05-31af-5dd8-8ee0-096ab6ff499c",
+      "qualification_rule_presentation": {
+        "body": "Du får delta för träning. För diplomkravet krävs bekräftelser från tre olika elever med giltigt diplom i samma utbildning eller från en lärare. Läraren kan tillhöra vilken utbildning som helst. Samma behörighetsgrund ska vara styrkt både när bokningen accepteras och när svaret lämnas."
+      },
+      "questions": {
+        "held_as_booked": "Hölls sessionen som bokat?",
+        "recommends_provider": "Skulle du rekommendera Testnamn till en annan medlem?",
+        "note_label": "Privat anteckning, frivillig",
+        "note_help": "Högst 500 tecken. Anteckningen ingår inte i praktikbeviset och visas inte för eleven eller läraren.",
+        "answer_options": {
+          "yes": "Ja",
+          "no": "Nej"
+        }
+      },
+      "family_attestation": {
+        "control": "checkbox",
+        "default_checked": false,
+        "label": "Jag intygar att jag inte är familjemedlem till sessionshållaren.",
+        "help": "Välj den grupp som passar övningen.",
+        "limitation": "Intyget är din självdeklaration, inte verifierad släktskap. Praktikbeviset styrker inte att du saknar släktskap med sessionshållaren."
+      },
+      "latest_response": {
+        "withdrawn": false,
+        "response_ref": "7443e58f-b230-51de-8990-635a4c19a8a3",
+        "held_as_booked": true,
+        "recommends_provider": true,
+        "not_family_attestation": true,
+        "note": "Syntetisk egen anteckning.",
+        "note_revision_ref": "fe861af2-e9d5-5794-8340-97ab43516001"
+      },
+      "latest_receipt": {
+        "receipt_ref": "0e81e155-2de0-50d7-9f42-4f5271626445",
+        "received_at": "2026-11-06T00:06:23.312495+01:00",
+        "qualification_round_ref": "471c1d05-31af-5dd8-8ee0-096ab6ff499c",
+        "state": "not_counted",
+        "presentation": {
+          "body": "Ditt svar är sparat som träning och räknas inte mot diplomkravet."
+        }
+      },
+      "presentation": {
+        "body": "Svara på de två frågorna och fyll i intyget. Du kan också lämna en privat anteckning.",
+        "title": "Bekräfta din praktiksession"
+      },
+      "actions": [
+        {
+          "kind": "edit_note",
+          "target": {
+            "response_ref": "7443e58f-b230-51de-8990-635a4c19a8a3"
+          },
+          "presentation": {
+            "label": "Ändra min privata anteckning"
+          }
+        },
+        {
+          "kind": "correct_response",
+          "target": {
+            "response_ref": "7443e58f-b230-51de-8990-635a4c19a8a3"
+          },
+          "presentation": {
+            "label": "Rätta mitt svar"
+          }
+        },
+        {
+          "kind": "withdraw_response",
+          "target": {
+            "response_ref": "7443e58f-b230-51de-8990-635a4c19a8a3"
+          },
+          "presentation": {
+            "label": "Ta tillbaka mitt svar"
+          }
+        },
+        {
+          "kind": "view_receipt",
+          "target": {
+            "receipt_ref": "0e81e155-2de0-50d7-9f42-4f5271626445"
+          },
+          "presentation": {
+            "label": "Visa kvittot"
+          }
+        }
+      ]
+    },
+    "text_bundles": [
+      {
+        "bundle_id": "practice.recipient.v1",
+        "locale": "sv-SE",
+        "version": "2026-10-30.dpp-m01-m03",
+        "texts": {
+          "practice.action.cancel_booking": "Avboka",
+          "practice.action.correct_response": "Rätta mitt svar",
+          "practice.action.edit_note": "Ändra min privata anteckning",
+          "practice.action.more": "Visa fler",
+          "practice.action.open_rebooking": "Boka en ny tid",
+          "practice.action.read_command": "Hämta registrerat utfall",
+          "practice.action.respond": "Skicka svar",
+          "practice.action.view_booking": "Visa bokningen",
+          "practice.action.view_receipt": "Visa kvittot",
+          "practice.action.view_response": "Visa mitt svar",
+          "practice.action.withdraw_response": "Ta tillbaka mitt svar",
+          "practice.answer.no": "Nej",
+          "practice.answer.yes": "Ja",
+          "practice.booking.awaiting_response": "Sessionens sluttid är nådd. Mottagaren kan lämna sitt svar inom sju dagar från sluttiden.",
+          "practice.booking.booked": "Praktiktiden är bokad.",
+          "practice.booking.cancelled": "Bokningen är avbokad. En ny tid behöver bokas separat.",
+          "practice.booking.response_closed": "Tiden för ett nytt svar har gått ut.",
+          "practice.booking.response_received": "Mottagarens svar har registrerats.",
+          "practice.bookings.body": "Här finns dina praktikbokningar.",
+          "practice.bootstrap.recipient.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+          "practice.bootstrap.recipient.loading": "Hämtar underlaget…",
+          "practice.bootstrap.recipient.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+          "practice.bootstrap.recipient.retry": "Försök igen",
+          "practice.bootstrap.recipient.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+          "practice.command.recorded": "Din begäran är registrerad.",
+          "practice.confirmation.correction_recorded": "Din rättelse är registrerad.",
+          "practice.confirmation.counted": "Ditt svar är registrerat och har räknats som praktikbevis.",
+          "practice.confirmation.not_counted": "Ditt svar är sparat och räknas inte som praktikbekräftelse.",
+          "practice.confirmation.received_not_counted": "Ditt svar är mottaget men har ännu inte räknats. Du behöver inte svara igen.",
+          "practice.confirmation.recovery.recorded": "Aveli har tagit emot ärendet om underlaget.",
+          "practice.confirmation.recovery.required": "Underlaget behöver återställas av Aveli.",
+          "practice.confirmation.retry_pending": "Behandlingen återupptas automatiskt.",
+          "practice.confirmation.training_recorded": "Ditt svar är sparat som träning och räknas inte mot diplomkravet.",
+          "practice.contact.phone": "Telefonnummer",
+          "practice.error.access_denied": "Du har inte behörighet till detta.",
+          "practice.error.cancellation_closed": "Bokningen kan inte avbokas efter att sessionen har börjat.",
+          "practice.error.command_conflict": "Begäran har redan använts med ett annat innehåll. Hämta det registrerade utfallet.",
+          "practice.error.command_not_found": "Något registrerat utfall kunde inte hittas nu. Hämta igen eller återförsök samma begäran.",
+          "practice.error.late_positive_correction": "Svarstiden har gått ut. Du kan fortfarande ta tillbaka eller rätta ett tidigare svar utan att lägga till ett nytt praktikbevis.",
+          "practice.error.not_found": "Det du söker kunde inte hittas.",
+          "practice.error.note_too_long": "Anteckningen får innehålla högst 500 tecken.",
+          "practice.error.processing_unavailable": "Det går inte att bekräfta mottagningen nu. Hämta utfallet eller återförsök samma begäran.",
+          "practice.error.recipient_ineligible": "Du behöver ett aktivt konto och medlemskap för detta. Gratis medlemskap räcker.",
+          "practice.error.request_invalid": "Uppgifterna kunde inte läsas. Kontrollera de tillåtna fälten och försök igen.",
+          "practice.error.response_closed": "Det går inte längre att lämna ett nytt svar för den här sessionen.",
+          "practice.error.response_not_open": "Du kan svara från sessionens sluttid.",
+          "practice.error.revision_conflict": "Underlaget har ändrats. Hämta den senaste versionen innan du sparar igen.",
+          "practice.error.round_unavailable": "Praktik kan inte påbörjas i den här omgången. Hämta det aktuella läget.",
+          "practice.error.self_confirmation": "Du kan inte boka eller bekräfta din egen praktiksession.",
+          "practice.identity.unavailable": "Namnet är inte tillgängligt.",
+          "practice.note.help": "Högst 500 tecken. Anteckningen ingår inte i praktikbeviset och visas inte för eleven eller läraren.",
+          "practice.note.label": "Privat anteckning, frivillig",
+          "practice.note.saved": "Din privata anteckning är sparad.",
+          "practice.phone.hidden": "Telefonnummer visas inte för den här bokningen nu.",
+          "practice.phone.visible": "Ring sessionshållaren på numret som visas här.",
+          "practice.question.family_help": "Välj den grupp som passar övningen.",
+          "practice.question.family_limitation": "Intyget är din självdeklaration, inte verifierad släktskap. Praktikbeviset styrker inte att du saknar släktskap med sessionshållaren.",
+          "practice.question.held": "Hölls sessionen som bokat?",
+          "practice.question.not_family": "Jag intygar att jag inte är familjemedlem till sessionshållaren.",
+          "practice.question.recommend": "Skulle du rekommendera {provider_given_name} till en annan medlem?",
+          "practice.response.body": "Svara på de två frågorna och fyll i intyget. Du kan också lämna en privat anteckning.",
+          "practice.response.qualification_rule.legacy": "Ditt svar bedöms enligt den kravversion som gäller för bokningen.",
+          "practice.response.qualification_rule.qualified": "Du får delta för träning. För diplomkravet krävs bekräftelser från tre olika elever med giltigt diplom i samma utbildning eller från en lärare. Läraren kan tillhöra vilken utbildning som helst. Samma behörighetsgrund ska vara styrkt både när bokningen accepteras och när svaret lämnas.",
+          "practice.response.title": "Bekräfta din praktiksession"
+        },
+        "hash": "sha256:43d07af090c58416f46c76aa002099a0c0a0a25a35b68d95e12b16d6b27666d2"
+      }
+    ]
+  },
+  "note_receipt": {
+    "data": {
+      "state": "note_saved",
+      "response_ref": "7443e58f-b230-51de-8990-635a4c19a8a3",
+      "note_revision_ref": "1f767611-9f68-5ee1-a217-ede78fed51c0",
+      "received_at": "2026-11-06T00:06:23.574148+01:00",
+      "presentation": {
+        "body": "Din privata anteckning är sparad."
+      }
+    },
+    "text_bundles": [
+      {
+        "bundle_id": "practice.recipient.v1",
+        "locale": "sv-SE",
+        "version": "2026-10-30.dpp-m01-m03",
+        "texts": {
+          "practice.action.cancel_booking": "Avboka",
+          "practice.action.correct_response": "Rätta mitt svar",
+          "practice.action.edit_note": "Ändra min privata anteckning",
+          "practice.action.more": "Visa fler",
+          "practice.action.open_rebooking": "Boka en ny tid",
+          "practice.action.read_command": "Hämta registrerat utfall",
+          "practice.action.respond": "Skicka svar",
+          "practice.action.view_booking": "Visa bokningen",
+          "practice.action.view_receipt": "Visa kvittot",
+          "practice.action.view_response": "Visa mitt svar",
+          "practice.action.withdraw_response": "Ta tillbaka mitt svar",
+          "practice.answer.no": "Nej",
+          "practice.answer.yes": "Ja",
+          "practice.booking.awaiting_response": "Sessionens sluttid är nådd. Mottagaren kan lämna sitt svar inom sju dagar från sluttiden.",
+          "practice.booking.booked": "Praktiktiden är bokad.",
+          "practice.booking.cancelled": "Bokningen är avbokad. En ny tid behöver bokas separat.",
+          "practice.booking.response_closed": "Tiden för ett nytt svar har gått ut.",
+          "practice.booking.response_received": "Mottagarens svar har registrerats.",
+          "practice.bookings.body": "Här finns dina praktikbokningar.",
+          "practice.bootstrap.recipient.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+          "practice.bootstrap.recipient.loading": "Hämtar underlaget…",
+          "practice.bootstrap.recipient.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+          "practice.bootstrap.recipient.retry": "Försök igen",
+          "practice.bootstrap.recipient.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+          "practice.command.recorded": "Din begäran är registrerad.",
+          "practice.confirmation.correction_recorded": "Din rättelse är registrerad.",
+          "practice.confirmation.counted": "Ditt svar är registrerat och har räknats som praktikbevis.",
+          "practice.confirmation.not_counted": "Ditt svar är sparat och räknas inte som praktikbekräftelse.",
+          "practice.confirmation.received_not_counted": "Ditt svar är mottaget men har ännu inte räknats. Du behöver inte svara igen.",
+          "practice.confirmation.recovery.recorded": "Aveli har tagit emot ärendet om underlaget.",
+          "practice.confirmation.recovery.required": "Underlaget behöver återställas av Aveli.",
+          "practice.confirmation.retry_pending": "Behandlingen återupptas automatiskt.",
+          "practice.confirmation.training_recorded": "Ditt svar är sparat som träning och räknas inte mot diplomkravet.",
+          "practice.contact.phone": "Telefonnummer",
+          "practice.error.access_denied": "Du har inte behörighet till detta.",
+          "practice.error.cancellation_closed": "Bokningen kan inte avbokas efter att sessionen har börjat.",
+          "practice.error.command_conflict": "Begäran har redan använts med ett annat innehåll. Hämta det registrerade utfallet.",
+          "practice.error.command_not_found": "Något registrerat utfall kunde inte hittas nu. Hämta igen eller återförsök samma begäran.",
+          "practice.error.late_positive_correction": "Svarstiden har gått ut. Du kan fortfarande ta tillbaka eller rätta ett tidigare svar utan att lägga till ett nytt praktikbevis.",
+          "practice.error.not_found": "Det du söker kunde inte hittas.",
+          "practice.error.note_too_long": "Anteckningen får innehålla högst 500 tecken.",
+          "practice.error.processing_unavailable": "Det går inte att bekräfta mottagningen nu. Hämta utfallet eller återförsök samma begäran.",
+          "practice.error.recipient_ineligible": "Du behöver ett aktivt konto och medlemskap för detta. Gratis medlemskap räcker.",
+          "practice.error.request_invalid": "Uppgifterna kunde inte läsas. Kontrollera de tillåtna fälten och försök igen.",
+          "practice.error.response_closed": "Det går inte längre att lämna ett nytt svar för den här sessionen.",
+          "practice.error.response_not_open": "Du kan svara från sessionens sluttid.",
+          "practice.error.revision_conflict": "Underlaget har ändrats. Hämta den senaste versionen innan du sparar igen.",
+          "practice.error.round_unavailable": "Praktik kan inte påbörjas i den här omgången. Hämta det aktuella läget.",
+          "practice.error.self_confirmation": "Du kan inte boka eller bekräfta din egen praktiksession.",
+          "practice.identity.unavailable": "Namnet är inte tillgängligt.",
+          "practice.note.help": "Högst 500 tecken. Anteckningen ingår inte i praktikbeviset och visas inte för eleven eller läraren.",
+          "practice.note.label": "Privat anteckning, frivillig",
+          "practice.note.saved": "Din privata anteckning är sparad.",
+          "practice.phone.hidden": "Telefonnummer visas inte för den här bokningen nu.",
+          "practice.phone.visible": "Ring sessionshållaren på numret som visas här.",
+          "practice.question.family_help": "Välj den grupp som passar övningen.",
+          "practice.question.family_limitation": "Intyget är din självdeklaration, inte verifierad släktskap. Praktikbeviset styrker inte att du saknar släktskap med sessionshållaren.",
+          "practice.question.held": "Hölls sessionen som bokat?",
+          "practice.question.not_family": "Jag intygar att jag inte är familjemedlem till sessionshållaren.",
+          "practice.question.recommend": "Skulle du rekommendera {provider_given_name} till en annan medlem?",
+          "practice.response.body": "Svara på de två frågorna och fyll i intyget. Du kan också lämna en privat anteckning.",
+          "practice.response.qualification_rule.legacy": "Ditt svar bedöms enligt den kravversion som gäller för bokningen.",
+          "practice.response.qualification_rule.qualified": "Du får delta för träning. För diplomkravet krävs bekräftelser från tre olika elever med giltigt diplom i samma utbildning eller från en lärare. Läraren kan tillhöra vilken utbildning som helst. Samma behörighetsgrund ska vara styrkt både när bokningen accepteras och när svaret lämnas.",
+          "practice.response.title": "Bekräfta din praktiksession"
+        },
+        "hash": "sha256:43d07af090c58416f46c76aa002099a0c0a0a25a35b68d95e12b16d6b27666d2"
+      }
+    ]
+  },
+  "note_command": {
+    "data": {
+      "command_id": "9fd25012-2966-5e1b-8d23-a59ec3cc453d",
+      "state": "recorded",
+      "result": {
+        "kind": "note_revision",
+        "receipt": {
+          "state": "note_saved",
+          "response_ref": "7443e58f-b230-51de-8990-635a4c19a8a3",
+          "note_revision_ref": "1f767611-9f68-5ee1-a217-ede78fed51c0",
+          "received_at": "2026-11-06T00:06:23.574148+01:00",
+          "presentation": {
+            "body": "Din privata anteckning är sparad."
+          }
+        }
+      },
+      "presentation": {
+        "body": "Din begäran är registrerad."
+      },
+      "actions": [
+        {
+          "kind": "read_command",
+          "target": {
+            "command_id": "9fd25012-2966-5e1b-8d23-a59ec3cc453d"
+          },
+          "presentation": {
+            "label": "Hämta registrerat utfall"
+          }
+        }
+      ]
+    },
+    "text_bundles": [
+      {
+        "bundle_id": "practice.recipient.v1",
+        "locale": "sv-SE",
+        "version": "2026-10-30.dpp-m01-m03",
+        "texts": {
+          "practice.action.cancel_booking": "Avboka",
+          "practice.action.correct_response": "Rätta mitt svar",
+          "practice.action.edit_note": "Ändra min privata anteckning",
+          "practice.action.more": "Visa fler",
+          "practice.action.open_rebooking": "Boka en ny tid",
+          "practice.action.read_command": "Hämta registrerat utfall",
+          "practice.action.respond": "Skicka svar",
+          "practice.action.view_booking": "Visa bokningen",
+          "practice.action.view_receipt": "Visa kvittot",
+          "practice.action.view_response": "Visa mitt svar",
+          "practice.action.withdraw_response": "Ta tillbaka mitt svar",
+          "practice.answer.no": "Nej",
+          "practice.answer.yes": "Ja",
+          "practice.booking.awaiting_response": "Sessionens sluttid är nådd. Mottagaren kan lämna sitt svar inom sju dagar från sluttiden.",
+          "practice.booking.booked": "Praktiktiden är bokad.",
+          "practice.booking.cancelled": "Bokningen är avbokad. En ny tid behöver bokas separat.",
+          "practice.booking.response_closed": "Tiden för ett nytt svar har gått ut.",
+          "practice.booking.response_received": "Mottagarens svar har registrerats.",
+          "practice.bookings.body": "Här finns dina praktikbokningar.",
+          "practice.bootstrap.recipient.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+          "practice.bootstrap.recipient.loading": "Hämtar underlaget…",
+          "practice.bootstrap.recipient.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+          "practice.bootstrap.recipient.retry": "Försök igen",
+          "practice.bootstrap.recipient.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+          "practice.command.recorded": "Din begäran är registrerad.",
+          "practice.confirmation.correction_recorded": "Din rättelse är registrerad.",
+          "practice.confirmation.counted": "Ditt svar är registrerat och har räknats som praktikbevis.",
+          "practice.confirmation.not_counted": "Ditt svar är sparat och räknas inte som praktikbekräftelse.",
+          "practice.confirmation.received_not_counted": "Ditt svar är mottaget men har ännu inte räknats. Du behöver inte svara igen.",
+          "practice.confirmation.recovery.recorded": "Aveli har tagit emot ärendet om underlaget.",
+          "practice.confirmation.recovery.required": "Underlaget behöver återställas av Aveli.",
+          "practice.confirmation.retry_pending": "Behandlingen återupptas automatiskt.",
+          "practice.confirmation.training_recorded": "Ditt svar är sparat som träning och räknas inte mot diplomkravet.",
+          "practice.contact.phone": "Telefonnummer",
+          "practice.error.access_denied": "Du har inte behörighet till detta.",
+          "practice.error.cancellation_closed": "Bokningen kan inte avbokas efter att sessionen har börjat.",
+          "practice.error.command_conflict": "Begäran har redan använts med ett annat innehåll. Hämta det registrerade utfallet.",
+          "practice.error.command_not_found": "Något registrerat utfall kunde inte hittas nu. Hämta igen eller återförsök samma begäran.",
+          "practice.error.late_positive_correction": "Svarstiden har gått ut. Du kan fortfarande ta tillbaka eller rätta ett tidigare svar utan att lägga till ett nytt praktikbevis.",
+          "practice.error.not_found": "Det du söker kunde inte hittas.",
+          "practice.error.note_too_long": "Anteckningen får innehålla högst 500 tecken.",
+          "practice.error.processing_unavailable": "Det går inte att bekräfta mottagningen nu. Hämta utfallet eller återförsök samma begäran.",
+          "practice.error.recipient_ineligible": "Du behöver ett aktivt konto och medlemskap för detta. Gratis medlemskap räcker.",
+          "practice.error.request_invalid": "Uppgifterna kunde inte läsas. Kontrollera de tillåtna fälten och försök igen.",
+          "practice.error.response_closed": "Det går inte längre att lämna ett nytt svar för den här sessionen.",
+          "practice.error.response_not_open": "Du kan svara från sessionens sluttid.",
+          "practice.error.revision_conflict": "Underlaget har ändrats. Hämta den senaste versionen innan du sparar igen.",
+          "practice.error.round_unavailable": "Praktik kan inte påbörjas i den här omgången. Hämta det aktuella läget.",
+          "practice.error.self_confirmation": "Du kan inte boka eller bekräfta din egen praktiksession.",
+          "practice.identity.unavailable": "Namnet är inte tillgängligt.",
+          "practice.note.help": "Högst 500 tecken. Anteckningen ingår inte i praktikbeviset och visas inte för eleven eller läraren.",
+          "practice.note.label": "Privat anteckning, frivillig",
+          "practice.note.saved": "Din privata anteckning är sparad.",
+          "practice.phone.hidden": "Telefonnummer visas inte för den här bokningen nu.",
+          "practice.phone.visible": "Ring sessionshållaren på numret som visas här.",
+          "practice.question.family_help": "Välj den grupp som passar övningen.",
+          "practice.question.family_limitation": "Intyget är din självdeklaration, inte verifierad släktskap. Praktikbeviset styrker inte att du saknar släktskap med sessionshållaren.",
+          "practice.question.held": "Hölls sessionen som bokat?",
+          "practice.question.not_family": "Jag intygar att jag inte är familjemedlem till sessionshållaren.",
+          "practice.question.recommend": "Skulle du rekommendera {provider_given_name} till en annan medlem?",
+          "practice.response.body": "Svara på de två frågorna och fyll i intyget. Du kan också lämna en privat anteckning.",
+          "practice.response.qualification_rule.legacy": "Ditt svar bedöms enligt den kravversion som gäller för bokningen.",
+          "practice.response.qualification_rule.qualified": "Du får delta för träning. För diplomkravet krävs bekräftelser från tre olika elever med giltigt diplom i samma utbildning eller från en lärare. Läraren kan tillhöra vilken utbildning som helst. Samma behörighetsgrund ska vara styrkt både när bokningen accepteras och när svaret lämnas.",
+          "practice.response.title": "Bekräfta din praktiksession"
+        },
+        "hash": "sha256:43d07af090c58416f46c76aa002099a0c0a0a25a35b68d95e12b16d6b27666d2"
+      }
+    ]
+  },
+  "response_note_updated": {
+    "data": {
+      "booking_ref": "26886d2a-2348-5a99-851f-45e666215d94",
+      "qualification_round_ref": "471c1d05-31af-5dd8-8ee0-096ab6ff499c",
+      "qualification_rule_presentation": {
+        "body": "Du får delta för träning. För diplomkravet krävs bekräftelser från tre olika elever med giltigt diplom i samma utbildning eller från en lärare. Läraren kan tillhöra vilken utbildning som helst. Samma behörighetsgrund ska vara styrkt både när bokningen accepteras och när svaret lämnas."
+      },
+      "questions": {
+        "held_as_booked": "Hölls sessionen som bokat?",
+        "recommends_provider": "Skulle du rekommendera Testnamn till en annan medlem?",
+        "note_label": "Privat anteckning, frivillig",
+        "note_help": "Högst 500 tecken. Anteckningen ingår inte i praktikbeviset och visas inte för eleven eller läraren.",
+        "answer_options": {
+          "yes": "Ja",
+          "no": "Nej"
+        }
+      },
+      "family_attestation": {
+        "control": "checkbox",
+        "default_checked": false,
+        "label": "Jag intygar att jag inte är familjemedlem till sessionshållaren.",
+        "help": "Välj den grupp som passar övningen.",
+        "limitation": "Intyget är din självdeklaration, inte verifierad släktskap. Praktikbeviset styrker inte att du saknar släktskap med sessionshållaren."
+      },
+      "latest_response": {
+        "withdrawn": false,
+        "response_ref": "7443e58f-b230-51de-8990-635a4c19a8a3",
+        "held_as_booked": true,
+        "recommends_provider": true,
+        "not_family_attestation": true,
+        "note": "Synthetic document for a local test.",
+        "note_revision_ref": "1f767611-9f68-5ee1-a217-ede78fed51c0"
+      },
+      "latest_receipt": {
+        "receipt_ref": "0e81e155-2de0-50d7-9f42-4f5271626445",
+        "received_at": "2026-11-06T00:06:23.312495+01:00",
+        "qualification_round_ref": "471c1d05-31af-5dd8-8ee0-096ab6ff499c",
+        "state": "not_counted",
+        "presentation": {
+          "body": "Ditt svar är sparat som träning och räknas inte mot diplomkravet."
+        }
+      },
+      "presentation": {
+        "body": "Svara på de två frågorna och fyll i intyget. Du kan också lämna en privat anteckning.",
+        "title": "Bekräfta din praktiksession"
+      },
+      "actions": [
+        {
+          "kind": "edit_note",
+          "target": {
+            "response_ref": "7443e58f-b230-51de-8990-635a4c19a8a3"
+          },
+          "presentation": {
+            "label": "Ändra min privata anteckning"
+          }
+        },
+        {
+          "kind": "correct_response",
+          "target": {
+            "response_ref": "7443e58f-b230-51de-8990-635a4c19a8a3"
+          },
+          "presentation": {
+            "label": "Rätta mitt svar"
+          }
+        },
+        {
+          "kind": "withdraw_response",
+          "target": {
+            "response_ref": "7443e58f-b230-51de-8990-635a4c19a8a3"
+          },
+          "presentation": {
+            "label": "Ta tillbaka mitt svar"
+          }
+        },
+        {
+          "kind": "view_receipt",
+          "target": {
+            "receipt_ref": "0e81e155-2de0-50d7-9f42-4f5271626445"
+          },
+          "presentation": {
+            "label": "Visa kvittot"
+          }
+        }
+      ]
+    },
+    "text_bundles": [
+      {
+        "bundle_id": "practice.recipient.v1",
+        "locale": "sv-SE",
+        "version": "2026-10-30.dpp-m01-m03",
+        "texts": {
+          "practice.action.cancel_booking": "Avboka",
+          "practice.action.correct_response": "Rätta mitt svar",
+          "practice.action.edit_note": "Ändra min privata anteckning",
+          "practice.action.more": "Visa fler",
+          "practice.action.open_rebooking": "Boka en ny tid",
+          "practice.action.read_command": "Hämta registrerat utfall",
+          "practice.action.respond": "Skicka svar",
+          "practice.action.view_booking": "Visa bokningen",
+          "practice.action.view_receipt": "Visa kvittot",
+          "practice.action.view_response": "Visa mitt svar",
+          "practice.action.withdraw_response": "Ta tillbaka mitt svar",
+          "practice.answer.no": "Nej",
+          "practice.answer.yes": "Ja",
+          "practice.booking.awaiting_response": "Sessionens sluttid är nådd. Mottagaren kan lämna sitt svar inom sju dagar från sluttiden.",
+          "practice.booking.booked": "Praktiktiden är bokad.",
+          "practice.booking.cancelled": "Bokningen är avbokad. En ny tid behöver bokas separat.",
+          "practice.booking.response_closed": "Tiden för ett nytt svar har gått ut.",
+          "practice.booking.response_received": "Mottagarens svar har registrerats.",
+          "practice.bookings.body": "Här finns dina praktikbokningar.",
+          "practice.bootstrap.recipient.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+          "practice.bootstrap.recipient.loading": "Hämtar underlaget…",
+          "practice.bootstrap.recipient.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+          "practice.bootstrap.recipient.retry": "Försök igen",
+          "practice.bootstrap.recipient.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+          "practice.command.recorded": "Din begäran är registrerad.",
+          "practice.confirmation.correction_recorded": "Din rättelse är registrerad.",
+          "practice.confirmation.counted": "Ditt svar är registrerat och har räknats som praktikbevis.",
+          "practice.confirmation.not_counted": "Ditt svar är sparat och räknas inte som praktikbekräftelse.",
+          "practice.confirmation.received_not_counted": "Ditt svar är mottaget men har ännu inte räknats. Du behöver inte svara igen.",
+          "practice.confirmation.recovery.recorded": "Aveli har tagit emot ärendet om underlaget.",
+          "practice.confirmation.recovery.required": "Underlaget behöver återställas av Aveli.",
+          "practice.confirmation.retry_pending": "Behandlingen återupptas automatiskt.",
+          "practice.confirmation.training_recorded": "Ditt svar är sparat som träning och räknas inte mot diplomkravet.",
+          "practice.contact.phone": "Telefonnummer",
+          "practice.error.access_denied": "Du har inte behörighet till detta.",
+          "practice.error.cancellation_closed": "Bokningen kan inte avbokas efter att sessionen har börjat.",
+          "practice.error.command_conflict": "Begäran har redan använts med ett annat innehåll. Hämta det registrerade utfallet.",
+          "practice.error.command_not_found": "Något registrerat utfall kunde inte hittas nu. Hämta igen eller återförsök samma begäran.",
+          "practice.error.late_positive_correction": "Svarstiden har gått ut. Du kan fortfarande ta tillbaka eller rätta ett tidigare svar utan att lägga till ett nytt praktikbevis.",
+          "practice.error.not_found": "Det du söker kunde inte hittas.",
+          "practice.error.note_too_long": "Anteckningen får innehålla högst 500 tecken.",
+          "practice.error.processing_unavailable": "Det går inte att bekräfta mottagningen nu. Hämta utfallet eller återförsök samma begäran.",
+          "practice.error.recipient_ineligible": "Du behöver ett aktivt konto och medlemskap för detta. Gratis medlemskap räcker.",
+          "practice.error.request_invalid": "Uppgifterna kunde inte läsas. Kontrollera de tillåtna fälten och försök igen.",
+          "practice.error.response_closed": "Det går inte längre att lämna ett nytt svar för den här sessionen.",
+          "practice.error.response_not_open": "Du kan svara från sessionens sluttid.",
+          "practice.error.revision_conflict": "Underlaget har ändrats. Hämta den senaste versionen innan du sparar igen.",
+          "practice.error.round_unavailable": "Praktik kan inte påbörjas i den här omgången. Hämta det aktuella läget.",
+          "practice.error.self_confirmation": "Du kan inte boka eller bekräfta din egen praktiksession.",
+          "practice.identity.unavailable": "Namnet är inte tillgängligt.",
+          "practice.note.help": "Högst 500 tecken. Anteckningen ingår inte i praktikbeviset och visas inte för eleven eller läraren.",
+          "practice.note.label": "Privat anteckning, frivillig",
+          "practice.note.saved": "Din privata anteckning är sparad.",
+          "practice.phone.hidden": "Telefonnummer visas inte för den här bokningen nu.",
+          "practice.phone.visible": "Ring sessionshållaren på numret som visas här.",
+          "practice.question.family_help": "Välj den grupp som passar övningen.",
+          "practice.question.family_limitation": "Intyget är din självdeklaration, inte verifierad släktskap. Praktikbeviset styrker inte att du saknar släktskap med sessionshållaren.",
+          "practice.question.held": "Hölls sessionen som bokat?",
+          "practice.question.not_family": "Jag intygar att jag inte är familjemedlem till sessionshållaren.",
+          "practice.question.recommend": "Skulle du rekommendera {provider_given_name} till en annan medlem?",
+          "practice.response.body": "Svara på de två frågorna och fyll i intyget. Du kan också lämna en privat anteckning.",
+          "practice.response.qualification_rule.legacy": "Ditt svar bedöms enligt den kravversion som gäller för bokningen.",
+          "practice.response.qualification_rule.qualified": "Du får delta för träning. För diplomkravet krävs bekräftelser från tre olika elever med giltigt diplom i samma utbildning eller från en lärare. Läraren kan tillhöra vilken utbildning som helst. Samma behörighetsgrund ska vara styrkt både när bokningen accepteras och när svaret lämnas.",
+          "practice.response.title": "Bekräfta din praktiksession"
+        },
+        "hash": "sha256:43d07af090c58416f46c76aa002099a0c0a0a25a35b68d95e12b16d6b27666d2"
+      }
+    ]
+  },
+  "note_too_long_refusal": {
+    "detail": {
+      "code": "practice_note_too_long",
+      "facts": {},
+      "message": "Anteckningen får innehålla högst 500 tecken."
+    }
+  },
+  "correction_receipt": {
+    "data": {
+      "receipt_ref": "aa7ef43c-623d-5603-90b8-ab1a35125ed3",
+      "received_at": "2026-11-06T00:06:23.674571+01:00",
+      "qualification_round_ref": "471c1d05-31af-5dd8-8ee0-096ab6ff499c",
+      "state": "correction_recorded",
+      "presentation": {
+        "body": "Din rättelse är registrerad."
+      }
+    },
+    "text_bundles": [
+      {
+        "bundle_id": "practice.recipient.v1",
+        "locale": "sv-SE",
+        "version": "2026-10-30.dpp-m01-m03",
+        "texts": {
+          "practice.action.cancel_booking": "Avboka",
+          "practice.action.correct_response": "Rätta mitt svar",
+          "practice.action.edit_note": "Ändra min privata anteckning",
+          "practice.action.more": "Visa fler",
+          "practice.action.open_rebooking": "Boka en ny tid",
+          "practice.action.read_command": "Hämta registrerat utfall",
+          "practice.action.respond": "Skicka svar",
+          "practice.action.view_booking": "Visa bokningen",
+          "practice.action.view_receipt": "Visa kvittot",
+          "practice.action.view_response": "Visa mitt svar",
+          "practice.action.withdraw_response": "Ta tillbaka mitt svar",
+          "practice.answer.no": "Nej",
+          "practice.answer.yes": "Ja",
+          "practice.booking.awaiting_response": "Sessionens sluttid är nådd. Mottagaren kan lämna sitt svar inom sju dagar från sluttiden.",
+          "practice.booking.booked": "Praktiktiden är bokad.",
+          "practice.booking.cancelled": "Bokningen är avbokad. En ny tid behöver bokas separat.",
+          "practice.booking.response_closed": "Tiden för ett nytt svar har gått ut.",
+          "practice.booking.response_received": "Mottagarens svar har registrerats.",
+          "practice.bookings.body": "Här finns dina praktikbokningar.",
+          "practice.bootstrap.recipient.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+          "practice.bootstrap.recipient.loading": "Hämtar underlaget…",
+          "practice.bootstrap.recipient.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+          "practice.bootstrap.recipient.retry": "Försök igen",
+          "practice.bootstrap.recipient.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+          "practice.command.recorded": "Din begäran är registrerad.",
+          "practice.confirmation.correction_recorded": "Din rättelse är registrerad.",
+          "practice.confirmation.counted": "Ditt svar är registrerat och har räknats som praktikbevis.",
+          "practice.confirmation.not_counted": "Ditt svar är sparat och räknas inte som praktikbekräftelse.",
+          "practice.confirmation.received_not_counted": "Ditt svar är mottaget men har ännu inte räknats. Du behöver inte svara igen.",
+          "practice.confirmation.recovery.recorded": "Aveli har tagit emot ärendet om underlaget.",
+          "practice.confirmation.recovery.required": "Underlaget behöver återställas av Aveli.",
+          "practice.confirmation.retry_pending": "Behandlingen återupptas automatiskt.",
+          "practice.confirmation.training_recorded": "Ditt svar är sparat som träning och räknas inte mot diplomkravet.",
+          "practice.contact.phone": "Telefonnummer",
+          "practice.error.access_denied": "Du har inte behörighet till detta.",
+          "practice.error.cancellation_closed": "Bokningen kan inte avbokas efter att sessionen har börjat.",
+          "practice.error.command_conflict": "Begäran har redan använts med ett annat innehåll. Hämta det registrerade utfallet.",
+          "practice.error.command_not_found": "Något registrerat utfall kunde inte hittas nu. Hämta igen eller återförsök samma begäran.",
+          "practice.error.late_positive_correction": "Svarstiden har gått ut. Du kan fortfarande ta tillbaka eller rätta ett tidigare svar utan att lägga till ett nytt praktikbevis.",
+          "practice.error.not_found": "Det du söker kunde inte hittas.",
+          "practice.error.note_too_long": "Anteckningen får innehålla högst 500 tecken.",
+          "practice.error.processing_unavailable": "Det går inte att bekräfta mottagningen nu. Hämta utfallet eller återförsök samma begäran.",
+          "practice.error.recipient_ineligible": "Du behöver ett aktivt konto och medlemskap för detta. Gratis medlemskap räcker.",
+          "practice.error.request_invalid": "Uppgifterna kunde inte läsas. Kontrollera de tillåtna fälten och försök igen.",
+          "practice.error.response_closed": "Det går inte längre att lämna ett nytt svar för den här sessionen.",
+          "practice.error.response_not_open": "Du kan svara från sessionens sluttid.",
+          "practice.error.revision_conflict": "Underlaget har ändrats. Hämta den senaste versionen innan du sparar igen.",
+          "practice.error.round_unavailable": "Praktik kan inte påbörjas i den här omgången. Hämta det aktuella läget.",
+          "practice.error.self_confirmation": "Du kan inte boka eller bekräfta din egen praktiksession.",
+          "practice.identity.unavailable": "Namnet är inte tillgängligt.",
+          "practice.note.help": "Högst 500 tecken. Anteckningen ingår inte i praktikbeviset och visas inte för eleven eller läraren.",
+          "practice.note.label": "Privat anteckning, frivillig",
+          "practice.note.saved": "Din privata anteckning är sparad.",
+          "practice.phone.hidden": "Telefonnummer visas inte för den här bokningen nu.",
+          "practice.phone.visible": "Ring sessionshållaren på numret som visas här.",
+          "practice.question.family_help": "Välj den grupp som passar övningen.",
+          "practice.question.family_limitation": "Intyget är din självdeklaration, inte verifierad släktskap. Praktikbeviset styrker inte att du saknar släktskap med sessionshållaren.",
+          "practice.question.held": "Hölls sessionen som bokat?",
+          "practice.question.not_family": "Jag intygar att jag inte är familjemedlem till sessionshållaren.",
+          "practice.question.recommend": "Skulle du rekommendera {provider_given_name} till en annan medlem?",
+          "practice.response.body": "Svara på de två frågorna och fyll i intyget. Du kan också lämna en privat anteckning.",
+          "practice.response.qualification_rule.legacy": "Ditt svar bedöms enligt den kravversion som gäller för bokningen.",
+          "practice.response.qualification_rule.qualified": "Du får delta för träning. För diplomkravet krävs bekräftelser från tre olika elever med giltigt diplom i samma utbildning eller från en lärare. Läraren kan tillhöra vilken utbildning som helst. Samma behörighetsgrund ska vara styrkt både när bokningen accepteras och när svaret lämnas.",
+          "practice.response.title": "Bekräfta din praktiksession"
+        },
+        "hash": "sha256:43d07af090c58416f46c76aa002099a0c0a0a25a35b68d95e12b16d6b27666d2"
+      }
+    ]
+  },
+  "response_corrected": {
+    "data": {
+      "booking_ref": "26886d2a-2348-5a99-851f-45e666215d94",
+      "qualification_round_ref": "471c1d05-31af-5dd8-8ee0-096ab6ff499c",
+      "qualification_rule_presentation": {
+        "body": "Du får delta för träning. För diplomkravet krävs bekräftelser från tre olika elever med giltigt diplom i samma utbildning eller från en lärare. Läraren kan tillhöra vilken utbildning som helst. Samma behörighetsgrund ska vara styrkt både när bokningen accepteras och när svaret lämnas."
+      },
+      "questions": {
+        "held_as_booked": "Hölls sessionen som bokat?",
+        "recommends_provider": "Skulle du rekommendera Testnamn till en annan medlem?",
+        "note_label": "Privat anteckning, frivillig",
+        "note_help": "Högst 500 tecken. Anteckningen ingår inte i praktikbeviset och visas inte för eleven eller läraren.",
+        "answer_options": {
+          "yes": "Ja",
+          "no": "Nej"
+        }
+      },
+      "family_attestation": {
+        "control": "checkbox",
+        "default_checked": false,
+        "label": "Jag intygar att jag inte är familjemedlem till sessionshållaren.",
+        "help": "Välj den grupp som passar övningen.",
+        "limitation": "Intyget är din självdeklaration, inte verifierad släktskap. Praktikbeviset styrker inte att du saknar släktskap med sessionshållaren."
+      },
+      "latest_response": {
+        "withdrawn": false,
+        "response_ref": "7908226b-2816-5ad9-8d64-c0cd6f6b89d7",
+        "held_as_booked": false,
+        "recommends_provider": false,
+        "not_family_attestation": false,
+        "note": null,
+        "note_revision_ref": null
+      },
+      "latest_receipt": {
+        "receipt_ref": "aa7ef43c-623d-5603-90b8-ab1a35125ed3",
+        "received_at": "2026-11-06T00:06:23.674571+01:00",
+        "qualification_round_ref": "471c1d05-31af-5dd8-8ee0-096ab6ff499c",
+        "state": "correction_recorded",
+        "presentation": {
+          "body": "Din rättelse är registrerad."
+        }
+      },
+      "presentation": {
+        "body": "Svara på de två frågorna och fyll i intyget. Du kan också lämna en privat anteckning.",
+        "title": "Bekräfta din praktiksession"
+      },
+      "actions": [
+        {
+          "kind": "edit_note",
+          "target": {
+            "response_ref": "7908226b-2816-5ad9-8d64-c0cd6f6b89d7"
+          },
+          "presentation": {
+            "label": "Ändra min privata anteckning"
+          }
+        },
+        {
+          "kind": "correct_response",
+          "target": {
+            "response_ref": "7908226b-2816-5ad9-8d64-c0cd6f6b89d7"
+          },
+          "presentation": {
+            "label": "Rätta mitt svar"
+          }
+        },
+        {
+          "kind": "withdraw_response",
+          "target": {
+            "response_ref": "7908226b-2816-5ad9-8d64-c0cd6f6b89d7"
+          },
+          "presentation": {
+            "label": "Ta tillbaka mitt svar"
+          }
+        },
+        {
+          "kind": "view_receipt",
+          "target": {
+            "receipt_ref": "aa7ef43c-623d-5603-90b8-ab1a35125ed3"
+          },
+          "presentation": {
+            "label": "Visa kvittot"
+          }
+        }
+      ]
+    },
+    "text_bundles": [
+      {
+        "bundle_id": "practice.recipient.v1",
+        "locale": "sv-SE",
+        "version": "2026-10-30.dpp-m01-m03",
+        "texts": {
+          "practice.action.cancel_booking": "Avboka",
+          "practice.action.correct_response": "Rätta mitt svar",
+          "practice.action.edit_note": "Ändra min privata anteckning",
+          "practice.action.more": "Visa fler",
+          "practice.action.open_rebooking": "Boka en ny tid",
+          "practice.action.read_command": "Hämta registrerat utfall",
+          "practice.action.respond": "Skicka svar",
+          "practice.action.view_booking": "Visa bokningen",
+          "practice.action.view_receipt": "Visa kvittot",
+          "practice.action.view_response": "Visa mitt svar",
+          "practice.action.withdraw_response": "Ta tillbaka mitt svar",
+          "practice.answer.no": "Nej",
+          "practice.answer.yes": "Ja",
+          "practice.booking.awaiting_response": "Sessionens sluttid är nådd. Mottagaren kan lämna sitt svar inom sju dagar från sluttiden.",
+          "practice.booking.booked": "Praktiktiden är bokad.",
+          "practice.booking.cancelled": "Bokningen är avbokad. En ny tid behöver bokas separat.",
+          "practice.booking.response_closed": "Tiden för ett nytt svar har gått ut.",
+          "practice.booking.response_received": "Mottagarens svar har registrerats.",
+          "practice.bookings.body": "Här finns dina praktikbokningar.",
+          "practice.bootstrap.recipient.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+          "practice.bootstrap.recipient.loading": "Hämtar underlaget…",
+          "practice.bootstrap.recipient.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+          "practice.bootstrap.recipient.retry": "Försök igen",
+          "practice.bootstrap.recipient.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+          "practice.command.recorded": "Din begäran är registrerad.",
+          "practice.confirmation.correction_recorded": "Din rättelse är registrerad.",
+          "practice.confirmation.counted": "Ditt svar är registrerat och har räknats som praktikbevis.",
+          "practice.confirmation.not_counted": "Ditt svar är sparat och räknas inte som praktikbekräftelse.",
+          "practice.confirmation.received_not_counted": "Ditt svar är mottaget men har ännu inte räknats. Du behöver inte svara igen.",
+          "practice.confirmation.recovery.recorded": "Aveli har tagit emot ärendet om underlaget.",
+          "practice.confirmation.recovery.required": "Underlaget behöver återställas av Aveli.",
+          "practice.confirmation.retry_pending": "Behandlingen återupptas automatiskt.",
+          "practice.confirmation.training_recorded": "Ditt svar är sparat som träning och räknas inte mot diplomkravet.",
+          "practice.contact.phone": "Telefonnummer",
+          "practice.error.access_denied": "Du har inte behörighet till detta.",
+          "practice.error.cancellation_closed": "Bokningen kan inte avbokas efter att sessionen har börjat.",
+          "practice.error.command_conflict": "Begäran har redan använts med ett annat innehåll. Hämta det registrerade utfallet.",
+          "practice.error.command_not_found": "Något registrerat utfall kunde inte hittas nu. Hämta igen eller återförsök samma begäran.",
+          "practice.error.late_positive_correction": "Svarstiden har gått ut. Du kan fortfarande ta tillbaka eller rätta ett tidigare svar utan att lägga till ett nytt praktikbevis.",
+          "practice.error.not_found": "Det du söker kunde inte hittas.",
+          "practice.error.note_too_long": "Anteckningen får innehålla högst 500 tecken.",
+          "practice.error.processing_unavailable": "Det går inte att bekräfta mottagningen nu. Hämta utfallet eller återförsök samma begäran.",
+          "practice.error.recipient_ineligible": "Du behöver ett aktivt konto och medlemskap för detta. Gratis medlemskap räcker.",
+          "practice.error.request_invalid": "Uppgifterna kunde inte läsas. Kontrollera de tillåtna fälten och försök igen.",
+          "practice.error.response_closed": "Det går inte längre att lämna ett nytt svar för den här sessionen.",
+          "practice.error.response_not_open": "Du kan svara från sessionens sluttid.",
+          "practice.error.revision_conflict": "Underlaget har ändrats. Hämta den senaste versionen innan du sparar igen.",
+          "practice.error.round_unavailable": "Praktik kan inte påbörjas i den här omgången. Hämta det aktuella läget.",
+          "practice.error.self_confirmation": "Du kan inte boka eller bekräfta din egen praktiksession.",
+          "practice.identity.unavailable": "Namnet är inte tillgängligt.",
+          "practice.note.help": "Högst 500 tecken. Anteckningen ingår inte i praktikbeviset och visas inte för eleven eller läraren.",
+          "practice.note.label": "Privat anteckning, frivillig",
+          "practice.note.saved": "Din privata anteckning är sparad.",
+          "practice.phone.hidden": "Telefonnummer visas inte för den här bokningen nu.",
+          "practice.phone.visible": "Ring sessionshållaren på numret som visas här.",
+          "practice.question.family_help": "Välj den grupp som passar övningen.",
+          "practice.question.family_limitation": "Intyget är din självdeklaration, inte verifierad släktskap. Praktikbeviset styrker inte att du saknar släktskap med sessionshållaren.",
+          "practice.question.held": "Hölls sessionen som bokat?",
+          "practice.question.not_family": "Jag intygar att jag inte är familjemedlem till sessionshållaren.",
+          "practice.question.recommend": "Skulle du rekommendera {provider_given_name} till en annan medlem?",
+          "practice.response.body": "Svara på de två frågorna och fyll i intyget. Du kan också lämna en privat anteckning.",
+          "practice.response.qualification_rule.legacy": "Ditt svar bedöms enligt den kravversion som gäller för bokningen.",
+          "practice.response.qualification_rule.qualified": "Du får delta för träning. För diplomkravet krävs bekräftelser från tre olika elever med giltigt diplom i samma utbildning eller från en lärare. Läraren kan tillhöra vilken utbildning som helst. Samma behörighetsgrund ska vara styrkt både när bokningen accepteras och när svaret lämnas.",
+          "practice.response.title": "Bekräfta din praktiksession"
+        },
+        "hash": "sha256:43d07af090c58416f46c76aa002099a0c0a0a25a35b68d95e12b16d6b27666d2"
+      }
+    ]
+  },
+  "withdrawal_receipt": {
+    "data": {
+      "receipt_ref": "1fcc9902-9232-5fc6-a748-c7c265507c69",
+      "received_at": "2026-11-06T00:06:23.773824+01:00",
+      "qualification_round_ref": "471c1d05-31af-5dd8-8ee0-096ab6ff499c",
+      "state": "correction_recorded",
+      "presentation": {
+        "body": "Din rättelse är registrerad."
+      }
+    },
+    "text_bundles": [
+      {
+        "bundle_id": "practice.recipient.v1",
+        "locale": "sv-SE",
+        "version": "2026-10-30.dpp-m01-m03",
+        "texts": {
+          "practice.action.cancel_booking": "Avboka",
+          "practice.action.correct_response": "Rätta mitt svar",
+          "practice.action.edit_note": "Ändra min privata anteckning",
+          "practice.action.more": "Visa fler",
+          "practice.action.open_rebooking": "Boka en ny tid",
+          "practice.action.read_command": "Hämta registrerat utfall",
+          "practice.action.respond": "Skicka svar",
+          "practice.action.view_booking": "Visa bokningen",
+          "practice.action.view_receipt": "Visa kvittot",
+          "practice.action.view_response": "Visa mitt svar",
+          "practice.action.withdraw_response": "Ta tillbaka mitt svar",
+          "practice.answer.no": "Nej",
+          "practice.answer.yes": "Ja",
+          "practice.booking.awaiting_response": "Sessionens sluttid är nådd. Mottagaren kan lämna sitt svar inom sju dagar från sluttiden.",
+          "practice.booking.booked": "Praktiktiden är bokad.",
+          "practice.booking.cancelled": "Bokningen är avbokad. En ny tid behöver bokas separat.",
+          "practice.booking.response_closed": "Tiden för ett nytt svar har gått ut.",
+          "practice.booking.response_received": "Mottagarens svar har registrerats.",
+          "practice.bookings.body": "Här finns dina praktikbokningar.",
+          "practice.bootstrap.recipient.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+          "practice.bootstrap.recipient.loading": "Hämtar underlaget…",
+          "practice.bootstrap.recipient.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+          "practice.bootstrap.recipient.retry": "Försök igen",
+          "practice.bootstrap.recipient.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+          "practice.command.recorded": "Din begäran är registrerad.",
+          "practice.confirmation.correction_recorded": "Din rättelse är registrerad.",
+          "practice.confirmation.counted": "Ditt svar är registrerat och har räknats som praktikbevis.",
+          "practice.confirmation.not_counted": "Ditt svar är sparat och räknas inte som praktikbekräftelse.",
+          "practice.confirmation.received_not_counted": "Ditt svar är mottaget men har ännu inte räknats. Du behöver inte svara igen.",
+          "practice.confirmation.recovery.recorded": "Aveli har tagit emot ärendet om underlaget.",
+          "practice.confirmation.recovery.required": "Underlaget behöver återställas av Aveli.",
+          "practice.confirmation.retry_pending": "Behandlingen återupptas automatiskt.",
+          "practice.confirmation.training_recorded": "Ditt svar är sparat som träning och räknas inte mot diplomkravet.",
+          "practice.contact.phone": "Telefonnummer",
+          "practice.error.access_denied": "Du har inte behörighet till detta.",
+          "practice.error.cancellation_closed": "Bokningen kan inte avbokas efter att sessionen har börjat.",
+          "practice.error.command_conflict": "Begäran har redan använts med ett annat innehåll. Hämta det registrerade utfallet.",
+          "practice.error.command_not_found": "Något registrerat utfall kunde inte hittas nu. Hämta igen eller återförsök samma begäran.",
+          "practice.error.late_positive_correction": "Svarstiden har gått ut. Du kan fortfarande ta tillbaka eller rätta ett tidigare svar utan att lägga till ett nytt praktikbevis.",
+          "practice.error.not_found": "Det du söker kunde inte hittas.",
+          "practice.error.note_too_long": "Anteckningen får innehålla högst 500 tecken.",
+          "practice.error.processing_unavailable": "Det går inte att bekräfta mottagningen nu. Hämta utfallet eller återförsök samma begäran.",
+          "practice.error.recipient_ineligible": "Du behöver ett aktivt konto och medlemskap för detta. Gratis medlemskap räcker.",
+          "practice.error.request_invalid": "Uppgifterna kunde inte läsas. Kontrollera de tillåtna fälten och försök igen.",
+          "practice.error.response_closed": "Det går inte längre att lämna ett nytt svar för den här sessionen.",
+          "practice.error.response_not_open": "Du kan svara från sessionens sluttid.",
+          "practice.error.revision_conflict": "Underlaget har ändrats. Hämta den senaste versionen innan du sparar igen.",
+          "practice.error.round_unavailable": "Praktik kan inte påbörjas i den här omgången. Hämta det aktuella läget.",
+          "practice.error.self_confirmation": "Du kan inte boka eller bekräfta din egen praktiksession.",
+          "practice.identity.unavailable": "Namnet är inte tillgängligt.",
+          "practice.note.help": "Högst 500 tecken. Anteckningen ingår inte i praktikbeviset och visas inte för eleven eller läraren.",
+          "practice.note.label": "Privat anteckning, frivillig",
+          "practice.note.saved": "Din privata anteckning är sparad.",
+          "practice.phone.hidden": "Telefonnummer visas inte för den här bokningen nu.",
+          "practice.phone.visible": "Ring sessionshållaren på numret som visas här.",
+          "practice.question.family_help": "Välj den grupp som passar övningen.",
+          "practice.question.family_limitation": "Intyget är din självdeklaration, inte verifierad släktskap. Praktikbeviset styrker inte att du saknar släktskap med sessionshållaren.",
+          "practice.question.held": "Hölls sessionen som bokat?",
+          "practice.question.not_family": "Jag intygar att jag inte är familjemedlem till sessionshållaren.",
+          "practice.question.recommend": "Skulle du rekommendera {provider_given_name} till en annan medlem?",
+          "practice.response.body": "Svara på de två frågorna och fyll i intyget. Du kan också lämna en privat anteckning.",
+          "practice.response.qualification_rule.legacy": "Ditt svar bedöms enligt den kravversion som gäller för bokningen.",
+          "practice.response.qualification_rule.qualified": "Du får delta för träning. För diplomkravet krävs bekräftelser från tre olika elever med giltigt diplom i samma utbildning eller från en lärare. Läraren kan tillhöra vilken utbildning som helst. Samma behörighetsgrund ska vara styrkt både när bokningen accepteras och när svaret lämnas.",
+          "practice.response.title": "Bekräfta din praktiksession"
+        },
+        "hash": "sha256:43d07af090c58416f46c76aa002099a0c0a0a25a35b68d95e12b16d6b27666d2"
+      }
+    ]
+  },
+  "response_withdrawn": {
+    "data": {
+      "booking_ref": "26886d2a-2348-5a99-851f-45e666215d94",
+      "qualification_round_ref": "471c1d05-31af-5dd8-8ee0-096ab6ff499c",
+      "qualification_rule_presentation": {
+        "body": "Du får delta för träning. För diplomkravet krävs bekräftelser från tre olika elever med giltigt diplom i samma utbildning eller från en lärare. Läraren kan tillhöra vilken utbildning som helst. Samma behörighetsgrund ska vara styrkt både när bokningen accepteras och när svaret lämnas."
+      },
+      "questions": {
+        "held_as_booked": "Hölls sessionen som bokat?",
+        "recommends_provider": "Skulle du rekommendera Testnamn till en annan medlem?",
+        "note_label": "Privat anteckning, frivillig",
+        "note_help": "Högst 500 tecken. Anteckningen ingår inte i praktikbeviset och visas inte för eleven eller läraren.",
+        "answer_options": {
+          "yes": "Ja",
+          "no": "Nej"
+        }
+      },
+      "family_attestation": {
+        "control": "checkbox",
+        "default_checked": false,
+        "label": "Jag intygar att jag inte är familjemedlem till sessionshållaren.",
+        "help": "Välj den grupp som passar övningen.",
+        "limitation": "Intyget är din självdeklaration, inte verifierad släktskap. Praktikbeviset styrker inte att du saknar släktskap med sessionshållaren."
+      },
+      "latest_response": {
+        "withdrawn": true,
+        "response_ref": "fbf08a49-2947-5edc-b142-1b2cc404cd81",
+        "withdrawn_response_ref": "7908226b-2816-5ad9-8d64-c0cd6f6b89d7",
+        "note": null,
+        "note_revision_ref": null
+      },
+      "latest_receipt": {
+        "receipt_ref": "1fcc9902-9232-5fc6-a748-c7c265507c69",
+        "received_at": "2026-11-06T00:06:23.773824+01:00",
+        "qualification_round_ref": "471c1d05-31af-5dd8-8ee0-096ab6ff499c",
+        "state": "correction_recorded",
+        "presentation": {
+          "body": "Din rättelse är registrerad."
+        }
+      },
+      "presentation": {
+        "body": "Svara på de två frågorna och fyll i intyget. Du kan också lämna en privat anteckning.",
+        "title": "Bekräfta din praktiksession"
+      },
+      "actions": [
+        {
+          "kind": "view_receipt",
+          "target": {
+            "receipt_ref": "1fcc9902-9232-5fc6-a748-c7c265507c69"
+          },
+          "presentation": {
+            "label": "Visa kvittot"
+          }
+        }
+      ]
+    },
+    "text_bundles": [
+      {
+        "bundle_id": "practice.recipient.v1",
+        "locale": "sv-SE",
+        "version": "2026-10-30.dpp-m01-m03",
+        "texts": {
+          "practice.action.cancel_booking": "Avboka",
+          "practice.action.correct_response": "Rätta mitt svar",
+          "practice.action.edit_note": "Ändra min privata anteckning",
+          "practice.action.more": "Visa fler",
+          "practice.action.open_rebooking": "Boka en ny tid",
+          "practice.action.read_command": "Hämta registrerat utfall",
+          "practice.action.respond": "Skicka svar",
+          "practice.action.view_booking": "Visa bokningen",
+          "practice.action.view_receipt": "Visa kvittot",
+          "practice.action.view_response": "Visa mitt svar",
+          "practice.action.withdraw_response": "Ta tillbaka mitt svar",
+          "practice.answer.no": "Nej",
+          "practice.answer.yes": "Ja",
+          "practice.booking.awaiting_response": "Sessionens sluttid är nådd. Mottagaren kan lämna sitt svar inom sju dagar från sluttiden.",
+          "practice.booking.booked": "Praktiktiden är bokad.",
+          "practice.booking.cancelled": "Bokningen är avbokad. En ny tid behöver bokas separat.",
+          "practice.booking.response_closed": "Tiden för ett nytt svar har gått ut.",
+          "practice.booking.response_received": "Mottagarens svar har registrerats.",
+          "practice.bookings.body": "Här finns dina praktikbokningar.",
+          "practice.bootstrap.recipient.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+          "practice.bootstrap.recipient.loading": "Hämtar underlaget…",
+          "practice.bootstrap.recipient.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+          "practice.bootstrap.recipient.retry": "Försök igen",
+          "practice.bootstrap.recipient.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+          "practice.command.recorded": "Din begäran är registrerad.",
+          "practice.confirmation.correction_recorded": "Din rättelse är registrerad.",
+          "practice.confirmation.counted": "Ditt svar är registrerat och har räknats som praktikbevis.",
+          "practice.confirmation.not_counted": "Ditt svar är sparat och räknas inte som praktikbekräftelse.",
+          "practice.confirmation.received_not_counted": "Ditt svar är mottaget men har ännu inte räknats. Du behöver inte svara igen.",
+          "practice.confirmation.recovery.recorded": "Aveli har tagit emot ärendet om underlaget.",
+          "practice.confirmation.recovery.required": "Underlaget behöver återställas av Aveli.",
+          "practice.confirmation.retry_pending": "Behandlingen återupptas automatiskt.",
+          "practice.confirmation.training_recorded": "Ditt svar är sparat som träning och räknas inte mot diplomkravet.",
+          "practice.contact.phone": "Telefonnummer",
+          "practice.error.access_denied": "Du har inte behörighet till detta.",
+          "practice.error.cancellation_closed": "Bokningen kan inte avbokas efter att sessionen har börjat.",
+          "practice.error.command_conflict": "Begäran har redan använts med ett annat innehåll. Hämta det registrerade utfallet.",
+          "practice.error.command_not_found": "Något registrerat utfall kunde inte hittas nu. Hämta igen eller återförsök samma begäran.",
+          "practice.error.late_positive_correction": "Svarstiden har gått ut. Du kan fortfarande ta tillbaka eller rätta ett tidigare svar utan att lägga till ett nytt praktikbevis.",
+          "practice.error.not_found": "Det du söker kunde inte hittas.",
+          "practice.error.note_too_long": "Anteckningen får innehålla högst 500 tecken.",
+          "practice.error.processing_unavailable": "Det går inte att bekräfta mottagningen nu. Hämta utfallet eller återförsök samma begäran.",
+          "practice.error.recipient_ineligible": "Du behöver ett aktivt konto och medlemskap för detta. Gratis medlemskap räcker.",
+          "practice.error.request_invalid": "Uppgifterna kunde inte läsas. Kontrollera de tillåtna fälten och försök igen.",
+          "practice.error.response_closed": "Det går inte längre att lämna ett nytt svar för den här sessionen.",
+          "practice.error.response_not_open": "Du kan svara från sessionens sluttid.",
+          "practice.error.revision_conflict": "Underlaget har ändrats. Hämta den senaste versionen innan du sparar igen.",
+          "practice.error.round_unavailable": "Praktik kan inte påbörjas i den här omgången. Hämta det aktuella läget.",
+          "practice.error.self_confirmation": "Du kan inte boka eller bekräfta din egen praktiksession.",
+          "practice.identity.unavailable": "Namnet är inte tillgängligt.",
+          "practice.note.help": "Högst 500 tecken. Anteckningen ingår inte i praktikbeviset och visas inte för eleven eller läraren.",
+          "practice.note.label": "Privat anteckning, frivillig",
+          "practice.note.saved": "Din privata anteckning är sparad.",
+          "practice.phone.hidden": "Telefonnummer visas inte för den här bokningen nu.",
+          "practice.phone.visible": "Ring sessionshållaren på numret som visas här.",
+          "practice.question.family_help": "Välj den grupp som passar övningen.",
+          "practice.question.family_limitation": "Intyget är din självdeklaration, inte verifierad släktskap. Praktikbeviset styrker inte att du saknar släktskap med sessionshållaren.",
+          "practice.question.held": "Hölls sessionen som bokat?",
+          "practice.question.not_family": "Jag intygar att jag inte är familjemedlem till sessionshållaren.",
+          "practice.question.recommend": "Skulle du rekommendera {provider_given_name} till en annan medlem?",
+          "practice.response.body": "Svara på de två frågorna och fyll i intyget. Du kan också lämna en privat anteckning.",
+          "practice.response.qualification_rule.legacy": "Ditt svar bedöms enligt den kravversion som gäller för bokningen.",
+          "practice.response.qualification_rule.qualified": "Du får delta för träning. För diplomkravet krävs bekräftelser från tre olika elever med giltigt diplom i samma utbildning eller från en lärare. Läraren kan tillhöra vilken utbildning som helst. Samma behörighetsgrund ska vara styrkt både när bokningen accepteras och när svaret lämnas.",
+          "practice.response.title": "Bekräfta din praktiksession"
+        },
+        "hash": "sha256:43d07af090c58416f46c76aa002099a0c0a0a25a35b68d95e12b16d6b27666d2"
+      }
+    ]
+  },
+  "not_found_refusal": {
+    "detail": {
+      "code": "practice_not_found",
+      "facts": {},
+      "message": "Det du söker kunde inte hittas."
+    }
+  },
+  "response_actor": "4faf79ae-938b-5baf-96fc-34aa888ca56e",
+  "response_command_id": "d07f7233-d9c0-5ca7-b0f1-763f5bfe639d",
+  "contact_hidden_booking": {
+    "data": {
+      "booking_ref": "897170fe-9343-5ea9-bc68-5e97f3c0b919",
+      "qualification_round_ref": "04162267-ee46-503f-af98-9e18cbdcec32",
+      "starts_at": "2026-10-29T22:36:24.305006+01:00",
+      "ends_at": "2026-10-29T23:06:24.305006+01:00",
+      "schedule_display": "29 oktober 2026 kl. 22:36 (UTC+01:00) – 23:06 (UTC+01:00)",
+      "state": "response_closed",
+      "rebooks_booking_ref": null,
+      "presentation": {
+        "body": "Tiden för ett nytt svar har gått ut."
+      },
+      "actions": [
+        {
+          "kind": "view_booking",
+          "target": {
+            "booking_ref": "897170fe-9343-5ea9-bc68-5e97f3c0b919"
+          },
+          "presentation": {
+            "label": "Visa bokningen"
+          }
+        }
+      ],
+      "viewer": "recipient",
+      "provider_display_name": "Testnamn",
+      "provider_name_presentation": null,
+      "phone": null,
+      "phone_presentation": {
+        "body": "Telefonnummer visas inte för den här bokningen nu."
+      },
+      "response_receipt": null
+    },
+    "text_bundles": [
+      {
+        "bundle_id": "practice.recipient.v1",
+        "locale": "sv-SE",
+        "version": "2026-10-30.dpp-m01-m03",
+        "texts": {
+          "practice.action.cancel_booking": "Avboka",
+          "practice.action.correct_response": "Rätta mitt svar",
+          "practice.action.edit_note": "Ändra min privata anteckning",
+          "practice.action.more": "Visa fler",
+          "practice.action.open_rebooking": "Boka en ny tid",
+          "practice.action.read_command": "Hämta registrerat utfall",
+          "practice.action.respond": "Skicka svar",
+          "practice.action.view_booking": "Visa bokningen",
+          "practice.action.view_receipt": "Visa kvittot",
+          "practice.action.view_response": "Visa mitt svar",
+          "practice.action.withdraw_response": "Ta tillbaka mitt svar",
+          "practice.answer.no": "Nej",
+          "practice.answer.yes": "Ja",
+          "practice.booking.awaiting_response": "Sessionens sluttid är nådd. Mottagaren kan lämna sitt svar inom sju dagar från sluttiden.",
+          "practice.booking.booked": "Praktiktiden är bokad.",
+          "practice.booking.cancelled": "Bokningen är avbokad. En ny tid behöver bokas separat.",
+          "practice.booking.response_closed": "Tiden för ett nytt svar har gått ut.",
+          "practice.booking.response_received": "Mottagarens svar har registrerats.",
+          "practice.bookings.body": "Här finns dina praktikbokningar.",
+          "practice.bootstrap.recipient.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+          "practice.bootstrap.recipient.loading": "Hämtar underlaget…",
+          "practice.bootstrap.recipient.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+          "practice.bootstrap.recipient.retry": "Försök igen",
+          "practice.bootstrap.recipient.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+          "practice.command.recorded": "Din begäran är registrerad.",
+          "practice.confirmation.correction_recorded": "Din rättelse är registrerad.",
+          "practice.confirmation.counted": "Ditt svar är registrerat och har räknats som praktikbevis.",
+          "practice.confirmation.not_counted": "Ditt svar är sparat och räknas inte som praktikbekräftelse.",
+          "practice.confirmation.received_not_counted": "Ditt svar är mottaget men har ännu inte räknats. Du behöver inte svara igen.",
+          "practice.confirmation.recovery.recorded": "Aveli har tagit emot ärendet om underlaget.",
+          "practice.confirmation.recovery.required": "Underlaget behöver återställas av Aveli.",
+          "practice.confirmation.retry_pending": "Behandlingen återupptas automatiskt.",
+          "practice.confirmation.training_recorded": "Ditt svar är sparat som träning och räknas inte mot diplomkravet.",
+          "practice.contact.phone": "Telefonnummer",
+          "practice.error.access_denied": "Du har inte behörighet till detta.",
+          "practice.error.cancellation_closed": "Bokningen kan inte avbokas efter att sessionen har börjat.",
+          "practice.error.command_conflict": "Begäran har redan använts med ett annat innehåll. Hämta det registrerade utfallet.",
+          "practice.error.command_not_found": "Något registrerat utfall kunde inte hittas nu. Hämta igen eller återförsök samma begäran.",
+          "practice.error.late_positive_correction": "Svarstiden har gått ut. Du kan fortfarande ta tillbaka eller rätta ett tidigare svar utan att lägga till ett nytt praktikbevis.",
+          "practice.error.not_found": "Det du söker kunde inte hittas.",
+          "practice.error.note_too_long": "Anteckningen får innehålla högst 500 tecken.",
+          "practice.error.processing_unavailable": "Det går inte att bekräfta mottagningen nu. Hämta utfallet eller återförsök samma begäran.",
+          "practice.error.recipient_ineligible": "Du behöver ett aktivt konto och medlemskap för detta. Gratis medlemskap räcker.",
+          "practice.error.request_invalid": "Uppgifterna kunde inte läsas. Kontrollera de tillåtna fälten och försök igen.",
+          "practice.error.response_closed": "Det går inte längre att lämna ett nytt svar för den här sessionen.",
+          "practice.error.response_not_open": "Du kan svara från sessionens sluttid.",
+          "practice.error.revision_conflict": "Underlaget har ändrats. Hämta den senaste versionen innan du sparar igen.",
+          "practice.error.round_unavailable": "Praktik kan inte påbörjas i den här omgången. Hämta det aktuella läget.",
+          "practice.error.self_confirmation": "Du kan inte boka eller bekräfta din egen praktiksession.",
+          "practice.identity.unavailable": "Namnet är inte tillgängligt.",
+          "practice.note.help": "Högst 500 tecken. Anteckningen ingår inte i praktikbeviset och visas inte för eleven eller läraren.",
+          "practice.note.label": "Privat anteckning, frivillig",
+          "practice.note.saved": "Din privata anteckning är sparad.",
+          "practice.phone.hidden": "Telefonnummer visas inte för den här bokningen nu.",
+          "practice.phone.visible": "Ring sessionshållaren på numret som visas här.",
+          "practice.question.family_help": "Välj den grupp som passar övningen.",
+          "practice.question.family_limitation": "Intyget är din självdeklaration, inte verifierad släktskap. Praktikbeviset styrker inte att du saknar släktskap med sessionshållaren.",
+          "practice.question.held": "Hölls sessionen som bokat?",
+          "practice.question.not_family": "Jag intygar att jag inte är familjemedlem till sessionshållaren.",
+          "practice.question.recommend": "Skulle du rekommendera {provider_given_name} till en annan medlem?",
+          "practice.response.body": "Svara på de två frågorna och fyll i intyget. Du kan också lämna en privat anteckning.",
+          "practice.response.qualification_rule.legacy": "Ditt svar bedöms enligt den kravversion som gäller för bokningen.",
+          "practice.response.qualification_rule.qualified": "Du får delta för träning. För diplomkravet krävs bekräftelser från tre olika elever med giltigt diplom i samma utbildning eller från en lärare. Läraren kan tillhöra vilken utbildning som helst. Samma behörighetsgrund ska vara styrkt både när bokningen accepteras och när svaret lämnas.",
+          "practice.response.title": "Bekräfta din praktiksession"
+        },
+        "hash": "sha256:43d07af090c58416f46c76aa002099a0c0a0a25a35b68d95e12b16d6b27666d2"
+      }
+    ]
+  },
+  "response_window_closed": {
+    "data": {
+      "booking_ref": "897170fe-9343-5ea9-bc68-5e97f3c0b919",
+      "qualification_round_ref": "04162267-ee46-503f-af98-9e18cbdcec32",
+      "qualification_rule_presentation": {
+        "body": "Du får delta för träning. För diplomkravet krävs bekräftelser från tre olika elever med giltigt diplom i samma utbildning eller från en lärare. Läraren kan tillhöra vilken utbildning som helst. Samma behörighetsgrund ska vara styrkt både när bokningen accepteras och när svaret lämnas."
+      },
+      "questions": {
+        "held_as_booked": "Hölls sessionen som bokat?",
+        "recommends_provider": "Skulle du rekommendera Testnamn till en annan medlem?",
+        "note_label": "Privat anteckning, frivillig",
+        "note_help": "Högst 500 tecken. Anteckningen ingår inte i praktikbeviset och visas inte för eleven eller läraren.",
+        "answer_options": {
+          "yes": "Ja",
+          "no": "Nej"
+        }
+      },
+      "family_attestation": {
+        "control": "checkbox",
+        "default_checked": false,
+        "label": "Jag intygar att jag inte är familjemedlem till sessionshållaren.",
+        "help": "Välj den grupp som passar övningen.",
+        "limitation": "Intyget är din självdeklaration, inte verifierad släktskap. Praktikbeviset styrker inte att du saknar släktskap med sessionshållaren."
+      },
+      "latest_response": null,
+      "latest_receipt": null,
+      "presentation": {
+        "body": "Svara på de två frågorna och fyll i intyget. Du kan också lämna en privat anteckning.",
+        "title": "Bekräfta din praktiksession"
+      },
+      "actions": []
+    },
+    "text_bundles": [
+      {
+        "bundle_id": "practice.recipient.v1",
+        "locale": "sv-SE",
+        "version": "2026-10-30.dpp-m01-m03",
+        "texts": {
+          "practice.action.cancel_booking": "Avboka",
+          "practice.action.correct_response": "Rätta mitt svar",
+          "practice.action.edit_note": "Ändra min privata anteckning",
+          "practice.action.more": "Visa fler",
+          "practice.action.open_rebooking": "Boka en ny tid",
+          "practice.action.read_command": "Hämta registrerat utfall",
+          "practice.action.respond": "Skicka svar",
+          "practice.action.view_booking": "Visa bokningen",
+          "practice.action.view_receipt": "Visa kvittot",
+          "practice.action.view_response": "Visa mitt svar",
+          "practice.action.withdraw_response": "Ta tillbaka mitt svar",
+          "practice.answer.no": "Nej",
+          "practice.answer.yes": "Ja",
+          "practice.booking.awaiting_response": "Sessionens sluttid är nådd. Mottagaren kan lämna sitt svar inom sju dagar från sluttiden.",
+          "practice.booking.booked": "Praktiktiden är bokad.",
+          "practice.booking.cancelled": "Bokningen är avbokad. En ny tid behöver bokas separat.",
+          "practice.booking.response_closed": "Tiden för ett nytt svar har gått ut.",
+          "practice.booking.response_received": "Mottagarens svar har registrerats.",
+          "practice.bookings.body": "Här finns dina praktikbokningar.",
+          "practice.bootstrap.recipient.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+          "practice.bootstrap.recipient.loading": "Hämtar underlaget…",
+          "practice.bootstrap.recipient.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+          "practice.bootstrap.recipient.retry": "Försök igen",
+          "practice.bootstrap.recipient.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+          "practice.command.recorded": "Din begäran är registrerad.",
+          "practice.confirmation.correction_recorded": "Din rättelse är registrerad.",
+          "practice.confirmation.counted": "Ditt svar är registrerat och har räknats som praktikbevis.",
+          "practice.confirmation.not_counted": "Ditt svar är sparat och räknas inte som praktikbekräftelse.",
+          "practice.confirmation.received_not_counted": "Ditt svar är mottaget men har ännu inte räknats. Du behöver inte svara igen.",
+          "practice.confirmation.recovery.recorded": "Aveli har tagit emot ärendet om underlaget.",
+          "practice.confirmation.recovery.required": "Underlaget behöver återställas av Aveli.",
+          "practice.confirmation.retry_pending": "Behandlingen återupptas automatiskt.",
+          "practice.confirmation.training_recorded": "Ditt svar är sparat som träning och räknas inte mot diplomkravet.",
+          "practice.contact.phone": "Telefonnummer",
+          "practice.error.access_denied": "Du har inte behörighet till detta.",
+          "practice.error.cancellation_closed": "Bokningen kan inte avbokas efter att sessionen har börjat.",
+          "practice.error.command_conflict": "Begäran har redan använts med ett annat innehåll. Hämta det registrerade utfallet.",
+          "practice.error.command_not_found": "Något registrerat utfall kunde inte hittas nu. Hämta igen eller återförsök samma begäran.",
+          "practice.error.late_positive_correction": "Svarstiden har gått ut. Du kan fortfarande ta tillbaka eller rätta ett tidigare svar utan att lägga till ett nytt praktikbevis.",
+          "practice.error.not_found": "Det du söker kunde inte hittas.",
+          "practice.error.note_too_long": "Anteckningen får innehålla högst 500 tecken.",
+          "practice.error.processing_unavailable": "Det går inte att bekräfta mottagningen nu. Hämta utfallet eller återförsök samma begäran.",
+          "practice.error.recipient_ineligible": "Du behöver ett aktivt konto och medlemskap för detta. Gratis medlemskap räcker.",
+          "practice.error.request_invalid": "Uppgifterna kunde inte läsas. Kontrollera de tillåtna fälten och försök igen.",
+          "practice.error.response_closed": "Det går inte längre att lämna ett nytt svar för den här sessionen.",
+          "practice.error.response_not_open": "Du kan svara från sessionens sluttid.",
+          "practice.error.revision_conflict": "Underlaget har ändrats. Hämta den senaste versionen innan du sparar igen.",
+          "practice.error.round_unavailable": "Praktik kan inte påbörjas i den här omgången. Hämta det aktuella läget.",
+          "practice.error.self_confirmation": "Du kan inte boka eller bekräfta din egen praktiksession.",
+          "practice.identity.unavailable": "Namnet är inte tillgängligt.",
+          "practice.note.help": "Högst 500 tecken. Anteckningen ingår inte i praktikbeviset och visas inte för eleven eller läraren.",
+          "practice.note.label": "Privat anteckning, frivillig",
+          "practice.note.saved": "Din privata anteckning är sparad.",
+          "practice.phone.hidden": "Telefonnummer visas inte för den här bokningen nu.",
+          "practice.phone.visible": "Ring sessionshållaren på numret som visas här.",
+          "practice.question.family_help": "Välj den grupp som passar övningen.",
+          "practice.question.family_limitation": "Intyget är din självdeklaration, inte verifierad släktskap. Praktikbeviset styrker inte att du saknar släktskap med sessionshållaren.",
+          "practice.question.held": "Hölls sessionen som bokat?",
+          "practice.question.not_family": "Jag intygar att jag inte är familjemedlem till sessionshållaren.",
+          "practice.question.recommend": "Skulle du rekommendera {provider_given_name} till en annan medlem?",
+          "practice.response.body": "Svara på de två frågorna och fyll i intyget. Du kan också lämna en privat anteckning.",
+          "practice.response.qualification_rule.legacy": "Ditt svar bedöms enligt den kravversion som gäller för bokningen.",
+          "practice.response.qualification_rule.qualified": "Du får delta för träning. För diplomkravet krävs bekräftelser från tre olika elever med giltigt diplom i samma utbildning eller från en lärare. Läraren kan tillhöra vilken utbildning som helst. Samma behörighetsgrund ska vara styrkt både när bokningen accepteras och när svaret lämnas.",
+          "practice.response.title": "Bekräfta din praktiksession"
+        },
+        "hash": "sha256:43d07af090c58416f46c76aa002099a0c0a0a25a35b68d95e12b16d6b27666d2"
+      }
+    ]
+  },
+  "pending_receipt": {
+    "data": {
+      "receipt_ref": "0c43af19-659f-5a03-a696-f5470d28cea5",
+      "received_at": "2026-11-06T00:06:24.765431+01:00",
+      "qualification_round_ref": "b0c6a29d-027e-5abf-a86a-22b55dbcb49a",
+      "state": "received_not_counted",
+      "processing": "retry_pending",
+      "presentation": {
+        "body": "Ditt svar är mottaget men har ännu inte räknats. Du behöver inte svara igen."
+      },
+      "processing_presentation": {
+        "body": "Behandlingen återupptas automatiskt."
+      }
+    },
+    "text_bundles": [
+      {
+        "bundle_id": "practice.recipient.v1",
+        "locale": "sv-SE",
+        "version": "2026-10-30.dpp-m01-m03",
+        "texts": {
+          "practice.action.cancel_booking": "Avboka",
+          "practice.action.correct_response": "Rätta mitt svar",
+          "practice.action.edit_note": "Ändra min privata anteckning",
+          "practice.action.more": "Visa fler",
+          "practice.action.open_rebooking": "Boka en ny tid",
+          "practice.action.read_command": "Hämta registrerat utfall",
+          "practice.action.respond": "Skicka svar",
+          "practice.action.view_booking": "Visa bokningen",
+          "practice.action.view_receipt": "Visa kvittot",
+          "practice.action.view_response": "Visa mitt svar",
+          "practice.action.withdraw_response": "Ta tillbaka mitt svar",
+          "practice.answer.no": "Nej",
+          "practice.answer.yes": "Ja",
+          "practice.booking.awaiting_response": "Sessionens sluttid är nådd. Mottagaren kan lämna sitt svar inom sju dagar från sluttiden.",
+          "practice.booking.booked": "Praktiktiden är bokad.",
+          "practice.booking.cancelled": "Bokningen är avbokad. En ny tid behöver bokas separat.",
+          "practice.booking.response_closed": "Tiden för ett nytt svar har gått ut.",
+          "practice.booking.response_received": "Mottagarens svar har registrerats.",
+          "practice.bookings.body": "Här finns dina praktikbokningar.",
+          "practice.bootstrap.recipient.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+          "practice.bootstrap.recipient.loading": "Hämtar underlaget…",
+          "practice.bootstrap.recipient.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+          "practice.bootstrap.recipient.retry": "Försök igen",
+          "practice.bootstrap.recipient.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+          "practice.command.recorded": "Din begäran är registrerad.",
+          "practice.confirmation.correction_recorded": "Din rättelse är registrerad.",
+          "practice.confirmation.counted": "Ditt svar är registrerat och har räknats som praktikbevis.",
+          "practice.confirmation.not_counted": "Ditt svar är sparat och räknas inte som praktikbekräftelse.",
+          "practice.confirmation.received_not_counted": "Ditt svar är mottaget men har ännu inte räknats. Du behöver inte svara igen.",
+          "practice.confirmation.recovery.recorded": "Aveli har tagit emot ärendet om underlaget.",
+          "practice.confirmation.recovery.required": "Underlaget behöver återställas av Aveli.",
+          "practice.confirmation.retry_pending": "Behandlingen återupptas automatiskt.",
+          "practice.confirmation.training_recorded": "Ditt svar är sparat som träning och räknas inte mot diplomkravet.",
+          "practice.contact.phone": "Telefonnummer",
+          "practice.error.access_denied": "Du har inte behörighet till detta.",
+          "practice.error.cancellation_closed": "Bokningen kan inte avbokas efter att sessionen har börjat.",
+          "practice.error.command_conflict": "Begäran har redan använts med ett annat innehåll. Hämta det registrerade utfallet.",
+          "practice.error.command_not_found": "Något registrerat utfall kunde inte hittas nu. Hämta igen eller återförsök samma begäran.",
+          "practice.error.late_positive_correction": "Svarstiden har gått ut. Du kan fortfarande ta tillbaka eller rätta ett tidigare svar utan att lägga till ett nytt praktikbevis.",
+          "practice.error.not_found": "Det du söker kunde inte hittas.",
+          "practice.error.note_too_long": "Anteckningen får innehålla högst 500 tecken.",
+          "practice.error.processing_unavailable": "Det går inte att bekräfta mottagningen nu. Hämta utfallet eller återförsök samma begäran.",
+          "practice.error.recipient_ineligible": "Du behöver ett aktivt konto och medlemskap för detta. Gratis medlemskap räcker.",
+          "practice.error.request_invalid": "Uppgifterna kunde inte läsas. Kontrollera de tillåtna fälten och försök igen.",
+          "practice.error.response_closed": "Det går inte längre att lämna ett nytt svar för den här sessionen.",
+          "practice.error.response_not_open": "Du kan svara från sessionens sluttid.",
+          "practice.error.revision_conflict": "Underlaget har ändrats. Hämta den senaste versionen innan du sparar igen.",
+          "practice.error.round_unavailable": "Praktik kan inte påbörjas i den här omgången. Hämta det aktuella läget.",
+          "practice.error.self_confirmation": "Du kan inte boka eller bekräfta din egen praktiksession.",
+          "practice.identity.unavailable": "Namnet är inte tillgängligt.",
+          "practice.note.help": "Högst 500 tecken. Anteckningen ingår inte i praktikbeviset och visas inte för eleven eller läraren.",
+          "practice.note.label": "Privat anteckning, frivillig",
+          "practice.note.saved": "Din privata anteckning är sparad.",
+          "practice.phone.hidden": "Telefonnummer visas inte för den här bokningen nu.",
+          "practice.phone.visible": "Ring sessionshållaren på numret som visas här.",
+          "practice.question.family_help": "Välj den grupp som passar övningen.",
+          "practice.question.family_limitation": "Intyget är din självdeklaration, inte verifierad släktskap. Praktikbeviset styrker inte att du saknar släktskap med sessionshållaren.",
+          "practice.question.held": "Hölls sessionen som bokat?",
+          "practice.question.not_family": "Jag intygar att jag inte är familjemedlem till sessionshållaren.",
+          "practice.question.recommend": "Skulle du rekommendera {provider_given_name} till en annan medlem?",
+          "practice.response.body": "Svara på de två frågorna och fyll i intyget. Du kan också lämna en privat anteckning.",
+          "practice.response.qualification_rule.legacy": "Ditt svar bedöms enligt den kravversion som gäller för bokningen.",
+          "practice.response.qualification_rule.qualified": "Du får delta för träning. För diplomkravet krävs bekräftelser från tre olika elever med giltigt diplom i samma utbildning eller från en lärare. Läraren kan tillhöra vilken utbildning som helst. Samma behörighetsgrund ska vara styrkt både när bokningen accepteras och när svaret lämnas.",
+          "practice.response.title": "Bekräfta din praktiksession"
+        },
+        "hash": "sha256:43d07af090c58416f46c76aa002099a0c0a0a25a35b68d95e12b16d6b27666d2"
+      }
+    ]
+  },
+  "counted_receipt": {
+    "data": {
+      "receipt_ref": "0c43af19-659f-5a03-a696-f5470d28cea5",
+      "received_at": "2026-11-06T00:06:24.765431+01:00",
+      "qualification_round_ref": "b0c6a29d-027e-5abf-a86a-22b55dbcb49a",
+      "state": "counted",
+      "presentation": {
+        "body": "Ditt svar är registrerat och har räknats som praktikbevis."
+      }
+    },
+    "text_bundles": [
+      {
+        "bundle_id": "practice.recipient.v1",
+        "locale": "sv-SE",
+        "version": "2026-10-30.dpp-m01-m03",
+        "texts": {
+          "practice.action.cancel_booking": "Avboka",
+          "practice.action.correct_response": "Rätta mitt svar",
+          "practice.action.edit_note": "Ändra min privata anteckning",
+          "practice.action.more": "Visa fler",
+          "practice.action.open_rebooking": "Boka en ny tid",
+          "practice.action.read_command": "Hämta registrerat utfall",
+          "practice.action.respond": "Skicka svar",
+          "practice.action.view_booking": "Visa bokningen",
+          "practice.action.view_receipt": "Visa kvittot",
+          "practice.action.view_response": "Visa mitt svar",
+          "practice.action.withdraw_response": "Ta tillbaka mitt svar",
+          "practice.answer.no": "Nej",
+          "practice.answer.yes": "Ja",
+          "practice.booking.awaiting_response": "Sessionens sluttid är nådd. Mottagaren kan lämna sitt svar inom sju dagar från sluttiden.",
+          "practice.booking.booked": "Praktiktiden är bokad.",
+          "practice.booking.cancelled": "Bokningen är avbokad. En ny tid behöver bokas separat.",
+          "practice.booking.response_closed": "Tiden för ett nytt svar har gått ut.",
+          "practice.booking.response_received": "Mottagarens svar har registrerats.",
+          "practice.bookings.body": "Här finns dina praktikbokningar.",
+          "practice.bootstrap.recipient.load_failed": "Underlaget kunde inte hämtas. Försök igen.",
+          "practice.bootstrap.recipient.loading": "Hämtar underlaget…",
+          "practice.bootstrap.recipient.posture_denied": "Åtgärden är inte tillgänglig här. Öppna Avelis vanliga webbsida för att fortsätta.",
+          "practice.bootstrap.recipient.retry": "Försök igen",
+          "practice.bootstrap.recipient.technical_failed": "Svaret kunde inte läsas. Hämta det aktuella läget innan du försöker igen.",
+          "practice.command.recorded": "Din begäran är registrerad.",
+          "practice.confirmation.correction_recorded": "Din rättelse är registrerad.",
+          "practice.confirmation.counted": "Ditt svar är registrerat och har räknats som praktikbevis.",
+          "practice.confirmation.not_counted": "Ditt svar är sparat och räknas inte som praktikbekräftelse.",
+          "practice.confirmation.received_not_counted": "Ditt svar är mottaget men har ännu inte räknats. Du behöver inte svara igen.",
+          "practice.confirmation.recovery.recorded": "Aveli har tagit emot ärendet om underlaget.",
+          "practice.confirmation.recovery.required": "Underlaget behöver återställas av Aveli.",
+          "practice.confirmation.retry_pending": "Behandlingen återupptas automatiskt.",
+          "practice.confirmation.training_recorded": "Ditt svar är sparat som träning och räknas inte mot diplomkravet.",
+          "practice.contact.phone": "Telefonnummer",
+          "practice.error.access_denied": "Du har inte behörighet till detta.",
+          "practice.error.cancellation_closed": "Bokningen kan inte avbokas efter att sessionen har börjat.",
+          "practice.error.command_conflict": "Begäran har redan använts med ett annat innehåll. Hämta det registrerade utfallet.",
+          "practice.error.command_not_found": "Något registrerat utfall kunde inte hittas nu. Hämta igen eller återförsök samma begäran.",
+          "practice.error.late_positive_correction": "Svarstiden har gått ut. Du kan fortfarande ta tillbaka eller rätta ett tidigare svar utan att lägga till ett nytt praktikbevis.",
+          "practice.error.not_found": "Det du söker kunde inte hittas.",
+          "practice.error.note_too_long": "Anteckningen får innehålla högst 500 tecken.",
+          "practice.error.processing_unavailable": "Det går inte att bekräfta mottagningen nu. Hämta utfallet eller återförsök samma begäran.",
+          "practice.error.recipient_ineligible": "Du behöver ett aktivt konto och medlemskap för detta. Gratis medlemskap räcker.",
+          "practice.error.request_invalid": "Uppgifterna kunde inte läsas. Kontrollera de tillåtna fälten och försök igen.",
+          "practice.error.response_closed": "Det går inte längre att lämna ett nytt svar för den här sessionen.",
+          "practice.error.response_not_open": "Du kan svara från sessionens sluttid.",
+          "practice.error.revision_conflict": "Underlaget har ändrats. Hämta den senaste versionen innan du sparar igen.",
+          "practice.error.round_unavailable": "Praktik kan inte påbörjas i den här omgången. Hämta det aktuella läget.",
+          "practice.error.self_confirmation": "Du kan inte boka eller bekräfta din egen praktiksession.",
+          "practice.identity.unavailable": "Namnet är inte tillgängligt.",
+          "practice.note.help": "Högst 500 tecken. Anteckningen ingår inte i praktikbeviset och visas inte för eleven eller läraren.",
+          "practice.note.label": "Privat anteckning, frivillig",
+          "practice.note.saved": "Din privata anteckning är sparad.",
+          "practice.phone.hidden": "Telefonnummer visas inte för den här bokningen nu.",
+          "practice.phone.visible": "Ring sessionshållaren på numret som visas här.",
+          "practice.question.family_help": "Välj den grupp som passar övningen.",
+          "practice.question.family_limitation": "Intyget är din självdeklaration, inte verifierad släktskap. Praktikbeviset styrker inte att du saknar släktskap med sessionshållaren.",
+          "practice.question.held": "Hölls sessionen som bokat?",
+          "practice.question.not_family": "Jag intygar att jag inte är familjemedlem till sessionshållaren.",
+          "practice.question.recommend": "Skulle du rekommendera {provider_given_name} till en annan medlem?",
+          "practice.response.body": "Svara på de två frågorna och fyll i intyget. Du kan också lämna en privat anteckning.",
+          "practice.response.qualification_rule.legacy": "Ditt svar bedöms enligt den kravversion som gäller för bokningen.",
+          "practice.response.qualification_rule.qualified": "Du får delta för träning. För diplomkravet krävs bekräftelser från tre olika elever med giltigt diplom i samma utbildning eller från en lärare. Läraren kan tillhöra vilken utbildning som helst. Samma behörighetsgrund ska vara styrkt både när bokningen accepteras och när svaret lämnas.",
+          "practice.response.title": "Bekräfta din praktiksession"
+        },
+        "hash": "sha256:43d07af090c58416f46c76aa002099a0c0a0a25a35b68d95e12b16d6b27666d2"
+      }
+    ]
+  }
+}
