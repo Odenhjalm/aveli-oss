@@ -192,6 +192,35 @@ def check_python():
     print(f"Compiled {count} Python sources in memory.")
 
 
+def check_lab_navigation(html, observations):
+    """Match the selector, source links and scenario URLs to measured cases."""
+    reviews = json.loads(html.split("const reviews = ", 1)[1].split(";\nconst labels =", 1)[0])
+    labels = json.loads(html.split("const labels = ", 1)[1].split(";\nconst publishedCommit", 1)[0])
+    cases = observations["cases"]
+    keys = {(item["group"], item["case"]) for item in cases}
+    require(len(keys) == len(cases) == len(labels) == 21, "Unexpected review case count")
+    require({case for _, case in keys} == set(labels), "Scenario labels differ")
+    require({group for group, _ in keys} == set(reviews), "Review groups differ")
+    for item in cases:
+        result = item["observed"]
+        count = len(result) if isinstance(result, list) else 1
+        require(count == len(reviews[item["group"]]["fields"]), "Missing result label")
+    for group, review in reviews.items():
+        require((group, review["initial"]) in keys, "Missing default scenario")
+        path = "backend/app/services/" + review["file"]
+        segments = observations["files"][path]["segments"]
+        require(bool(review["functions"]), "Missing source links")
+        for name in review["functions"]:
+            require(name in segments, "Source link refers to an unmeasured function")
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    links = set(re.findall(r"https://odenhjalm\.github\.io/aveli-oss/#([\w/-]+)", readme))
+    require(
+        links == {f"{group}/{entry['initial']}" for group, entry in reviews.items()},
+        "README links differ from Review Lab defaults",
+    )
+
+
+
 def check_docs():
     for path in [
         *ROOT.glob("*.md"),
@@ -224,6 +253,7 @@ def check_docs():
         json.loads(measured) == read("examples/observations.json"),
         "The review page and the recorded results disagree",
     )
+    check_lab_navigation(html, json.loads(measured))
     for link in re.findall(r'href="([^"]+)"', html):
         dest = (ROOT / "examples" / link).resolve()
         require(

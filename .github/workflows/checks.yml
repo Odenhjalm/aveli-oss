@@ -1,19 +1,71 @@
-name: Offline source checks
+name: Offline source checks and Review Lab
+
 on:
   push:
-  pull_request:
-permissions:
-  contents: read
+    branches: [main]
+
+permissions: {}
+
+concurrency:
+  group: review-lab
+  cancel-in-progress: false
 
 jobs:
   source:
+    if: github.repository == 'Odenhjalm/aveli-oss'
     runs-on: ubuntu-24.04
     timeout-minutes: 10
+    permissions:
+      contents: read
     steps:
-      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - name: Validate source and reproduce the review cases
-        run: python3 -IB tools/check_source.py
-      - name: Check campaign handoff and web consent behavior
-        run: node --test tools/marketing/handoff.test.mjs frontend/test/support/*.test.mjs
+      - name: Run source and browser-script checks without network access
+        shell: bash
+        run: |
+          # Only unshare needs privilege. Drop it before running any project code.
+          sudo /usr/bin/unshare --net --setgid="$(id -g)" --setuid="$(id -u)" -- \
+            /usr/bin/env -i PATH="$PATH" HOME="$(mktemp -d)" /bin/bash -eu <<'OFFLINE'
+          test "$(id -u)" -ne 0
+          python3 -IB tools/check_source.py
+          node --test tools/marketing/handoff.test.mjs \
+            frontend/test/support/campaign_attribution_bridge.test.mjs \
+            frontend/test/support/meta_pixel_bridge.test.mjs \
+            frontend/test/support/video_mask_local_setup.test.mjs
+          OFFLINE
+
+  package:
+    needs: source
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Bind source links to this commit and package just the lab
+        run: python3 -IB tools/package_review_lab.py "$GITHUB_SHA" "$RUNNER_TEMP/artifact.tar"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: github-pages
+          path: ${{ runner.temp }}/artifact.tar
+          retention-days: 1
+          if-no-files-found: error
+
+  pages:
+    needs: package
+    if: github.repository == 'Odenhjalm/aveli-oss' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish the verified lab
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
