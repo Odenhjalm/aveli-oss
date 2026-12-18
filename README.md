@@ -25,6 +25,8 @@ The browser shows 21 recorded observations across four review exercises. There i
 
 The [payment review](docs/REVIEW.md#1-late-payment) illustrates that responsibility. The design separates evidence of payment from permission to book. The acceptance check counts refund requests and bookings across repeated calls. Proving that two buyers cannot take the same slot requires a separate concurrency test with real transactions.
 
+In [How I work with AI coding agents](docs/AI_WORKFLOW.md), Odenhjalm explains how the risk of sending an email twice changed the acceptance criteria. The [engineering history](docs/HISTORY.md) traces the first public snapshot through v0.1.0 and shows how to verify the changes with Git.
+
 ## Screenshots of the Review Lab
 
 These are unedited browser captures of the static lab using synthetic data, taken offline in Chrome at a width of 1,280 pixels. They show the review exercise. The application and its service providers were not running.
